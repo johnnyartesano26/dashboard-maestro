@@ -1,10 +1,80 @@
 {
-  "fecha": "2026-11-28",
-  "total": 430,
-  "monto": 42856103,
+  "fecha": "2026-11-29",
+  "total": 440,
+  "monto": 43494103,
   "drafts": 0,
   "drafts_monto": 0,
   "facturas": [
+    {
+      "id": "6019",
+      "cliente": "Consumidor Final",
+      "total": 134000,
+      "status": "closed",
+      "fecha": "2026-11-28"
+    },
+    {
+      "id": "6018",
+      "cliente": "Consumidor Final",
+      "total": 126000,
+      "status": "closed",
+      "fecha": "2026-11-28"
+    },
+    {
+      "id": "6017",
+      "cliente": "Consumidor Final",
+      "total": 13000,
+      "status": "closed",
+      "fecha": "2026-11-28"
+    },
+    {
+      "id": "6016",
+      "cliente": "Consumidor Final",
+      "total": 13000,
+      "status": "closed",
+      "fecha": "2026-11-28"
+    },
+    {
+      "id": "6015",
+      "cliente": "Consumidor Final",
+      "total": 39000,
+      "status": "closed",
+      "fecha": "2026-11-28"
+    },
+    {
+      "id": "6014",
+      "cliente": "Consumidor Final",
+      "total": 35000,
+      "status": "closed",
+      "fecha": "2026-11-28"
+    },
+    {
+      "id": "6013",
+      "cliente": "Consumidor Final",
+      "total": 173000,
+      "status": "closed",
+      "fecha": "2026-11-28"
+    },
+    {
+      "id": "6012",
+      "cliente": "Consumidor Final",
+      "total": 66000,
+      "status": "closed",
+      "fecha": "2026-11-28"
+    },
+    {
+      "id": "6011",
+      "cliente": "Consumidor Final",
+      "total": 13000,
+      "status": "closed",
+      "fecha": "2026-11-28"
+    },
+    {
+      "id": "6010",
+      "cliente": "Consumidor Final",
+      "total": 26000,
+      "status": "closed",
+      "fecha": "2026-11-28"
+    },
     {
       "id": "6009",
       "cliente": "SEVEN MINIMERCADO",

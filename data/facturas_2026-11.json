@@ -1,10 +1,122 @@
 {
   "fecha": "2026-11-29",
-  "total": 440,
-  "monto": 43494103,
+  "total": 456,
+  "monto": 44814103,
   "drafts": 0,
   "drafts_monto": 0,
   "facturas": [
+    {
+      "id": "6035",
+      "cliente": "Consumidor Final",
+      "total": 185000,
+      "status": "closed",
+      "fecha": "2026-11-29"
+    },
+    {
+      "id": "6034",
+      "cliente": "Consumidor Final",
+      "total": 62000,
+      "status": "closed",
+      "fecha": "2026-11-29"
+    },
+    {
+      "id": "6033",
+      "cliente": "David Miranda tamayo",
+      "total": 50000,
+      "status": "closed",
+      "fecha": "2026-11-29"
+    },
+    {
+      "id": "6032",
+      "cliente": "Consumidor Final",
+      "total": 278000,
+      "status": "closed",
+      "fecha": "2026-11-29"
+    },
+    {
+      "id": "6031",
+      "cliente": "Consumidor Final",
+      "total": 135000,
+      "status": "closed",
+      "fecha": "2026-11-29"
+    },
+    {
+      "id": "6030",
+      "cliente": "Consumidor Final",
+      "total": 112000,
+      "status": "closed",
+      "fecha": "2026-11-29"
+    },
+    {
+      "id": "6029",
+      "cliente": "Consumidor Final",
+      "total": 13000,
+      "status": "closed",
+      "fecha": "2026-11-29"
+    },
+    {
+      "id": "6028",
+      "cliente": "Consumidor Final",
+      "total": 40000,
+      "status": "closed",
+      "fecha": "2026-11-29"
+    },
+    {
+      "id": "6027",
+      "cliente": "Consumidor Final",
+      "total": 28000,
+      "status": "closed",
+      "fecha": "2026-11-28"
+    },
+    {
+      "id": "6026",
+      "cliente": "Consumidor Final",
+      "total": 28000,
+      "status": "closed",
+      "fecha": "2026-11-28"
+    },
+    {
+      "id": "6025",
+      "cliente": "Consumidor Final",
+      "total": 172000,
+      "status": "closed",
+      "fecha": "2026-11-28"
+    },
+    {
+      "id": "6024",
+      "cliente": "Consumidor Final",
+      "total": 57000,
+      "status": "closed",
+      "fecha": "2026-11-28"
+    },
+    {
+      "id": "6023",
+      "cliente": "Consumidor Final",
+      "total": 79000,
+      "status": "closed",
+      "fecha": "2026-11-28"
+    },
+    {
+      "id": "6022",
+      "cliente": "Consumidor Final",
+      "total": 6000,
+      "status": "closed",
+      "fecha": "2026-11-28"
+    },
+    {
+      "id": "6021",
+      "cliente": "Consumidor Final",
+      "total": 13000,
+      "status": "closed",
+      "fecha": "2026-11-28"
+    },
+    {
+      "id": "6020",
+      "cliente": "Consumidor Final",
+      "total": 62000,
+      "status": "closed",
+      "fecha": "2026-11-28"
+    },
     {
       "id": "6019",
       "cliente": "Consumidor Final",

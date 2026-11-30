@@ -1,10 +1,10 @@
 {
-  "generado": "2026-11-29 19:37:10",
+  "generado": "2026-11-30 01:53:25",
   "anio": 2026,
   "kpis": {
-    "total_anual": 545029268,
-    "num_facturas": 4335,
-    "ticket_promedio": 125728
+    "total_anual": 545855968,
+    "num_facturas": 4341,
+    "ticket_promedio": 125744
   },
   "por_mes": {
     "2026-01": {
@@ -48,8 +48,8 @@
       "count": 402
     },
     "2026-11": {
-      "total": 44814103,
-      "count": 456
+      "total": 45640803,
+      "count": 462
     }
   },
   "por_mes_bar": {
@@ -94,8 +94,8 @@
       "count": 328
     },
     "2026-11": {
-      "total": 27260265,
-      "count": 416
+      "total": 27682265,
+      "count": 421
     }
   },
   "por_mes_externo": {
@@ -140,8 +140,8 @@
       "count": 74
     },
     "2026-11": {
-      "total": 17553838,
-      "count": 40
+      "total": 17958538,
+      "count": 41
     }
   },
   "por_mes_factura": {
@@ -186,8 +186,8 @@
       "count": 402
     },
     "2026-11": {
-      "total": 44346603,
-      "count": 456
+      "total": 45161303,
+      "count": 462
     }
   },
   "por_mes_domicilio": {
@@ -232,22 +232,22 @@
       "count": 67
     },
     "2026-11": {
-      "total": 467500,
-      "count": 34
+      "total": 479500,
+      "count": 35
     }
   },
   "por_estado": {
     "closed": {
-      "total": 458749631,
-      "count": 4157
+      "total": 459171631,
+      "count": 4162
     },
     "draft": {
       "total": 8906280,
       "count": 13
     },
     "open": {
-      "total": 76559258,
-      "count": 150
+      "total": 76963958,
+      "count": 151
     },
     "void": {
       "total": 814099,
@@ -260,20 +260,20 @@
       "unidades": 2646
     },
     "Cerveza en botella American India Pale Ale - Vagabundo": {
-      "total": 45315202,
-      "unidades": 4070
+      "total": 45586522,
+      "unidades": 4094
     },
     "Cerveza American IPA - Vagabundo": {
-      "total": 42412395,
-      "unidades": 2327
+      "total": 42444395,
+      "unidades": 2329
     },
     "Cerveza en botella Irish Red Ale - Mística": {
       "total": 33686139,
       "unidades": 3422
     },
     "Cerveza en botella Stout - Sangre Negra": {
-      "total": 32881105,
-      "unidades": 3315
+      "total": 33002485,
+      "unidades": 3327
     },
     "Cerveza en botella Golden Ale - Siempre Viva": {
       "total": 29507642,
@@ -292,8 +292,8 @@
       "unidades": 973
     },
     "Cerveza Stout - Sangre Negra": {
-      "total": 18312096,
-      "unidades": 1039
+      "total": 18330096,
+      "unidades": 1040
     },
     "Experiencia de cata de cerveza": {
       "total": 17958580,
@@ -308,8 +308,8 @@
       "unidades": 1251
     },
     "Hidromiel - Bandada": {
-      "total": 11787000,
-      "unidades": 481
+      "total": 11912000,
+      "unidades": 486
     },
     "Cerveza por litro Golden Ale - Siempre Viva": {
       "total": 10019664,
@@ -332,20 +332,20 @@
       "unidades": 652
     },
     "Domicilio": {
-      "total": 5941701,
-      "unidades": 444
+      "total": 5953701,
+      "unidades": 445
     },
     "Jarra IPA": {
       "total": 5798000,
       "unidades": 87
     },
     "Soda saborizada": {
-      "total": 5244888,
-      "unidades": 525
+      "total": 5304886,
+      "unidades": 531
     },
     "Jarra Irish Red Ale": {
-      "total": 5133995,
-      "unidades": 90
+      "total": 5233994,
+      "unidades": 92
     },
     "Chope de vino": {
       "total": 4454000,
@@ -364,8 +364,8 @@
       "unidades": 212
     },
     "Papas y plátanos chips": {
-      "total": 3706471,
-      "unidades": 548
+      "total": 3720470,
+      "unidades": 550
     },
     "Jarra Stout": {
       "total": 3044600,
@@ -380,8 +380,8 @@
       "unidades": 126
     },
     "Cañita Hidromiel": {
-      "total": 2077500,
-      "unidades": 141
+      "total": 2109500,
+      "unidades": 143
     },
     "B Botella Golden Ale": {
       "total": 2042999,
@@ -472,8 +472,8 @@
       "unidades": 119
     },
     "Limonadas: Coco, lyche, cereza, hierbabuena": {
-      "total": 874799,
-      "unidades": 73
+      "total": 886799,
+      "unidades": 74
     },
     "Finster": {
       "total": 858982,
@@ -626,8 +626,8 @@
   },
   "por_cliente": {
     "Consumidor Final": {
-      "total": 264989366,
-      "count": 3784
+      "total": 265411366,
+      "count": 3789
     },
     "JUAN CARLOS ORREGO ZAPATA": {
       "total": 51865145,
@@ -642,8 +642,8 @@
       "count": 2
     },
     "DANIEL SCHMUTTE": {
-      "total": 12343265,
-      "count": 28
+      "total": 12747965,
+      "count": 29
     },
     "PINEA S.A.S": {
       "total": 12325955,

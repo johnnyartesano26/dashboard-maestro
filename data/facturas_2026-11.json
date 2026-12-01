@@ -1,10 +1,73 @@
 {
   "fecha": "2026-12-01",
-  "total": 487,
-  "monto": 65643847,
-  "drafts": 1,
-  "drafts_monto": 131380,
+  "total": 496,
+  "monto": 66476809,
+  "drafts": 0,
+  "drafts_monto": 0,
   "facturas": [
+    {
+      "id": "6075",
+      "cliente": "Consumidor Final",
+      "total": 177370,
+      "status": "closed",
+      "fecha": "2026-11-30"
+    },
+    {
+      "id": "6074",
+      "cliente": "Consumidor Final",
+      "total": 56000,
+      "status": "closed",
+      "fecha": "2026-11-30"
+    },
+    {
+      "id": "6073",
+      "cliente": "Consumidor Final",
+      "total": 147000,
+      "status": "closed",
+      "fecha": "2026-11-30"
+    },
+    {
+      "id": "6072",
+      "cliente": "Consumidor Final",
+      "total": 21852,
+      "status": "closed",
+      "fecha": "2026-11-30"
+    },
+    {
+      "id": "6071",
+      "cliente": "SAMUEL DAVID GAMBA LUQUE",
+      "total": 267040,
+      "status": "open",
+      "fecha": "2026-11-30"
+    },
+    {
+      "id": "6070",
+      "cliente": "Consumidor Final",
+      "total": 25000,
+      "status": "closed",
+      "fecha": "2026-11-30"
+    },
+    {
+      "id": "6069",
+      "cliente": "Consumidor Final",
+      "total": 71000,
+      "status": "closed",
+      "fecha": "2026-11-30"
+    },
+    {
+      "id": "6068",
+      "cliente": "Consumidor Final",
+      "total": 41700,
+      "status": "closed",
+      "fecha": "2026-11-30"
+    },
+    {
+      "id": "6067",
+      "cliente": "Consumidor Final",
+      "total": 26000,
+      "status": "closed",
+      "fecha": "2026-11-30"
+    },
     {
       "id": "6066",
       "cliente": "Consumidor Final",
@@ -23,7 +86,7 @@
       "id": "6064",
       "cliente": "MIX DE LA VILLA",
       "total": 131380,
-      "status": "draft",
+      "status": "open",
       "fecha": "2026-11-30"
     },
     {

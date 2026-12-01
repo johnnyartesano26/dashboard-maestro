@@ -1,21 +1,35 @@
 {
-  "generado": "2026-12-01 00:20:40",
+  "generado": "2026-12-01 16:33:44",
   "anio": "2026",
-  "total_abiertas": 179,
-  "total_anio": 159,
+  "total_abiertas": 181,
+  "total_anio": 161,
   "meses": [
     {
       "mes": "2026-11",
       "label": "Noviembre 2026",
-      "count": 47,
-      "monto": 36384467,
+      "count": 49,
+      "monto": 36782887,
       "facturas": [
+        {
+          "numero": "FE889",
+          "cliente": "SAMUEL DAVID GAMBA LUQUE",
+          "fecha": "2026-11-30",
+          "total": 267040,
+          "balance": 267040
+        },
         {
           "numero": "FE888",
           "cliente": "Leonardo Gaitan Zuluaga",
           "fecha": "2026-11-30",
           "total": 369000,
           "balance": 369000
+        },
+        {
+          "numero": "FE887",
+          "cliente": "MIX DE LA VILLA",
+          "fecha": "2026-11-30",
+          "total": 131380,
+          "balance": 131380
         },
         {
           "numero": "FE886",

@@ -1,10 +1,136 @@
 {
-  "fecha": "2026-11-30",
-  "total": 469,
-  "monto": 46154303,
-  "drafts": 0,
-  "drafts_monto": 0,
+  "fecha": "2026-12-01",
+  "total": 487,
+  "monto": 65643847,
+  "drafts": 1,
+  "drafts_monto": 131380,
   "facturas": [
+    {
+      "id": "6066",
+      "cliente": "Consumidor Final",
+      "total": 15000,
+      "status": "closed",
+      "fecha": "2026-11-30"
+    },
+    {
+      "id": "6065",
+      "cliente": "Leonardo Gaitan Zuluaga",
+      "total": 369000,
+      "status": "open",
+      "fecha": "2026-11-30"
+    },
+    {
+      "id": "6064",
+      "cliente": "MIX DE LA VILLA",
+      "total": 131380,
+      "status": "draft",
+      "fecha": "2026-11-30"
+    },
+    {
+      "id": "6063",
+      "cliente": "Azucena (HOUSE OF DEMONS) Rallon Benjumea",
+      "total": 269040,
+      "status": "open",
+      "fecha": "2026-11-30"
+    },
+    {
+      "id": "6062",
+      "cliente": "Martin La Vendimia Emilio Jaramillo Marín",
+      "total": 529080,
+      "status": "open",
+      "fecha": "2026-11-30"
+    },
+    {
+      "id": "6061",
+      "cliente": "GRUPO BACCHUS S.A.S",
+      "total": 141380,
+      "status": "open",
+      "fecha": "2026-11-30"
+    },
+    {
+      "id": "6060",
+      "cliente": "SELMA MED S.A.S",
+      "total": 1562240,
+      "status": "open",
+      "fecha": "2026-11-30"
+    },
+    {
+      "id": "6059",
+      "cliente": "Caja de Compensación Familiar de Antioquia - Comfama",
+      "total": 7972524,
+      "status": "open",
+      "fecha": "2026-11-30"
+    },
+    {
+      "id": "6058",
+      "cliente": "FUNGI LIFE COLOMBIA S.A.S",
+      "total": 7497000,
+      "status": "open",
+      "fecha": "2026-11-30"
+    },
+    {
+      "id": "6057",
+      "cliente": "Consumidor Final",
+      "total": 18000,
+      "status": "closed",
+      "fecha": "2026-11-30"
+    },
+    {
+      "id": "6056",
+      "cliente": "Consumidor Final",
+      "total": 123000,
+      "status": "closed",
+      "fecha": "2026-11-30"
+    },
+    {
+      "id": "6055",
+      "cliente": "Consumidor Final",
+      "total": 172000,
+      "status": "closed",
+      "fecha": "2026-11-30"
+    },
+    {
+      "id": "6054",
+      "cliente": "Consumidor Final",
+      "total": 78000,
+      "status": "closed",
+      "fecha": "2026-11-30"
+    },
+    {
+      "id": "6053",
+      "cliente": "Consumidor Final",
+      "total": 74000,
+      "status": "closed",
+      "fecha": "2026-11-30"
+    },
+    {
+      "id": "6052",
+      "cliente": "Consumidor Final",
+      "total": 165000,
+      "status": "closed",
+      "fecha": "2026-11-30"
+    },
+    {
+      "id": "6051",
+      "cliente": "Consumidor Final",
+      "total": 105000,
+      "status": "closed",
+      "fecha": "2026-11-30"
+    },
+    {
+      "id": "6050",
+      "cliente": "Consumidor Final",
+      "total": 8000,
+      "status": "closed",
+      "fecha": "2026-11-30"
+    },
+    {
+      "id": "6049",
+      "cliente": "CAROLINA CROVO SIERRA",
+      "total": 259900,
+      "status": "open",
+      "fecha": "2026-11-30"
+    },
     {
       "id": "6048",
       "cliente": "Consumidor Final",

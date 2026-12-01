@@ -1,15 +1,71 @@
 {
-  "generado": "2026-11-30 11:09:24",
+  "generado": "2026-12-01 00:20:40",
   "anio": "2026",
-  "total_abiertas": 171,
-  "total_anio": 151,
+  "total_abiertas": 179,
+  "total_anio": 159,
   "meses": [
     {
       "mes": "2026-11",
       "label": "Noviembre 2026",
-      "count": 39,
-      "monto": 17784303,
+      "count": 47,
+      "monto": 36384467,
       "facturas": [
+        {
+          "numero": "FE888",
+          "cliente": "Leonardo Gaitan Zuluaga",
+          "fecha": "2026-11-30",
+          "total": 369000,
+          "balance": 369000
+        },
+        {
+          "numero": "FE886",
+          "cliente": "Azucena (HOUSE OF DEMONS) Rallon Benjumea",
+          "fecha": "2026-11-30",
+          "total": 269040,
+          "balance": 269040
+        },
+        {
+          "numero": "FE885",
+          "cliente": "Martin La Vendimia Emilio Jaramillo Marín",
+          "fecha": "2026-11-30",
+          "total": 529080,
+          "balance": 529080
+        },
+        {
+          "numero": "FE884",
+          "cliente": "GRUPO BACCHUS S.A.S",
+          "fecha": "2026-11-30",
+          "total": 141380,
+          "balance": 141380
+        },
+        {
+          "numero": "FE883",
+          "cliente": "SELMA MED S.A.S",
+          "fecha": "2026-11-30",
+          "total": 1562240,
+          "balance": 1562240
+        },
+        {
+          "numero": "FE882",
+          "cliente": "Caja de Compensación Familiar de Antioquia - Comfama",
+          "fecha": "2026-11-30",
+          "total": 7972524,
+          "balance": 7972524
+        },
+        {
+          "numero": "FE881",
+          "cliente": "FUNGI LIFE COLOMBIA S.A.S",
+          "fecha": "2026-11-30",
+          "total": 7497000,
+          "balance": 7497000
+        },
+        {
+          "numero": "FE880",
+          "cliente": "CAROLINA CROVO SIERRA",
+          "fecha": "2026-11-30",
+          "total": 259900,
+          "balance": 259900
+        },
         {
           "numero": "FE879",
           "cliente": "DANIEL SCHMUTTE",

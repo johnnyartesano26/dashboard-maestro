@@ -1,10 +1,10 @@
 {
-  "generado": "2026-11-30 11:09:14",
+  "generado": "2026-12-01 00:20:30",
   "anio": 2026,
   "kpis": {
-    "total_anual": 546369468,
-    "num_facturas": 4348,
-    "ticket_promedio": 125660
+    "total_anual": 565859012,
+    "num_facturas": 4366,
+    "ticket_promedio": 129606
   },
   "por_mes": {
     "2026-01": {
@@ -48,8 +48,8 @@
       "count": 402
     },
     "2026-11": {
-      "total": 46154303,
-      "count": 469
+      "total": 65643847,
+      "count": 487
     }
   },
   "por_mes_bar": {
@@ -94,8 +94,8 @@
       "count": 328
     },
     "2026-11": {
-      "total": 28195765,
-      "count": 428
+      "total": 28953765,
+      "count": 437
     }
   },
   "por_mes_externo": {
@@ -140,8 +140,8 @@
       "count": 74
     },
     "2026-11": {
-      "total": 17958538,
-      "count": 41
+      "total": 36690082,
+      "count": 50
     }
   },
   "por_mes_factura": {
@@ -186,8 +186,8 @@
       "count": 402
     },
     "2026-11": {
-      "total": 45674803,
-      "count": 469
+      "total": 65065347,
+      "count": 487
     }
   },
   "por_mes_domicilio": {
@@ -232,22 +232,22 @@
       "count": 67
     },
     "2026-11": {
-      "total": 479500,
-      "count": 35
+      "total": 578500,
+      "count": 42
     }
   },
   "por_estado": {
     "closed": {
-      "total": 459685131,
-      "count": 4169
+      "total": 460443131,
+      "count": 4178
     },
     "draft": {
-      "total": 8906280,
-      "count": 13
+      "total": 9037660,
+      "count": 14
     },
     "open": {
-      "total": 76963958,
-      "count": 151
+      "total": 95564122,
+      "count": 159
     },
     "void": {
       "total": 814099,
@@ -260,52 +260,52 @@
       "unidades": 2646
     },
     "Cerveza en botella American India Pale Ale - Vagabundo": {
-      "total": 45586522,
-      "unidades": 4094
+      "total": 46999647,
+      "unidades": 4219
     },
     "Cerveza American IPA - Vagabundo": {
-      "total": 42483395,
-      "unidades": 2332
+      "total": 42591395,
+      "unidades": 2338
     },
     "Cerveza en botella Irish Red Ale - Mística": {
-      "total": 33686139,
-      "unidades": 3422
+      "total": 33969359,
+      "unidades": 3450
     },
     "Cerveza en botella Stout - Sangre Negra": {
-      "total": 33002485,
-      "unidades": 3327
+      "total": 33326165,
+      "unidades": 3359
     },
     "Cerveza en botella Golden Ale - Siempre Viva": {
-      "total": 29507642,
-      "unidades": 3006
+      "total": 30326957,
+      "unidades": 3087
+    },
+    "Experiencia de cata de cerveza": {
+      "total": 25931104,
+      "unidades": 5
     },
     "Cerveza Irish Red Ale - Mística": {
-      "total": 25381396,
-      "unidades": 1622
+      "total": 25654396,
+      "unidades": 1643
     },
     "Cerveza Golden Ale - Siempre Viva": {
-      "total": 22591397,
-      "unidades": 1465
+      "total": 22607397,
+      "unidades": 1466
     },
     "Cerveza por litro American India Pale Ale - Vagabundo": {
       "total": 21793095,
       "unidades": 973
     },
     "Cerveza Stout - Sangre Negra": {
-      "total": 18366096,
-      "unidades": 1042
-    },
-    "Experiencia de cata de cerveza": {
-      "total": 17958580,
-      "unidades": 4
+      "total": 18384096,
+      "unidades": 1043
     },
     "Cerveza APA - Cienfuegos": {
       "total": 17319798,
       "unidades": 993
     },
     "Cerveza en botella American Pale Ale - Cienfuegos": {
-      "total": 12362712,
-      "unidades": 1251
+      "total": 12686392,
+      "unidades": 1283
     },
     "Hidromiel - Bandada": {
       "total": 11912000,
@@ -327,13 +327,17 @@
       "total": 8714500,
       "unidades": 1258
     },
+    "Fermentado": {
+      "total": 7497000,
+      "unidades": 600
+    },
     "Mini hamburguesa": {
       "total": 6180886,
       "unidades": 652
     },
     "Domicilio": {
-      "total": 5953701,
-      "unidades": 445
+      "total": 6052701,
+      "unidades": 452
     },
     "Jarra IPA": {
       "total": 5854000,
@@ -364,8 +368,8 @@
       "unidades": 212
     },
     "Papas y plátanos chips": {
-      "total": 3720470,
-      "unidades": 550
+      "total": 3762468,
+      "unidades": 556
     },
     "Jarra Stout": {
       "total": 3112600,
@@ -376,20 +380,20 @@
       "unidades": 146
     },
     "Nachos Pulled pork": {
-      "total": 2265000,
-      "unidades": 126
+      "total": 2301000,
+      "unidades": 128
     },
     "Cañita Hidromiel": {
-      "total": 2124500,
-      "unidades": 144
+      "total": 2139500,
+      "unidades": 145
     },
     "B Botella Golden Ale": {
       "total": 2042999,
       "unidades": 132
     },
     "B Botella IPA": {
-      "total": 1951999,
-      "unidades": 109
+      "total": 1990999,
+      "unidades": 112
     },
     "Soda": {
       "total": 1949000,
@@ -420,8 +424,8 @@
       "unidades": 33
     },
     "B Botella Irish Red Ale": {
-      "total": 1578999,
-      "unidades": 104
+      "total": 1626999,
+      "unidades": 107
     },
     "Cañita de barril American India Pale Ale - Vagabundo": {
       "total": 1394997,
@@ -472,8 +476,8 @@
       "unidades": 78
     },
     "Coca cola 400 mL": {
-      "total": 888000,
-      "unidades": 119
+      "total": 920000,
+      "unidades": 123
     },
     "Finster": {
       "total": 858982,
@@ -531,6 +535,10 @@
       "total": 382500,
       "unidades": 45
     },
+    "Botella Finster": {
+      "total": 300000,
+      "unidades": 5
+    },
     "Tinto": {
       "total": 300000,
       "unidades": 82
@@ -542,10 +550,6 @@
     "Cerveza esclavos IPA": {
       "total": 256500,
       "unidades": 27
-    },
-    "Botella Finster": {
-      "total": 240000,
-      "unidades": 4
     },
     "Shot destilado": {
       "total": 201000,
@@ -626,8 +630,8 @@
   },
   "por_cliente": {
     "Consumidor Final": {
-      "total": 265924866,
-      "count": 3796
+      "total": 266682866,
+      "count": 3805
     },
     "JUAN CARLOS ORREGO ZAPATA": {
       "total": 51865145,
@@ -638,8 +642,8 @@
       "count": 11
     },
     "Caja de Compensación Familiar de Antioquia - Comfama": {
-      "total": 17828580,
-      "count": 2
+      "total": 25801104,
+      "count": 3
     },
     "DANIEL SCHMUTTE": {
       "total": 12747965,
@@ -650,8 +654,8 @@
       "count": 39
     },
     "Leonardo Gaitan Zuluaga": {
-      "total": 9969751,
-      "count": 26
+      "total": 10338751,
+      "count": 27
     },
     "INVERSIONES BISONTALAS S.A.S.": {
       "total": 8848602,
@@ -665,6 +669,14 @@
       "total": 7572160,
       "count": 14
     },
+    "FUNGI LIFE COLOMBIA S.A.S": {
+      "total": 7497000,
+      "count": 1
+    },
+    "Martin La Vendimia Emilio Jaramillo Marín": {
+      "total": 5833516,
+      "count": 12
+    },
     "CECILIA ALICIA BRAVO DE NOHAVA": {
       "total": 5826242,
       "count": 18
@@ -673,17 +685,13 @@
       "total": 5345601,
       "count": 15
     },
-    "Martin La Vendimia Emilio Jaramillo Marín": {
-      "total": 5304436,
-      "count": 11
+    "SELMA MED S.A.S": {
+      "total": 5006600,
+      "count": 5
     },
     "INVERSIONES PULSO S.A.S": {
       "total": 4485097,
       "count": 6
-    },
-    "SELMA MED S.A.S": {
-      "total": 3444360,
-      "count": 4
     },
     "Manuel Felipe  Hernandez Gallego": {
       "total": 3090636,
@@ -725,6 +733,10 @@
       "total": 2395385,
       "count": 9
     },
+    "Azucena (HOUSE OF DEMONS) Rallon Benjumea": {
+      "total": 2241500,
+      "count": 9
+    },
     "SEVEN MINIMERCADO": {
       "total": 2094670,
       "count": 8
@@ -736,10 +748,6 @@
     "ORLANDO VICENTE CEBALLOS ROMERO": {
       "total": 2002300,
       "count": 5
-    },
-    "Azucena (HOUSE OF DEMONS) Rallon Benjumea": {
-      "total": 1972460,
-      "count": 8
     },
     "SAMUEL DAVID GAMBA LUQUE": {
       "total": 1894220,
@@ -769,6 +777,10 @@
       "total": 1566540,
       "count": 5
     },
+    "CAROLINA CROVO SIERRA": {
+      "total": 1564160,
+      "count": 6
+    },
     "nicolas Fajardo Andrade": {
       "total": 1546037,
       "count": 6
@@ -777,16 +789,12 @@
       "total": 1512790,
       "count": 4
     },
+    "GRUPO BACCHUS S.A.S": {
+      "total": 1488000,
+      "count": 3
+    },
     "JOSE MAURICIO GALLEGO QUINTERO": {
       "total": 1421893,
-      "count": 5
-    },
-    "GRUPO BACCHUS S.A.S": {
-      "total": 1346620,
-      "count": 2
-    },
-    "CAROLINA CROVO SIERRA": {
-      "total": 1304260,
       "count": 5
     },
     "Inversiones Zeppeling S.A.S": {
@@ -805,13 +813,13 @@
       "total": 1218023,
       "count": 2
     },
+    "MIX DE LA VILLA": {
+      "total": 1215490,
+      "count": 6
+    },
     "ALTANA ROOFTOP S.A.S": {
       "total": 1111685,
       "count": 2
-    },
-    "MIX DE LA VILLA": {
-      "total": 1084110,
-      "count": 5
     },
     "ORRO S.A.S.": {
       "total": 1021320,

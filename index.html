@@ -585,6 +585,18 @@
     </div>
   </div>
 
+  <!-- Ventas por vendedor -->
+  <div class="card full" style="margin-top:18px">
+    <h2>👥 Ventas por vendedor — mes a mes <span id="vvUpdate" style="font-size:.75em;color:var(--mm-dim);font-weight:400"></span></h2>
+    <p style="color:var(--mm-dim);font-size:.8em;margin-bottom:12px">
+      Total facturado por cada vendedor (Mauricio / Johnny), cruzando el registro de pedidos
+      con los montos de Alegra.
+    </p>
+    <div id="tablaVentasVendedor" class="table-wrap" style="max-height:420px">
+      <p style="color:var(--mm-dim);padding:12px">Cargando datos...</p>
+    </div>
+  </div>
+
   <!-- Pendientes por descargar -->
   <div class="card" style="margin-top:18px">
     <h2>📥 Facturas pendientes por descargar <span id="pendientesCount"></span></h2>
@@ -2254,6 +2266,7 @@ async function initVentas() {
   renderEvolucionMensualAlegra();
   renderTopClientesAlegra();
   renderEstadoAlegra();
+  renderVentasVendedor();
   try {
     const resp = await fetch(SALES_CSV);
     const csv = await resp.text();
@@ -2286,9 +2299,53 @@ async function initVentas() {
   }
 }
 
+async function renderVentasVendedor() {
+  const cont = document.getElementById('tablaVentasVendedor');
+  if (!cont) return;
+  let vv = null;
+  try {
+    const r = await fetch('data/ventas_por_vendedor.json');
+    if (r.ok) vv = await r.json();
+  } catch (e) { console.warn('ventas_por_vendedor.json:', e); }
+  if (!vv || !vv.vendedores || !vv.meses || !vv.por_mes) {
+    cont.innerHTML = '<p style="color:var(--mm-dim);padding:12px">No hay datos de ventas por vendedor aún.</p>';
+    return;
+  }
+  const upd = document.getElementById('vvUpdate');
+  if (upd) upd.textContent = vv.generado ? ('· ' + vv.generado.slice(0, 10)) : '';
+
+  const mNames = ['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+  const fmt = n => '$' + Number(n || 0).toLocaleString('es-CO');
+  const labelMes = k => {
+    const [y, m] = k.split('-');
+    return mNames[parseInt(m, 10) - 1] + ' ' + y.slice(2);
+  };
+
+  let html = '<table><thead><tr>';
+  html += '<th style="text-align:left">Mes</th>';
+  vv.vendedores.forEach(v => { html += '<th style="text-align:right">' + v + '</th>'; });
+  html += '<th style="text-align:right">Total</th></tr></thead><tbody>';
+  vv.meses.forEach(m => {
+    const row = vv.por_mes[m] || {};
+    html += '<tr><td style="color:var(--mm-dim)">' + labelMes(m) + '</td>';
+    vv.vendedores.forEach(v => {
+      const val = row[v] || 0;
+      html += '<td style="text-align:right;' + (val === 0 ? 'color:var(--mm-dim)' : '') + '">' + fmt(val) + '</td>';
+    });
+    html += '<td style="text-align:right;color:var(--mm-gold)">' + fmt(row.total) + '</td></tr>';
+  });
+  const t = vv.totales || {};
+  html += '<tr style="border-top:2px solid var(--mm-gold)"><td style="font-weight:700">Total</td>';
+  vv.vendedores.forEach(v => {
+    html += '<td style="text-align:right;font-weight:700;color:var(--mm-green)">' + fmt(t[v]) + '</td>';
+  });
+  html += '<td style="text-align:right;font-weight:700;color:var(--mm-gold)">' + fmt(t.total) + '</td></tr>';
+  html += '</tbody></table>';
+  cont.innerHTML = html;
+}
+
 function renderVentas(data) {
-  const total = data.reduce((s,d) => s + d.valor + d.domicilio, 0);
-  const totalDom = data.reduce((s,d) => s + d.domicilio, 0);
+  const total = data.reduce((s,d) => s + d.valor + d.domicilio, 0);  const totalDom = data.reduce((s,d) => s + d.domicilio, 0);
   const debe = data.filter(d => d.pagoRealizado.toLowerCase()==='debe' || d.cuenta.toLowerCase()==='debe');
   const totalDebe = debe.reduce((s,d) => s + d.valor + d.domicilio, 0);
 

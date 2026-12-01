@@ -1,0 +1,62 @@
+{
+  "generado": "2026-12-01 16:23:27",
+  "vendedores": [
+    "Mauricio",
+    "Johnny"
+  ],
+  "meses": [
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+  ],
+  "por_mes": {
+    "2026-06": {
+      "Mauricio": 0,
+      "Johnny": 631541,
+      "total": 631541
+    },
+    "2026-07": {
+      "Mauricio": 3966090,
+      "Johnny": 4761274,
+      "total": 8727364
+    },
+    "2026-08": {
+      "Mauricio": 8420806,
+      "Johnny": 12386912,
+      "total": 20807718
+    },
+    "2026-09": {
+      "Mauricio": 13474790,
+      "Johnny": 9548928,
+      "total": 23023718
+    },
+    "2026-10": {
+      "Mauricio": 12116390,
+      "Johnny": 15807892,
+      "total": 27924282
+    },
+    "2026-11": {
+      "Mauricio": 8679060,
+      "Johnny": 11344456,
+      "total": 20023516
+    },
+    "2026-12": {
+      "Mauricio": 254760,
+      "Johnny": 0,
+      "total": 254760
+    }
+  },
+  "totales": {
+    "Mauricio": 46911896,
+    "Johnny": 54481003,
+    "total": 101392899
+  },
+  "notas": [
+    "4 facturas sin montar en Alegra: 4182, 4476, 4523, 5556",
+    "Facturado 4898 duplicado en hoja (Club del Ritmo es el cliente real)"
+  ]
+}

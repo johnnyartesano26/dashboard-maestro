@@ -277,7 +277,7 @@
     <button class="tab-btn" data-tab="conciliacion" onclick="switchTab('conciliacion')">🔔 Conciliación Pagos</button>
     <button class="tab-btn" data-tab="inventario" onclick="switchTab('inventario')">🍺 Inventario</button>
     <button class="tab-btn" data-tab="ventas" onclick="switchTab('ventas')">💰 Ventas</button>
-    <button class="tab-btn" data-tab="alegra" onclick="switchTab('alegra')">📈 Gráficas Alegra 🔒</button>
+    <button class="tab-btn" data-tab="alegra" onclick="switchTab('alegra')">📈 Gráficas Alegra</button>
     <button class="tab-btn" data-tab="clientes" onclick="switchTab('clientes')">👥 Análisis de Clientes</button>
     <button class="tab-btn" data-tab="notascredito" onclick="switchTab('notascredito')">📝 Notas Crédito</button>
   </div>
@@ -768,21 +768,6 @@ function copiarSync() {
 <!-- ═══════════════ TOAST ═══════════════ -->
 <div class="toast" id="toast"></div>
 
-<!-- ═══════════════ MODAL CLAVE ALEGRA ═══════════════ -->
-<div class="lock-overlay" id="lockModal">
-  <div class="lock-box">
-    <h3>🔒 Gráficas Alegra protegidas</h3>
-    <p>Ingresa la clave para ver las ventas anuales de Alegra.</p>
-    <div class="lock-error" id="lockError">🔒 Clave incorrecta. Intenta de nuevo.</div>
-    <input type="password" id="lockInput" placeholder="Clave" autocomplete="off"
-           onkeydown="if(event.key==='Enter')desbloquearAlegra()">
-    <div class="lock-actions">
-      <button class="lock-cancel" onclick="cerrarModalAlegra()">Cancelar</button>
-      <button class="lock-ok" onclick="desbloquearAlegra()">Desbloquear</button>
-    </div>
-  </div>
-</div>
-
 <script>
 // ═══════════════════════════════════════════════════
 // GLOBAL STATE
@@ -864,10 +849,6 @@ function actualizarEtiquetasRango() {
 // TAB NAVIGATION
 // ═══════════════════════════════════════════════════
 function switchTab(name) {
-  if (name === 'alegra' && sessionStorage.getItem('alegra_unlock') !== '1') {
-    abrirModalAlegra();
-    return;
-  }
   document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
   document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
   document.getElementById('tab-' + name).classList.add('active');
@@ -919,39 +900,6 @@ function metaAnual(anio) {
   const m = catalogoData && catalogoData.metas_anuales;
   const v = m ? m[String(anio)] : null;
   return (v === null || v === undefined) ? null : Number(v);
-}
-
-// Clave de acceso a la pestaña (SHA-256 de "Arrozquemado01!")
-const CLAVE_ALEGRA_HASH = '7532250468e304a66a42feb89dbd34588340d6978ca2ac8ae5dc8991cb0563f1';
-
-async function sha256(str) {
-  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(str));
-  return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
-}
-
-function abrirModalAlegra() {
-  document.getElementById('lockModal').style.display = 'flex';
-  document.getElementById('lockInput').value = '';
-  document.getElementById('lockError').style.display = 'none';
-  document.getElementById('lockInput').focus();
-}
-
-function cerrarModalAlegra() {
-  document.getElementById('lockModal').style.display = 'none';
-}
-
-async function desbloquearAlegra() {
-  const input = document.getElementById('lockInput');
-  const hash = await sha256(input.value.trim());
-  if (hash === CLAVE_ALEGRA_HASH) {
-    sessionStorage.setItem('alegra_unlock', '1');
-    cerrarModalAlegra();
-    switchTab('alegra');
-  } else {
-    document.getElementById('lockError').style.display = 'block';
-    input.value = '';
-    input.focus();
-  }
 }
 
 async function initAlegra() {

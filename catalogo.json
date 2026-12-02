@@ -1,6 +1,6 @@
 {
   "proyecto": "Madre Monte — Catálogo de Datos",
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-02",
   "metas_anuales": {
     "2026": 527000000,
     "2027": 1600000000
@@ -206,15 +206,27 @@
     {
       "mes": "Noviembre 2026",
       "ventas_bar": {
-        "total_ventas": 25514200,
-        "dias_con_dato": 30,
-        "promedio_diario": 850473,
-        "crecimiento": 8.3,
+        "total_ventas": 26051200,
+        "dias_con_dato": 31,
+        "promedio_diario": 840361,
+        "crecimiento": 10.6,
         "meta_mes": 26000000
       },
       "inventario": null,
       "facturacion": {
         "archivo": "data/facturas_2026-11.json"
+      }
+    },
+    {
+      "mes": "Diciembre 2026",
+      "ventas_bar": {
+        "total_ventas": 1043000,
+        "dias_con_dato": 1,
+        "promedio_diario": 1043000
+      },
+      "inventario": null,
+      "facturacion": {
+        "archivo": "data/facturas_2026-12.json"
       }
     }
   ],

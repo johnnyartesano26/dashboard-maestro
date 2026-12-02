@@ -1,0 +1,170 @@
+{
+  "fecha": "2026-12-02",
+  "total": 23,
+  "monto": 1385260,
+  "drafts": 0,
+  "drafts_monto": 0,
+  "facturas": [
+    {
+      "id": "6098",
+      "cliente": "Consumidor Final",
+      "total": 295000,
+      "status": "closed",
+      "fecha": "2026-12-02"
+    },
+    {
+      "id": "6097",
+      "cliente": "Consumidor Final",
+      "total": 168000,
+      "status": "closed",
+      "fecha": "2026-12-02"
+    },
+    {
+      "id": "6096",
+      "cliente": "Consumidor Final",
+      "total": 70000,
+      "status": "closed",
+      "fecha": "2026-12-01"
+    },
+    {
+      "id": "6095",
+      "cliente": "Consumidor Final",
+      "total": 8000,
+      "status": "closed",
+      "fecha": "2026-12-01"
+    },
+    {
+      "id": "6094",
+      "cliente": "Consumidor Final",
+      "total": 30000,
+      "status": "closed",
+      "fecha": "2026-12-01"
+    },
+    {
+      "id": "6093",
+      "cliente": "Consumidor Final",
+      "total": 13000,
+      "status": "closed",
+      "fecha": "2026-12-01"
+    },
+    {
+      "id": "6092",
+      "cliente": "Consumidor Final",
+      "total": 26000,
+      "status": "closed",
+      "fecha": "2026-12-01"
+    },
+    {
+      "id": "6091",
+      "cliente": "Consumidor Final",
+      "total": 34000,
+      "status": "closed",
+      "fecha": "2026-12-01"
+    },
+    {
+      "id": "6090",
+      "cliente": "Consumidor Final",
+      "total": 103000,
+      "status": "closed",
+      "fecha": "2026-12-01"
+    },
+    {
+      "id": "6089",
+      "cliente": "Consumidor Final",
+      "total": 44000,
+      "status": "closed",
+      "fecha": "2026-12-01"
+    },
+    {
+      "id": "6088",
+      "cliente": "Consumidor Final",
+      "total": 30000,
+      "status": "closed",
+      "fecha": "2026-12-01"
+    },
+    {
+      "id": "6087",
+      "cliente": "Consumidor Final",
+      "total": 36000,
+      "status": "closed",
+      "fecha": "2026-12-01"
+    },
+    {
+      "id": "6086",
+      "cliente": "Consumidor Final",
+      "total": 20000,
+      "status": "closed",
+      "fecha": "2026-12-01"
+    },
+    {
+      "id": "6085",
+      "cliente": "Consumidor Final",
+      "total": 15000,
+      "status": "closed",
+      "fecha": "2026-12-01"
+    },
+    {
+      "id": "6084",
+      "cliente": "Consumidor Final",
+      "total": 24000,
+      "status": "closed",
+      "fecha": "2026-12-01"
+    },
+    {
+      "id": "6083",
+      "cliente": "Consumidor Final",
+      "total": 71500,
+      "status": "closed",
+      "fecha": "2026-12-01"
+    },
+    {
+      "id": "6082",
+      "cliente": "Consumidor Final",
+      "total": 18000,
+      "status": "closed",
+      "fecha": "2026-12-01"
+    },
+    {
+      "id": "6081",
+      "cliente": "Consumidor Final",
+      "total": 27000,
+      "status": "closed",
+      "fecha": "2026-12-01"
+    },
+    {
+      "id": "6080",
+      "cliente": "Consumidor Final",
+      "total": 35000,
+      "status": "closed",
+      "fecha": "2026-12-01"
+    },
+    {
+      "id": "6079",
+      "cliente": "Consumidor Final",
+      "total": 12000,
+      "status": "closed",
+      "fecha": "2026-12-01"
+    },
+    {
+      "id": "6078",
+      "cliente": "Consumidor Final",
+      "total": 13000,
+      "status": "closed",
+      "fecha": "2026-12-01"
+    },
+    {
+      "id": "6077",
+      "cliente": "Consumidor Final",
+      "total": 38000,
+      "status": "closed",
+      "fecha": "2026-12-01"
+    },
+    {
+      "id": "6076",
+      "cliente": "GOMEZ DE MARINILLA S.A.S. (LAURELES PLAZA 2° PARQUE)",
+      "total": 254760,
+      "status": "open",
+      "fecha": "2026-12-01"
+    }
+  ]
+}

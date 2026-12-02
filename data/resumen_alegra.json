@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-01 16:33:31",
+  "generado": "2026-12-02 14:08:54",
   "anio": 2026,
   "kpis": {
-    "total_anual": 566691974,
-    "num_facturas": 4375,
-    "ticket_promedio": 129530
+    "total_anual": 568077234,
+    "num_facturas": 4398,
+    "ticket_promedio": 129167
   },
   "por_mes": {
     "2026-01": {
@@ -50,6 +50,10 @@
     "2026-11": {
       "total": 66476809,
       "count": 496
+    },
+    "2026-12": {
+      "total": 1385260,
+      "count": 23
     }
   },
   "por_mes_bar": {
@@ -96,6 +100,10 @@
     "2026-11": {
       "total": 29519687,
       "count": 445
+    },
+    "2026-12": {
+      "total": 1130500,
+      "count": 22
     }
   },
   "por_mes_externo": {
@@ -142,6 +150,10 @@
     "2026-11": {
       "total": 36957122,
       "count": 51
+    },
+    "2026-12": {
+      "total": 254760,
+      "count": 1
     }
   },
   "por_mes_factura": {
@@ -188,6 +200,10 @@
     "2026-11": {
       "total": 65888309,
       "count": 496
+    },
+    "2026-12": {
+      "total": 1373260,
+      "count": 23
     }
   },
   "por_mes_domicilio": {
@@ -234,20 +250,24 @@
     "2026-11": {
       "total": 588500,
       "count": 43
+    },
+    "2026-12": {
+      "total": 12000,
+      "count": 1
     }
   },
   "por_estado": {
     "closed": {
-      "total": 461009053,
-      "count": 4186
+      "total": 462139553,
+      "count": 4208
     },
     "draft": {
       "total": 8906280,
       "count": 13
     },
     "open": {
-      "total": 95962542,
-      "count": 161
+      "total": 96217302,
+      "count": 162
     },
     "void": {
       "total": 814099,
@@ -264,32 +284,32 @@
       "unidades": 4231
     },
     "Cerveza American IPA - Vagabundo": {
-      "total": 42591395,
-      "unidades": 2338
+      "total": 42648395,
+      "unidades": 2341
     },
     "Cerveza en botella Irish Red Ale - Mística": {
-      "total": 33969359,
-      "unidades": 3450
+      "total": 34090739,
+      "unidades": 3462
     },
     "Cerveza en botella Stout - Sangre Negra": {
       "total": 33326165,
       "unidades": 3359
     },
     "Cerveza en botella Golden Ale - Siempre Viva": {
-      "total": 30407877,
-      "unidades": 3095
+      "total": 30529257,
+      "unidades": 3107
+    },
+    "Cerveza Irish Red Ale - Mística": {
+      "total": 25992396,
+      "unidades": 1669
     },
     "Experiencia de cata de cerveza": {
       "total": 25931104,
       "unidades": 5
     },
-    "Cerveza Irish Red Ale - Mística": {
-      "total": 25732396,
-      "unidades": 1649
-    },
     "Cerveza Golden Ale - Siempre Viva": {
-      "total": 22763397,
-      "unidades": 1478
+      "total": 22815397,
+      "unidades": 1482
     },
     "Cerveza por litro American India Pale Ale - Vagabundo": {
       "total": 21793095,
@@ -324,8 +344,8 @@
       "unidades": 420
     },
     "Cerveza industrial": {
-      "total": 8714500,
-      "unidades": 1258
+      "total": 8830500,
+      "unidades": 1274
     },
     "Fermentado": {
       "total": 7497000,
@@ -336,20 +356,20 @@
       "unidades": 652
     },
     "Domicilio": {
-      "total": 6062701,
-      "unidades": 453
+      "total": 6074701,
+      "unidades": 454
     },
     "Jarra IPA": {
       "total": 5854000,
       "unidades": 88
     },
     "Soda saborizada": {
-      "total": 5324886,
-      "unidades": 533
+      "total": 5394886,
+      "unidades": 540
     },
     "Jarra Irish Red Ale": {
-      "total": 5233994,
-      "unidades": 92
+      "total": 5293994,
+      "unidades": 93
     },
     "Chope de vino": {
       "total": 4474000,
@@ -368,8 +388,8 @@
       "unidades": 212
     },
     "Papas y plátanos chips": {
-      "total": 3769467,
-      "unidades": 557
+      "total": 3783465,
+      "unidades": 559
     },
     "Jarra Stout": {
       "total": 3112600,
@@ -387,25 +407,25 @@
       "total": 2139500,
       "unidades": 145
     },
+    "Jarra Hidromiel": {
+      "total": 2091000,
+      "unidades": 23
+    },
     "B Botella Golden Ale": {
       "total": 2042999,
       "unidades": 132
+    },
+    "Soda": {
+      "total": 1997000,
+      "unidades": 333
     },
     "B Botella IPA": {
       "total": 1990999,
       "unidades": 112
     },
-    "Soda": {
-      "total": 1949000,
-      "unidades": 325
-    },
     "Evento banda": {
       "total": 1911040,
       "unidades": 112
-    },
-    "Jarra Hidromiel": {
-      "total": 1895000,
-      "unidades": 21
     },
     "Cerveza invitada": {
       "total": 1841000,
@@ -443,6 +463,10 @@
       "total": 1126988,
       "unidades": 114
     },
+    "Americano": {
+      "total": 1126000,
+      "unidades": 160
+    },
     "Patacones con guacamole": {
       "total": 1109000,
       "unidades": 110
@@ -450,10 +474,6 @@
     "Tabla de quesos": {
       "total": 1105000,
       "unidades": 32
-    },
-    "Americano": {
-      "total": 1102000,
-      "unidades": 156
     },
     "Cañita de barril Golden Ale - Siempre Viva": {
       "total": 1081982,
@@ -471,13 +491,13 @@
       "total": 960000,
       "unidades": 85
     },
+    "Coca cola 400 mL": {
+      "total": 936000,
+      "unidades": 125
+    },
     "Limonadas: Coco, lyche, cereza, hierbabuena": {
       "total": 934799,
       "unidades": 78
-    },
-    "Coca cola 400 mL": {
-      "total": 920000,
-      "unidades": 123
     },
     "Finster": {
       "total": 858982,
@@ -511,6 +531,10 @@
       "total": 612000,
       "unidades": 9
     },
+    "Locos por las polas - Invitadas": {
+      "total": 559000,
+      "unidades": 43
+    },
     "Cañita de barril American Pale Ale - Cienfuegos": {
       "total": 543992,
       "unidades": 54
@@ -526,10 +550,6 @@
     "Invitada IPA La Barbarie": {
       "total": 456000,
       "unidades": 24
-    },
-    "Locos por las polas - Invitadas": {
-      "total": 429000,
-      "unidades": 33
     },
     "Cerveza esclavos": {
       "total": 382500,
@@ -630,8 +650,8 @@
   },
   "por_cliente": {
     "Consumidor Final": {
-      "total": 267248788,
-      "count": 3813
+      "total": 268379288,
+      "count": 3835
     },
     "JUAN CARLOS ORREGO ZAPATA": {
       "total": 51865145,
@@ -945,6 +965,10 @@
       "total": 523230,
       "count": 2
     },
+    "GOMEZ DE MARINILLA S.A.S. (LAURELES PLAZA 2° PARQUE)": {
+      "total": 509520,
+      "count": 2
+    },
     "Buena Birra Social Club S.A.S": {
       "total": 499800,
       "count": 1
@@ -1022,10 +1046,6 @@
       "count": 1
     },
     "GOMEZ DE MARINILLA S.A.S. (LA PAMPA INTERPLAZA)": {
-      "total": 254760,
-      "count": 1
-    },
-    "GOMEZ DE MARINILLA S.A.S. (LAURELES PLAZA 2° PARQUE)": {
       "total": 254760,
       "count": 1
     },

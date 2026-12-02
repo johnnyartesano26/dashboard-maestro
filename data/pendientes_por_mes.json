@@ -1,35 +1,499 @@
 {
-  "generado": "2026-10-23 12:15:58",
+  "generado": "2026-12-02 14:09:07",
   "anio": "2026",
-  "total_abiertas": 129,
-  "total_anio": 109,
+  "total_abiertas": 182,
+  "total_anio": 162,
   "meses": [
+    {
+      "mes": "2026-12",
+      "label": "Diciembre 2026",
+      "count": 1,
+      "monto": 254760,
+      "facturas": [
+        {
+          "numero": "FE890",
+          "cliente": "GOMEZ DE MARINILLA S.A.S. (LAURELES PLAZA 2° PARQUE)",
+          "fecha": "2026-12-01",
+          "total": 254760,
+          "balance": 254760
+        }
+      ]
+    },
+    {
+      "mes": "2026-11",
+      "label": "Noviembre 2026",
+      "count": 49,
+      "monto": 36782887,
+      "facturas": [
+        {
+          "numero": "FE889",
+          "cliente": "SAMUEL DAVID GAMBA LUQUE",
+          "fecha": "2026-11-30",
+          "total": 267040,
+          "balance": 267040
+        },
+        {
+          "numero": "FE888",
+          "cliente": "Leonardo Gaitan Zuluaga",
+          "fecha": "2026-11-30",
+          "total": 369000,
+          "balance": 369000
+        },
+        {
+          "numero": "FE887",
+          "cliente": "MIX DE LA VILLA",
+          "fecha": "2026-11-30",
+          "total": 131380,
+          "balance": 131380
+        },
+        {
+          "numero": "FE886",
+          "cliente": "Azucena (HOUSE OF DEMONS) Rallon Benjumea",
+          "fecha": "2026-11-30",
+          "total": 269040,
+          "balance": 269040
+        },
+        {
+          "numero": "FE885",
+          "cliente": "Martin La Vendimia Emilio Jaramillo Marín",
+          "fecha": "2026-11-30",
+          "total": 529080,
+          "balance": 529080
+        },
+        {
+          "numero": "FE884",
+          "cliente": "GRUPO BACCHUS S.A.S",
+          "fecha": "2026-11-30",
+          "total": 141380,
+          "balance": 141380
+        },
+        {
+          "numero": "FE883",
+          "cliente": "SELMA MED S.A.S",
+          "fecha": "2026-11-30",
+          "total": 1562240,
+          "balance": 1562240
+        },
+        {
+          "numero": "FE882",
+          "cliente": "Caja de Compensación Familiar de Antioquia - Comfama",
+          "fecha": "2026-11-30",
+          "total": 7972524,
+          "balance": 7972524
+        },
+        {
+          "numero": "FE881",
+          "cliente": "FUNGI LIFE COLOMBIA S.A.S",
+          "fecha": "2026-11-30",
+          "total": 7497000,
+          "balance": 7497000
+        },
+        {
+          "numero": "FE880",
+          "cliente": "CAROLINA CROVO SIERRA",
+          "fecha": "2026-11-30",
+          "total": 259900,
+          "balance": 259900
+        },
+        {
+          "numero": "FE879",
+          "cliente": "DANIEL SCHMUTTE",
+          "fecha": "2026-11-29",
+          "total": 404700,
+          "balance": 404700
+        },
+        {
+          "numero": "FE877",
+          "cliente": "SEVEN MINIMERCADO",
+          "fecha": "2026-11-28",
+          "total": 259900,
+          "balance": 259900
+        },
+        {
+          "numero": "FE876",
+          "cliente": "ALTANA ROOFTOP S.A.S",
+          "fecha": "2026-11-27",
+          "total": 721265,
+          "balance": 721265
+        },
+        {
+          "numero": "FE875",
+          "cliente": "JUAN CARLOS ORREGO ZAPATA",
+          "fecha": "2026-11-27",
+          "total": 1277057,
+          "balance": 1277057
+        },
+        {
+          "numero": "FE874",
+          "cliente": "SELMA MED S.A.S",
+          "fecha": "2026-11-27",
+          "total": 828960,
+          "balance": 828960
+        },
+        {
+          "numero": "FE873",
+          "cliente": "SAMUEL DAVID GAMBA LUQUE",
+          "fecha": "2026-11-25",
+          "total": 269420,
+          "balance": 269420
+        },
+        {
+          "numero": "FE872",
+          "cliente": "PINEA S.A.S",
+          "fecha": "2026-11-25",
+          "total": 198830,
+          "balance": 198830
+        },
+        {
+          "numero": "FE871",
+          "cliente": "ANTHONY CRAIG WATSON",
+          "fecha": "2026-11-21",
+          "total": 264280,
+          "balance": 264280
+        },
+        {
+          "numero": "FE870",
+          "cliente": "DANIEL SCHMUTTE",
+          "fecha": "2026-11-21",
+          "total": 390420,
+          "balance": 390420
+        },
+        {
+          "numero": "FE869",
+          "cliente": "JUAN ESTEBAN GOMEZ MORENO",
+          "fecha": "2026-11-21",
+          "total": 564780,
+          "balance": 564780
+        },
+        {
+          "numero": "FE868",
+          "cliente": "PATRICIA MELO GONZALEZ",
+          "fecha": "2026-11-19",
+          "total": 220250,
+          "balance": 220250
+        },
+        {
+          "numero": "FE867",
+          "cliente": "JUAN CARLOS ORREGO ZAPATA",
+          "fecha": "2026-11-18",
+          "total": 1279057,
+          "balance": 1279057
+        },
+        {
+          "numero": "FE866",
+          "cliente": "FUNDACION JARDIN BOTANICO \"JOAQUIN ANTONIO URIBE\" DE MEDELLIN",
+          "fecha": "2026-11-18",
+          "total": 249900,
+          "balance": 249900
+        },
+        {
+          "numero": "FE865",
+          "cliente": "MIX DE LA VILLA",
+          "fecha": "2026-11-18",
+          "total": 256330,
+          "balance": 256330
+        },
+        {
+          "numero": "FE864",
+          "cliente": "PINEA S.A.S",
+          "fecha": "2026-11-18",
+          "total": 371095,
+          "balance": 371095
+        },
+        {
+          "numero": "FE863",
+          "cliente": "JUAN CARLOS ORREGO ZAPATA",
+          "fecha": "2026-11-17",
+          "total": 1272057,
+          "balance": 1272057
+        },
+        {
+          "numero": "FE862",
+          "cliente": "LOREPA AREPAS SAS",
+          "fecha": "2026-11-17",
+          "total": 249900,
+          "balance": 249900
+        },
+        {
+          "numero": "FE860",
+          "cliente": "DANIEL SCHMUTTE",
+          "fecha": "2026-11-14",
+          "total": 527580,
+          "balance": 527580
+        },
+        {
+          "numero": "FE859",
+          "cliente": "ERICA TATIANA CANO",
+          "fecha": "2026-11-13",
+          "total": 94605,
+          "balance": 94605
+        },
+        {
+          "numero": "FE858",
+          "cliente": "SAMUEL DAVID GAMBA LUQUE",
+          "fecha": "2026-11-13",
+          "total": 274180,
+          "balance": 274180
+        },
+        {
+          "numero": "FE857",
+          "cliente": "CECILIA ALICIA BRAVO DE NOHAVA",
+          "fecha": "2026-11-13",
+          "total": 390420,
+          "balance": 390420
+        },
+        {
+          "numero": "FE856",
+          "cliente": "JUAN ESTEBAN GOMEZ MORENO",
+          "fecha": "2026-11-13",
+          "total": 519560,
+          "balance": 519560
+        },
+        {
+          "numero": "FE855",
+          "cliente": "PINEA S.A.S",
+          "fecha": "2026-11-12",
+          "total": 215490,
+          "balance": 215490
+        },
+        {
+          "numero": "FE854",
+          "cliente": "SELMA MED S.A.S",
+          "fecha": "2026-11-11",
+          "total": 1285920,
+          "balance": 1285920
+        },
+        {
+          "numero": "FE853",
+          "cliente": "Consumidor Final",
+          "fecha": "2026-11-11",
+          "total": 51765,
+          "balance": 51765
+        },
+        {
+          "numero": "FE852",
+          "cliente": "SEVEN MINIMERCADO",
+          "fecha": "2026-11-11",
+          "total": 259900,
+          "balance": 259900
+        },
+        {
+          "numero": "FE851",
+          "cliente": "Leonardo Gaitan Zuluaga",
+          "fecha": "2026-11-11",
+          "total": 365430,
+          "balance": 365430
+        },
+        {
+          "numero": "FE850",
+          "cliente": "ORRO S.A.S. Los Patios Boutique",
+          "fecha": "2026-11-10",
+          "total": 269040,
+          "balance": 269040
+        },
+        {
+          "numero": "FE849",
+          "cliente": "CAROLINA CROVO SIERRA",
+          "fecha": "2026-11-09",
+          "total": 259900,
+          "balance": 259900
+        },
+        {
+          "numero": "FE848",
+          "cliente": "THC GROUP SAS",
+          "fecha": "2026-11-09",
+          "total": 150660,
+          "balance": 150660
+        },
+        {
+          "numero": "FE847",
+          "cliente": "Martin La Vendimia Emilio Jaramillo Marín",
+          "fecha": "2026-11-09",
+          "total": 514800,
+          "balance": 514800
+        },
+        {
+          "numero": "FE846",
+          "cliente": "ORLANDO VICENTE CEBALLOS ROMERO",
+          "fecha": "2026-11-09",
+          "total": 264900,
+          "balance": 264900
+        },
+        {
+          "numero": "FE845",
+          "cliente": "Jairo licorera Kanana Acevedo Sanchez",
+          "fecha": "2026-11-09",
+          "total": 263710,
+          "balance": 263710
+        },
+        {
+          "numero": "FE844",
+          "cliente": "JUAN ESTEBAN GOMEZ MORENO",
+          "fecha": "2026-11-07",
+          "total": 402940,
+          "balance": 402940
+        },
+        {
+          "numero": "FE843",
+          "cliente": "DANIEL SCHMUTTE",
+          "fecha": "2026-11-07",
+          "total": 527580,
+          "balance": 527580
+        },
+        {
+          "numero": "FE842",
+          "cliente": "SAMUEL DAVID GAMBA LUQUE",
+          "fecha": "2026-11-05",
+          "total": 274180,
+          "balance": 274180
+        },
+        {
+          "numero": "FE841",
+          "cliente": "PINEA S.A.S",
+          "fecha": "2026-11-05",
+          "total": 276180,
+          "balance": 276180
+        },
+        {
+          "numero": "FE840",
+          "cliente": "JUAN CARLOS ORREGO ZAPATA",
+          "fecha": "2026-11-01",
+          "total": 1253082,
+          "balance": 1253082
+        },
+        {
+          "numero": "FE833",
+          "cliente": "ANTHONY CRAIG WATSON",
+          "fecha": "2026-11-10",
+          "total": 264280,
+          "balance": 264280
+        }
+      ]
+    },
     {
       "mes": "2026-10",
       "label": "Octubre 2026",
-      "count": 28,
-      "monto": 11890014,
+      "count": 34,
+      "monto": 12562242,
       "facturas": [
+        {
+          "numero": "FE838",
+          "cliente": "PINEA S.A.S",
+          "fecha": "2026-10-31",
+          "total": 196450,
+          "balance": 196450
+        },
+        {
+          "numero": "FE837",
+          "cliente": "JUAN ESTEBAN GOMEZ MORENO",
+          "fecha": "2026-10-31",
+          "total": 500520,
+          "balance": 500520
+        },
+        {
+          "numero": "FE836",
+          "cliente": "CEMIEL SAS (Papi Tienda)",
+          "fecha": "2026-10-31",
+          "total": 516560,
+          "balance": 516560
+        },
+        {
+          "numero": "FE835",
+          "cliente": "SEBASTIAN KILBY RESTREPO",
+          "fecha": "2026-10-31",
+          "total": 385660,
+          "balance": 385660
+        },
+        {
+          "numero": "FE834",
+          "cliente": "CECILIA ALICIA BRAVO DE NOHAVA",
+          "fecha": "2026-10-31",
+          "total": 471340,
+          "balance": 471340
+        },
+        {
+          "numero": "FE831",
+          "cliente": "GRUPO BACCHUS S.A.S",
+          "fecha": "2026-10-29",
+          "total": 566210,
+          "balance": 566210
+        },
+        {
+          "numero": "FE830",
+          "cliente": "CAROLINA CROVO SIERRA",
+          "fecha": "2026-10-29",
+          "total": 263470,
+          "balance": 263470
+        },
+        {
+          "numero": "FE829",
+          "cliente": "DANIEL SCHMUTTE",
+          "fecha": "2026-10-29",
+          "total": 648960,
+          "balance": 648960
+        },
+        {
+          "numero": "FE826",
+          "cliente": "PINEA S.A.S",
+          "fecha": "2026-10-27",
+          "total": 261900,
+          "balance": 261900
+        },
+        {
+          "numero": "FE825",
+          "cliente": "Leonardo Gaitan Zuluaga",
+          "fecha": "2026-10-26",
+          "total": 511900,
+          "balance": 146875
+        },
+        {
+          "numero": "FE823",
+          "cliente": "GOMEZ DE MARINILLA S.A.S. (LA PAMPA PROVENZA)",
+          "fecha": "2026-10-24",
+          "total": 254760,
+          "balance": 254760
+        },
+        {
+          "numero": "FE822",
+          "cliente": "GOMEZ DE MARINILLA S.A.S. (LA PAMPA INTERPLAZA)",
+          "fecha": "2026-10-24",
+          "total": 254760,
+          "balance": 254760
+        },
+        {
+          "numero": "FE821",
+          "cliente": "ORRO S.A.S. Los Patios Boutique",
+          "fecha": "2026-10-24",
+          "total": 276180,
+          "balance": 276180
+        },
+        {
+          "numero": "FE820",
+          "cliente": "PINEA S.A.S",
+          "fecha": "2026-10-24",
+          "total": 272610,
+          "balance": 272610
+        },
+        {
+          "numero": "FE818",
+          "cliente": "GOMEZ DE MARINILLA S.A.S. (LAURELES PLAZA 2° PARQUE)",
+          "fecha": "2026-10-23",
+          "total": 254760,
+          "balance": 254760
+        },
+        {
+          "numero": "FE817",
+          "cliente": "GOMEZ DE MARINILLA S.A.S. (LA PAMPA AV JARDIN)",
+          "fecha": "2026-10-23",
+          "total": 254760,
+          "balance": 254760
+        },
         {
           "numero": "FE816",
           "cliente": "JUAN ESTEBAN GOMEZ MORENO",
           "fecha": "2026-10-22",
           "total": 529080,
           "balance": 529080
-        },
-        {
-          "numero": "FE814",
-          "cliente": "PATRICIA MELO GONZALEZ",
-          "fecha": "2026-10-21",
-          "total": 220250,
-          "balance": 220250
-        },
-        {
-          "numero": "FE813",
-          "cliente": "PINEA S.A.S",
-          "fecha": "2026-10-20",
-          "total": 450230,
-          "balance": 450230
         },
         {
           "numero": "FE807",
@@ -53,27 +517,6 @@
           "balance": 800400
         },
         {
-          "numero": "FE804",
-          "cliente": "JUAN CARLOS ORREGO ZAPATA",
-          "fecha": "2026-10-19",
-          "total": 1257057,
-          "balance": 1257057
-        },
-        {
-          "numero": "FE803",
-          "cliente": "SAMUEL DAVID GAMBA LUQUE",
-          "fecha": "2026-10-19",
-          "total": 542360,
-          "balance": 542360
-        },
-        {
-          "numero": "FE802",
-          "cliente": "PINEA S.A.S",
-          "fecha": "2026-10-19",
-          "total": 269040,
-          "balance": 269040
-        },
-        {
           "numero": "FE799",
           "cliente": "JUAN CARLOS ORREGO ZAPATA",
           "fecha": "2026-10-15",
@@ -88,39 +531,11 @@
           "balance": 544550
         },
         {
-          "numero": "FE797",
-          "cliente": "ANTHONY CRAIG WATSON",
-          "fecha": "2026-10-15",
-          "total": 266660,
-          "balance": 266660
-        },
-        {
-          "numero": "FE794",
-          "cliente": "SELMA MED S.A.S",
-          "fecha": "2026-10-13",
-          "total": 529080,
-          "balance": 529080
-        },
-        {
           "numero": "FE793",
           "cliente": "Corporación Cultural MARABUNTAS",
           "fecha": "2026-10-13",
           "total": 263710,
           "balance": 263710
-        },
-        {
-          "numero": "FE792",
-          "cliente": "Azucena (HOUSE OF DEMONS) Rallon Benjumea",
-          "fecha": "2026-10-13",
-          "total": 329730,
-          "balance": 329730
-        },
-        {
-          "numero": "FE790",
-          "cliente": "METAMORFOSIS MEDELLÍN S.A.S.",
-          "fecha": "2026-10-13",
-          "total": 257760,
-          "balance": 257760
         },
         {
           "numero": "FE789",
@@ -165,13 +580,6 @@
           "balance": 248710
         },
         {
-          "numero": "FE780",
-          "cliente": "JUAN ESTEBAN GOMEZ MORENO",
-          "fecha": "2026-10-08",
-          "total": 731380,
-          "balance": 731380
-        },
-        {
           "numero": "FE774",
           "cliente": "Daniela Ruiz Ricardo",
           "fecha": "2026-10-05",
@@ -211,8 +619,8 @@
     {
       "mes": "2026-09",
       "label": "Septiembre 2026",
-      "count": 16,
-      "monto": 6528693,
+      "count": 13,
+      "monto": 4935438,
       "facturas": [
         {
           "numero": "FE761",
@@ -243,13 +651,6 @@
           "balance": 146255
         },
         {
-          "numero": "FE755",
-          "cliente": "JUAN ESTEBAN GOMEZ MORENO",
-          "fecha": "2026-09-29",
-          "total": 613570,
-          "balance": 613570
-        },
-        {
           "numero": "FE754",
           "cliente": "PINEA S.A.S",
           "fecha": "2026-09-29",
@@ -269,20 +670,6 @@
           "fecha": "2026-09-29",
           "total": 329730,
           "balance": 329730
-        },
-        {
-          "numero": "FE740",
-          "cliente": "FUNDACION JARDIN BOTANICO \"JOAQUIN ANTONIO URIBE\" DE MEDELLIN",
-          "fecha": "2026-09-19",
-          "total": 465885,
-          "balance": 465885
-        },
-        {
-          "numero": "FE734",
-          "cliente": "JUAN ESTEBAN GOMEZ MORENO",
-          "fecha": "2026-09-17",
-          "total": 513800,
-          "balance": 513800
         },
         {
           "numero": "FE730",

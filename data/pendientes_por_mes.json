@@ -1,15 +1,29 @@
 {
-  "generado": "2026-12-02 14:09:07",
+  "generado": "2026-12-03 16:52:00",
   "anio": "2026",
-  "total_abiertas": 182,
-  "total_anio": 162,
+  "total_abiertas": 184,
+  "total_anio": 164,
   "meses": [
     {
       "mes": "2026-12",
       "label": "Diciembre 2026",
-      "count": 1,
-      "monto": 254760,
+      "count": 3,
+      "monto": 934760,
       "facturas": [
+        {
+          "numero": "FE892",
+          "cliente": "PINEA S.A.S",
+          "fecha": "2026-12-03",
+          "total": 425240,
+          "balance": 425240
+        },
+        {
+          "numero": "FE891",
+          "cliente": "FUNDACION JARDIN BOTANICO \"JOAQUIN ANTONIO URIBE\" DE MEDELLIN",
+          "fecha": "2026-12-03",
+          "total": 254760,
+          "balance": 254760
+        },
         {
           "numero": "FE890",
           "cliente": "GOMEZ DE MARINILLA S.A.S. (LAURELES PLAZA 2° PARQUE)",

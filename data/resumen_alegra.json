@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-02 14:08:54",
+  "generado": "2026-12-03 16:51:48",
   "anio": 2026,
   "kpis": {
-    "total_anual": 568077234,
-    "num_facturas": 4398,
-    "ticket_promedio": 129167
+    "total_anual": 570002234,
+    "num_facturas": 4420,
+    "ticket_promedio": 128960
   },
   "por_mes": {
     "2026-01": {
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 1385260,
-      "count": 23
+      "total": 3310260,
+      "count": 45
     }
   },
   "por_mes_bar": {
@@ -102,8 +102,8 @@
       "count": 445
     },
     "2026-12": {
-      "total": 1130500,
-      "count": 22
+      "total": 2375500,
+      "count": 42
     }
   },
   "por_mes_externo": {
@@ -152,8 +152,8 @@
       "count": 51
     },
     "2026-12": {
-      "total": 254760,
-      "count": 1
+      "total": 934760,
+      "count": 3
     }
   },
   "por_mes_factura": {
@@ -202,8 +202,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 1373260,
-      "count": 23
+      "total": 3272760,
+      "count": 45
     }
   },
   "por_mes_domicilio": {
@@ -252,22 +252,22 @@
       "count": 43
     },
     "2026-12": {
-      "total": 12000,
-      "count": 1
+      "total": 37500,
+      "count": 3
     }
   },
   "por_estado": {
     "closed": {
-      "total": 462139553,
-      "count": 4208
+      "total": 463384553,
+      "count": 4228
     },
     "draft": {
       "total": 8906280,
       "count": 13
     },
     "open": {
-      "total": 96217302,
-      "count": 162
+      "total": 96897302,
+      "count": 164
     },
     "void": {
       "total": 814099,
@@ -280,56 +280,56 @@
       "unidades": 2646
     },
     "Cerveza en botella American India Pale Ale - Vagabundo": {
-      "total": 47135307,
-      "unidades": 4231
+      "total": 47203137,
+      "unidades": 4237
     },
     "Cerveza American IPA - Vagabundo": {
-      "total": 42648395,
-      "unidades": 2341
+      "total": 42743395,
+      "unidades": 2346
     },
     "Cerveza en botella Irish Red Ale - Mística": {
-      "total": 34090739,
-      "unidades": 3462
+      "total": 34232349,
+      "unidades": 3476
     },
     "Cerveza en botella Stout - Sangre Negra": {
-      "total": 33326165,
-      "unidades": 3359
+      "total": 33427315,
+      "unidades": 3369
     },
     "Cerveza en botella Golden Ale - Siempre Viva": {
-      "total": 30529257,
-      "unidades": 3107
+      "total": 30751787,
+      "unidades": 3129
     },
     "Cerveza Irish Red Ale - Mística": {
-      "total": 25992396,
-      "unidades": 1669
+      "total": 26095396,
+      "unidades": 1676
     },
     "Experiencia de cata de cerveza": {
       "total": 25931104,
       "unidades": 5
     },
     "Cerveza Golden Ale - Siempre Viva": {
-      "total": 22815397,
-      "unidades": 1482
+      "total": 22919397,
+      "unidades": 1490
     },
     "Cerveza por litro American India Pale Ale - Vagabundo": {
       "total": 21793095,
       "unidades": 973
     },
     "Cerveza Stout - Sangre Negra": {
-      "total": 18384096,
-      "unidades": 1043
+      "total": 18438096,
+      "unidades": 1046
     },
     "Cerveza APA - Cienfuegos": {
       "total": 17373798,
       "unidades": 996
     },
     "Cerveza en botella American Pale Ale - Cienfuegos": {
-      "total": 12726852,
-      "unidades": 1287
+      "total": 12848232,
+      "unidades": 1299
     },
     "Hidromiel - Bandada": {
-      "total": 11987000,
-      "unidades": 489
+      "total": 12087000,
+      "unidades": 493
     },
     "Cerveza por litro Golden Ale - Siempre Viva": {
       "total": 10019664,
@@ -356,28 +356,28 @@
       "unidades": 652
     },
     "Domicilio": {
-      "total": 6074701,
-      "unidades": 454
+      "total": 6100201,
+      "unidades": 456
     },
     "Jarra IPA": {
-      "total": 5854000,
-      "unidades": 88
+      "total": 5998000,
+      "unidades": 90
     },
     "Soda saborizada": {
-      "total": 5394886,
-      "unidades": 540
+      "total": 5414885,
+      "unidades": 542
     },
     "Jarra Irish Red Ale": {
-      "total": 5293994,
-      "unidades": 93
+      "total": 5393993,
+      "unidades": 95
     },
     "Chope de vino": {
       "total": 4474000,
       "unidades": 227
     },
     "Jarra Golden Ale": {
-      "total": 4379997,
-      "unidades": 78
+      "total": 4439997,
+      "unidades": 79
     },
     "Jarra APA": {
       "total": 4116000,
@@ -388,8 +388,8 @@
       "unidades": 212
     },
     "Papas y plátanos chips": {
-      "total": 3783465,
-      "unidades": 559
+      "total": 3846460,
+      "unidades": 568
     },
     "Jarra Stout": {
       "total": 3112600,
@@ -404,12 +404,16 @@
       "unidades": 128
     },
     "Cañita Hidromiel": {
-      "total": 2139500,
-      "unidades": 145
+      "total": 2169500,
+      "unidades": 147
     },
     "Jarra Hidromiel": {
       "total": 2091000,
       "unidades": 23
+    },
+    "B Botella IPA": {
+      "total": 2045999,
+      "unidades": 116
     },
     "B Botella Golden Ale": {
       "total": 2042999,
@@ -419,21 +423,17 @@
       "total": 1997000,
       "unidades": 333
     },
-    "B Botella IPA": {
-      "total": 1990999,
-      "unidades": 112
-    },
     "Evento banda": {
       "total": 1911040,
       "unidades": 112
     },
+    "B Botella APA": {
+      "total": 1865999,
+      "unidades": 110
+    },
     "Cerveza invitada": {
       "total": 1841000,
       "unidades": 118
-    },
-    "B Botella APA": {
-      "total": 1829999,
-      "unidades": 107
     },
     "Sampler x 4 cañitas": {
       "total": 1727500,
@@ -444,24 +444,24 @@
       "unidades": 33
     },
     "B Botella Irish Red Ale": {
-      "total": 1626999,
-      "unidades": 107
+      "total": 1639999,
+      "unidades": 108
     },
     "Cañita de barril American India Pale Ale - Vagabundo": {
-      "total": 1394997,
-      "unidades": 115
+      "total": 1442997,
+      "unidades": 119
     },
     "B Botella Stout": {
-      "total": 1208999,
-      "unidades": 73
+      "total": 1226999,
+      "unidades": 74
     },
     "Jarra Chope de vino": {
       "total": 1192997,
       "unidades": 16
     },
     "Cañita de barril Irish Red Ale - Mística": {
-      "total": 1126988,
-      "unidades": 114
+      "total": 1146987,
+      "unidades": 116
     },
     "Americano": {
       "total": 1126000,
@@ -476,8 +476,8 @@
       "unidades": 32
     },
     "Cañita de barril Golden Ale - Siempre Viva": {
-      "total": 1081982,
-      "unidades": 110
+      "total": 1101981,
+      "unidades": 112
     },
     "B Botella Chope de vino": {
       "total": 999000,
@@ -492,8 +492,8 @@
       "unidades": 85
     },
     "Coca cola 400 mL": {
-      "total": 936000,
-      "unidades": 125
+      "total": 944000,
+      "unidades": 126
     },
     "Limonadas: Coco, lyche, cereza, hierbabuena": {
       "total": 934799,
@@ -508,8 +508,12 @@
       "unidades": 15
     },
     "Kombucha": {
-      "total": 742000,
-      "unidades": 53
+      "total": 756000,
+      "unidades": 54
+    },
+    "Cañita de barril Stout - Sangre Negra": {
+      "total": 677993,
+      "unidades": 67
     },
     "Aguas frescas": {
       "total": 665993,
@@ -523,17 +527,13 @@
       "total": 648000,
       "unidades": 9
     },
-    "Cañita de barril Stout - Sangre Negra": {
-      "total": 647993,
-      "unidades": 64
+    "Locos por las polas - Invitadas": {
+      "total": 624000,
+      "unidades": 48
     },
     "Jarra Temporada / Invitadas": {
       "total": 612000,
       "unidades": 9
-    },
-    "Locos por las polas - Invitadas": {
-      "total": 559000,
-      "unidades": 43
     },
     "Cañita de barril American Pale Ale - Cienfuegos": {
       "total": 543992,
@@ -650,8 +650,8 @@
   },
   "por_cliente": {
     "Consumidor Final": {
-      "total": 268379288,
-      "count": 3835
+      "total": 269624288,
+      "count": 3855
     },
     "JUAN CARLOS ORREGO ZAPATA": {
       "total": 51865145,
@@ -665,13 +665,13 @@
       "total": 25801104,
       "count": 3
     },
+    "PINEA S.A.S": {
+      "total": 12751195,
+      "count": 40
+    },
     "DANIEL SCHMUTTE": {
       "total": 12747965,
       "count": 29
-    },
-    "PINEA S.A.S": {
-      "total": 12325955,
-      "count": 39
     },
     "Leonardo Gaitan Zuluaga": {
       "total": 10338751,
@@ -837,6 +837,10 @@
       "total": 1215490,
       "count": 6
     },
+    "FUNDACION JARDIN BOTANICO \"JOAQUIN ANTONIO URIBE\" DE MEDELLIN": {
+      "total": 1125840,
+      "count": 4
+    },
     "ALTANA ROOFTOP S.A.S": {
       "total": 1111685,
       "count": 2
@@ -856,10 +860,6 @@
     "CONSTRUCTORA ANROL S.A.S (Bar de Laureles)": {
       "total": 877165,
       "count": 4
-    },
-    "FUNDACION JARDIN BOTANICO \"JOAQUIN ANTONIO URIBE\" DE MEDELLIN": {
-      "total": 871080,
-      "count": 3
     },
     "Andrea Alvarez Ordoñez": {
       "total": 847780,

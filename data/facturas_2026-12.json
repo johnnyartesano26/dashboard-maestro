@@ -1,10 +1,164 @@
 {
-  "fecha": "2026-12-02",
-  "total": 23,
-  "monto": 1385260,
+  "fecha": "2026-12-03",
+  "total": 45,
+  "monto": 3310260,
   "drafts": 0,
   "drafts_monto": 0,
   "facturas": [
+    {
+      "id": "6120",
+      "cliente": "PINEA S.A.S",
+      "total": 425240,
+      "status": "open",
+      "fecha": "2026-12-03"
+    },
+    {
+      "id": "6119",
+      "cliente": "FUNDACION JARDIN BOTANICO \"JOAQUIN ANTONIO URIBE\" DE MEDELLIN",
+      "total": 254760,
+      "status": "open",
+      "fecha": "2026-12-03"
+    },
+    {
+      "id": "6118",
+      "cliente": "Consumidor Final",
+      "total": 65000,
+      "status": "closed",
+      "fecha": "2026-12-03"
+    },
+    {
+      "id": "6117",
+      "cliente": "Consumidor Final",
+      "total": 188000,
+      "status": "closed",
+      "fecha": "2026-12-03"
+    },
+    {
+      "id": "6116",
+      "cliente": "Consumidor Final",
+      "total": 13000,
+      "status": "closed",
+      "fecha": "2026-12-03"
+    },
+    {
+      "id": "6115",
+      "cliente": "Consumidor Final",
+      "total": 36000,
+      "status": "closed",
+      "fecha": "2026-12-03"
+    },
+    {
+      "id": "6114",
+      "cliente": "Consumidor Final",
+      "total": 38000,
+      "status": "closed",
+      "fecha": "2026-12-02"
+    },
+    {
+      "id": "6113",
+      "cliente": "Consumidor Final",
+      "total": 66000,
+      "status": "closed",
+      "fecha": "2026-12-02"
+    },
+    {
+      "id": "6112",
+      "cliente": "Consumidor Final",
+      "total": 13000,
+      "status": "closed",
+      "fecha": "2026-12-02"
+    },
+    {
+      "id": "6111",
+      "cliente": "Consumidor Final",
+      "total": 170000,
+      "status": "closed",
+      "fecha": "2026-12-02"
+    },
+    {
+      "id": "6110",
+      "cliente": "Consumidor Final",
+      "total": 39000,
+      "status": "closed",
+      "fecha": "2026-12-02"
+    },
+    {
+      "id": "6109",
+      "cliente": "Consumidor Final",
+      "total": 42000,
+      "status": "closed",
+      "fecha": "2026-12-02"
+    },
+    {
+      "id": "6108",
+      "cliente": "Consumidor Final",
+      "total": 39000,
+      "status": "closed",
+      "fecha": "2026-12-02"
+    },
+    {
+      "id": "6107",
+      "cliente": "Consumidor Final",
+      "total": 64000,
+      "status": "closed",
+      "fecha": "2026-12-02"
+    },
+    {
+      "id": "6106",
+      "cliente": "Consumidor Final",
+      "total": 50000,
+      "status": "closed",
+      "fecha": "2026-12-02"
+    },
+    {
+      "id": "6105",
+      "cliente": "Consumidor Final",
+      "total": 72000,
+      "status": "closed",
+      "fecha": "2026-12-02"
+    },
+    {
+      "id": "6104",
+      "cliente": "Consumidor Final",
+      "total": 32000,
+      "status": "closed",
+      "fecha": "2026-12-02"
+    },
+    {
+      "id": "6103",
+      "cliente": "Consumidor Final",
+      "total": 10000,
+      "status": "closed",
+      "fecha": "2026-12-02"
+    },
+    {
+      "id": "6102",
+      "cliente": "Consumidor Final",
+      "total": 10000,
+      "status": "closed",
+      "fecha": "2026-12-02"
+    },
+    {
+      "id": "6101",
+      "cliente": "Consumidor Final",
+      "total": 30000,
+      "status": "closed",
+      "fecha": "2026-12-02"
+    },
+    {
+      "id": "6100",
+      "cliente": "Consumidor Final",
+      "total": 160000,
+      "status": "closed",
+      "fecha": "2026-12-02"
+    },
+    {
+      "id": "6099",
+      "cliente": "Consumidor Final",
+      "total": 108000,
+      "status": "closed",
+      "fecha": "2026-12-02"
+    },
     {
       "id": "6098",
       "cliente": "Consumidor Final",

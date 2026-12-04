@@ -1,15 +1,22 @@
 {
-  "generado": "2026-12-03 16:52:00",
+  "generado": "2026-12-04 09:12:02",
   "anio": "2026",
-  "total_abiertas": 184,
-  "total_anio": 164,
+  "total_abiertas": 185,
+  "total_anio": 165,
   "meses": [
     {
       "mes": "2026-12",
       "label": "Diciembre 2026",
-      "count": 3,
-      "monto": 934760,
+      "count": 4,
+      "monto": 1257350,
       "facturas": [
+        {
+          "numero": "FE893",
+          "cliente": "JARDIN CERVECERO MED SAS.",
+          "fecha": "2026-12-03",
+          "total": 322590,
+          "balance": 322590
+        },
         {
           "numero": "FE892",
           "cliente": "PINEA S.A.S",

@@ -1,10 +1,101 @@
 {
-  "fecha": "2026-12-03",
-  "total": 45,
-  "monto": 3310260,
+  "fecha": "2026-12-04",
+  "total": 58,
+  "monto": 4400850,
   "drafts": 0,
   "drafts_monto": 0,
   "facturas": [
+    {
+      "id": "6133",
+      "cliente": "Consumidor Final",
+      "total": 150000,
+      "status": "closed",
+      "fecha": "2026-12-04"
+    },
+    {
+      "id": "6132",
+      "cliente": "Consumidor Final",
+      "total": 117000,
+      "status": "closed",
+      "fecha": "2026-12-04"
+    },
+    {
+      "id": "6131",
+      "cliente": "Consumidor Final",
+      "total": 13000,
+      "status": "closed",
+      "fecha": "2026-12-04"
+    },
+    {
+      "id": "6130",
+      "cliente": "Consumidor Final",
+      "total": 93000,
+      "status": "closed",
+      "fecha": "2026-12-03"
+    },
+    {
+      "id": "6129",
+      "cliente": "Consumidor Final",
+      "total": 45000,
+      "status": "closed",
+      "fecha": "2026-12-03"
+    },
+    {
+      "id": "6128",
+      "cliente": "Consumidor Final",
+      "total": 20000,
+      "status": "closed",
+      "fecha": "2026-12-03"
+    },
+    {
+      "id": "6127",
+      "cliente": "Consumidor Final",
+      "total": 49000,
+      "status": "closed",
+      "fecha": "2026-12-03"
+    },
+    {
+      "id": "6126",
+      "cliente": "Consumidor Final",
+      "total": 13000,
+      "status": "closed",
+      "fecha": "2026-12-03"
+    },
+    {
+      "id": "6125",
+      "cliente": "Consumidor Final",
+      "total": 38000,
+      "status": "closed",
+      "fecha": "2026-12-03"
+    },
+    {
+      "id": "6124",
+      "cliente": "Consumidor Final",
+      "total": 98000,
+      "status": "closed",
+      "fecha": "2026-12-03"
+    },
+    {
+      "id": "6123",
+      "cliente": "Consumidor Final",
+      "total": 79000,
+      "status": "closed",
+      "fecha": "2026-12-03"
+    },
+    {
+      "id": "6122",
+      "cliente": "Consumidor Final",
+      "total": 53000,
+      "status": "closed",
+      "fecha": "2026-12-03"
+    },
+    {
+      "id": "6121",
+      "cliente": "JARDIN CERVECERO MED SAS.",
+      "total": 322590,
+      "status": "open",
+      "fecha": "2026-12-03"
+    },
     {
       "id": "6120",
       "cliente": "PINEA S.A.S",

@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-03 16:51:48",
+  "generado": "2026-12-04 09:11:50",
   "anio": 2026,
   "kpis": {
-    "total_anual": 570002234,
-    "num_facturas": 4420,
-    "ticket_promedio": 128960
+    "total_anual": 571092824,
+    "num_facturas": 4433,
+    "ticket_promedio": 128828
   },
   "por_mes": {
     "2026-01": {
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 3310260,
-      "count": 45
+      "total": 4400850,
+      "count": 58
     }
   },
   "por_mes_bar": {
@@ -102,8 +102,8 @@
       "count": 445
     },
     "2026-12": {
-      "total": 2375500,
-      "count": 42
+      "total": 3143500,
+      "count": 54
     }
   },
   "por_mes_externo": {
@@ -152,8 +152,8 @@
       "count": 51
     },
     "2026-12": {
-      "total": 934760,
-      "count": 3
+      "total": 1257350,
+      "count": 4
     }
   },
   "por_mes_factura": {
@@ -202,8 +202,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 3272760,
-      "count": 45
+      "total": 4351350,
+      "count": 58
     }
   },
   "por_mes_domicilio": {
@@ -252,22 +252,22 @@
       "count": 43
     },
     "2026-12": {
-      "total": 37500,
-      "count": 3
+      "total": 49500,
+      "count": 4
     }
   },
   "por_estado": {
     "closed": {
-      "total": 463384553,
-      "count": 4228
+      "total": 464152553,
+      "count": 4240
     },
     "draft": {
       "total": 8906280,
       "count": 13
     },
     "open": {
-      "total": 96897302,
-      "count": 164
+      "total": 97219892,
+      "count": 165
     },
     "void": {
       "total": 814099,
@@ -280,56 +280,56 @@
       "unidades": 2646
     },
     "Cerveza en botella American India Pale Ale - Vagabundo": {
-      "total": 47203137,
-      "unidades": 4237
+      "total": 47270967,
+      "unidades": 4243
     },
     "Cerveza American IPA - Vagabundo": {
-      "total": 42743395,
-      "unidades": 2346
+      "total": 42933395,
+      "unidades": 2356
     },
     "Cerveza en botella Irish Red Ale - Mística": {
-      "total": 34232349,
-      "unidades": 3476
+      "total": 34293039,
+      "unidades": 3482
     },
     "Cerveza en botella Stout - Sangre Negra": {
-      "total": 33427315,
-      "unidades": 3369
+      "total": 33488005,
+      "unidades": 3375
     },
     "Cerveza en botella Golden Ale - Siempre Viva": {
-      "total": 30751787,
-      "unidades": 3129
+      "total": 30812477,
+      "unidades": 3135
     },
     "Cerveza Irish Red Ale - Mística": {
-      "total": 26095396,
-      "unidades": 1676
+      "total": 26160396,
+      "unidades": 1681
     },
     "Experiencia de cata de cerveza": {
       "total": 25931104,
       "unidades": 5
     },
     "Cerveza Golden Ale - Siempre Viva": {
-      "total": 22919397,
-      "unidades": 1490
+      "total": 22945397,
+      "unidades": 1492
     },
     "Cerveza por litro American India Pale Ale - Vagabundo": {
       "total": 21793095,
       "unidades": 973
     },
     "Cerveza Stout - Sangre Negra": {
-      "total": 18438096,
-      "unidades": 1046
+      "total": 18528096,
+      "unidades": 1051
     },
     "Cerveza APA - Cienfuegos": {
-      "total": 17373798,
-      "unidades": 996
+      "total": 17427798,
+      "unidades": 999
     },
     "Cerveza en botella American Pale Ale - Cienfuegos": {
-      "total": 12848232,
-      "unidades": 1299
+      "total": 12908922,
+      "unidades": 1305
     },
     "Hidromiel - Bandada": {
-      "total": 12087000,
-      "unidades": 493
+      "total": 12137000,
+      "unidades": 495
     },
     "Cerveza por litro Golden Ale - Siempre Viva": {
       "total": 10019664,
@@ -356,8 +356,8 @@
       "unidades": 652
     },
     "Domicilio": {
-      "total": 6100201,
-      "unidades": 456
+      "total": 6112201,
+      "unidades": 457
     },
     "Jarra IPA": {
       "total": 5998000,
@@ -388,8 +388,8 @@
       "unidades": 212
     },
     "Papas y plátanos chips": {
-      "total": 3846460,
-      "unidades": 568
+      "total": 3881457,
+      "unidades": 573
     },
     "Jarra Stout": {
       "total": 3112600,
@@ -411,13 +411,13 @@
       "total": 2091000,
       "unidades": 23
     },
-    "B Botella IPA": {
-      "total": 2045999,
-      "unidades": 116
-    },
     "B Botella Golden Ale": {
-      "total": 2042999,
-      "unidades": 132
+      "total": 2071999,
+      "unidades": 134
+    },
+    "B Botella IPA": {
+      "total": 2064999,
+      "unidades": 117
     },
     "Soda": {
       "total": 1997000,
@@ -452,8 +452,8 @@
       "unidades": 119
     },
     "B Botella Stout": {
-      "total": 1226999,
-      "unidades": 74
+      "total": 1262999,
+      "unidades": 76
     },
     "Jarra Chope de vino": {
       "total": 1192997,
@@ -511,6 +511,10 @@
       "total": 756000,
       "unidades": 54
     },
+    "Locos por las polas - Invitadas": {
+      "total": 715000,
+      "unidades": 55
+    },
     "Cañita de barril Stout - Sangre Negra": {
       "total": 677993,
       "unidades": 67
@@ -526,10 +530,6 @@
     "Jarra Red IPA MM": {
       "total": 648000,
       "unidades": 9
-    },
-    "Locos por las polas - Invitadas": {
-      "total": 624000,
-      "unidades": 48
     },
     "Jarra Temporada / Invitadas": {
       "total": 612000,
@@ -571,13 +571,13 @@
       "total": 256500,
       "unidades": 27
     },
+    "Invitada IPA Cima Sur": {
+      "total": 228000,
+      "unidades": 12
+    },
     "Shot destilado": {
       "total": 201000,
       "unidades": 35
-    },
-    "Invitada IPA Cima Sur": {
-      "total": 190000,
-      "unidades": 10
     },
     "Jugos - F. Rojos, F. Amarillos, Mango y maracuyá": {
       "total": 180000,
@@ -650,8 +650,8 @@
   },
   "por_cliente": {
     "Consumidor Final": {
-      "total": 269624288,
-      "count": 3855
+      "total": 270392288,
+      "count": 3867
     },
     "JUAN CARLOS ORREGO ZAPATA": {
       "total": 51865145,
@@ -849,6 +849,10 @@
       "total": 1021320,
       "count": 3
     },
+    "JARDIN CERVECERO MED SAS.": {
+      "total": 969770,
+      "count": 3
+    },
     "FERNANDO LUIS CUERVO QUINTERO": {
       "total": 947560,
       "count": 4
@@ -923,10 +927,6 @@
     },
     "SEBASTIAN KILBY RESTREPO": {
       "total": 652320,
-      "count": 2
-    },
-    "JARDIN CERVECERO MED SAS.": {
-      "total": 647180,
       "count": 2
     },
     "JUAN MAURICIO VALLEJO MARIN": {

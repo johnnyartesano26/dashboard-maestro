@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-04 09:12:02",
+  "generado": "2026-12-04 18:21:11",
   "anio": "2026",
   "total_abiertas": 185,
   "total_anio": 165,
@@ -8,8 +8,15 @@
       "mes": "2026-12",
       "label": "Diciembre 2026",
       "count": 4,
-      "monto": 1257350,
+      "monto": 1245350,
       "facturas": [
+        {
+          "numero": "FE894",
+          "cliente": "FUNDACION JARDIN BOTANICO \"JOAQUIN ANTONIO URIBE\" DE MEDELLIN",
+          "fecha": "2026-12-04",
+          "total": 242760,
+          "balance": 242760
+        },
         {
           "numero": "FE893",
           "cliente": "JARDIN CERVECERO MED SAS.",
@@ -23,13 +30,6 @@
           "fecha": "2026-12-03",
           "total": 425240,
           "balance": 425240
-        },
-        {
-          "numero": "FE891",
-          "cliente": "FUNDACION JARDIN BOTANICO \"JOAQUIN ANTONIO URIBE\" DE MEDELLIN",
-          "fecha": "2026-12-03",
-          "total": 254760,
-          "balance": 254760
         },
         {
           "numero": "FE890",

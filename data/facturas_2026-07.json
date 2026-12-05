@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-04",
-  "total": 347,
-  "monto": 44506381,
+  "fecha": "2026-12-05",
+  "total": 348,
+  "monto": 44761141,
   "drafts": 2,
   "drafts_monto": 1754882,
   "facturas": [
@@ -709,6 +709,13 @@
       "id": "4223",
       "cliente": "DANIEL SCHMUTTE",
       "total": 649460,
+      "status": "closed",
+      "fecha": "2026-07-24"
+    },
+    {
+      "id": "4222",
+      "cliente": "MAURICIO GEHOVA JARAMILLO VELASQUEZ",
+      "total": 254760,
       "status": "closed",
       "fecha": "2026-07-24"
     },

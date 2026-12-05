@@ -1,10 +1,80 @@
 {
-  "fecha": "2026-12-04",
-  "total": 59,
-  "monto": 4643610,
+  "fecha": "2026-12-05",
+  "total": 69,
+  "monto": 7033672,
   "drafts": 0,
   "drafts_monto": 0,
   "facturas": [
+    {
+      "id": "6144",
+      "cliente": "Consumidor Final",
+      "total": 39000,
+      "status": "closed",
+      "fecha": "2026-12-04"
+    },
+    {
+      "id": "6143",
+      "cliente": "Consumidor Final",
+      "total": 26000,
+      "status": "closed",
+      "fecha": "2026-12-04"
+    },
+    {
+      "id": "6142",
+      "cliente": "Consumidor Final",
+      "total": 25000,
+      "status": "closed",
+      "fecha": "2026-12-04"
+    },
+    {
+      "id": "6141",
+      "cliente": "Consumidor Final",
+      "total": 48000,
+      "status": "closed",
+      "fecha": "2026-12-04"
+    },
+    {
+      "id": "6140",
+      "cliente": "Consumidor Final",
+      "total": 82000,
+      "status": "closed",
+      "fecha": "2026-12-04"
+    },
+    {
+      "id": "6139",
+      "cliente": "MARTHA ELENA  (Punta Arena) PERDOMO JIMENEZ",
+      "total": 261900,
+      "status": "open",
+      "fecha": "2026-12-04"
+    },
+    {
+      "id": "6138",
+      "cliente": "CECILIA ALICIA BRAVO DE NOHAVA",
+      "total": 131380,
+      "status": "open",
+      "fecha": "2026-12-04"
+    },
+    {
+      "id": "6137",
+      "cliente": "ANTHONY CRAIG WATSON",
+      "total": 266660,
+      "status": "open",
+      "fecha": "2026-12-04"
+    },
+    {
+      "id": "6136",
+      "cliente": "DANIEL SCHMUTTE",
+      "total": 267040,
+      "status": "open",
+      "fecha": "2026-12-04"
+    },
+    {
+      "id": "6135",
+      "cliente": "JUAN CARLOS ORREGO ZAPATA",
+      "total": 1243082,
+      "status": "open",
+      "fecha": "2026-12-04"
+    },
     {
       "id": "6134",
       "cliente": "FUNDACION JARDIN BOTANICO \"JOAQUIN ANTONIO URIBE\" DE MEDELLIN",

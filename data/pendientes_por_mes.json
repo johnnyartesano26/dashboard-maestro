@@ -1,15 +1,50 @@
 {
-  "generado": "2026-12-04 18:21:11",
+  "generado": "2026-12-05 01:18:25",
   "anio": "2026",
-  "total_abiertas": 185,
-  "total_anio": 165,
+  "total_abiertas": 190,
+  "total_anio": 170,
   "meses": [
     {
       "mes": "2026-12",
       "label": "Diciembre 2026",
-      "count": 4,
-      "monto": 1245350,
+      "count": 9,
+      "monto": 3415412,
       "facturas": [
+        {
+          "numero": "FE899",
+          "cliente": "MARTHA ELENA  (Punta Arena) PERDOMO JIMENEZ",
+          "fecha": "2026-12-04",
+          "total": 261900,
+          "balance": 261900
+        },
+        {
+          "numero": "FE898",
+          "cliente": "CECILIA ALICIA BRAVO DE NOHAVA",
+          "fecha": "2026-12-04",
+          "total": 131380,
+          "balance": 131380
+        },
+        {
+          "numero": "FE897",
+          "cliente": "ANTHONY CRAIG WATSON",
+          "fecha": "2026-12-04",
+          "total": 266660,
+          "balance": 266660
+        },
+        {
+          "numero": "FE896",
+          "cliente": "DANIEL SCHMUTTE",
+          "fecha": "2026-12-04",
+          "total": 267040,
+          "balance": 267040
+        },
+        {
+          "numero": "FE895",
+          "cliente": "JUAN CARLOS ORREGO ZAPATA",
+          "fecha": "2026-12-04",
+          "total": 1243082,
+          "balance": 1243082
+        },
         {
           "numero": "FE894",
           "cliente": "FUNDACION JARDIN BOTANICO \"JOAQUIN ANTONIO URIBE\" DE MEDELLIN",

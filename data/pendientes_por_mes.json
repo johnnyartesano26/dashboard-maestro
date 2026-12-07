@@ -1,15 +1,36 @@
 {
-  "generado": "2026-12-06 17:45:44",
+  "generado": "2026-12-07 00:01:30",
   "anio": "2026",
-  "total_abiertas": 190,
-  "total_anio": 170,
+  "total_abiertas": 193,
+  "total_anio": 173,
   "meses": [
     {
       "mes": "2026-12",
       "label": "Diciembre 2026",
-      "count": 9,
-      "monto": 3415412,
+      "count": 12,
+      "monto": 4891932,
       "facturas": [
+        {
+          "numero": "FE902",
+          "cliente": "JUAN ESTEBAN GOMEZ MORENO",
+          "fecha": "2026-12-06",
+          "total": 690920,
+          "balance": 690920
+        },
+        {
+          "numero": "FE901",
+          "cliente": "SEBASTIAN KILBY RESTREPO",
+          "fecha": "2026-12-06",
+          "total": 516560,
+          "balance": 516560
+        },
+        {
+          "numero": "FE900",
+          "cliente": "ORRO S.A.S. Los Patios Boutique",
+          "fecha": "2026-12-06",
+          "total": 269040,
+          "balance": 269040
+        },
         {
           "numero": "FE899",
           "cliente": "MARTHA ELENA  (Punta Arena) PERDOMO JIMENEZ",

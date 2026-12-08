@@ -1,10 +1,101 @@
 {
-  "fecha": "2026-12-07",
-  "total": 110,
-  "monto": 12531492,
+  "fecha": "2026-12-08",
+  "total": 123,
+  "monto": 13747303,
   "drafts": 0,
   "drafts_monto": 0,
   "facturas": [
+    {
+      "id": "6198",
+      "cliente": "Consumidor Final",
+      "total": 159704,
+      "status": "closed",
+      "fecha": "2026-12-08"
+    },
+    {
+      "id": "6197",
+      "cliente": "Consumidor Final",
+      "total": 157300,
+      "status": "closed",
+      "fecha": "2026-12-08"
+    },
+    {
+      "id": "6196",
+      "cliente": "Consumidor Final",
+      "total": 57200,
+      "status": "closed",
+      "fecha": "2026-12-08"
+    },
+    {
+      "id": "6195",
+      "cliente": "Consumidor Final",
+      "total": 103907,
+      "status": "closed",
+      "fecha": "2026-12-07"
+    },
+    {
+      "id": "6194",
+      "cliente": "Consumidor Final",
+      "total": 14300,
+      "status": "closed",
+      "fecha": "2026-12-07"
+    },
+    {
+      "id": "6193",
+      "cliente": "Consumidor Final",
+      "total": 20759,
+      "status": "closed",
+      "fecha": "2026-12-07"
+    },
+    {
+      "id": "6192",
+      "cliente": "Consumidor Final",
+      "total": 67741,
+      "status": "closed",
+      "fecha": "2026-12-07"
+    },
+    {
+      "id": "6191",
+      "cliente": "Consumidor Final",
+      "total": 182000,
+      "status": "closed",
+      "fecha": "2026-12-07"
+    },
+    {
+      "id": "6190",
+      "cliente": "Consumidor Final",
+      "total": 33000,
+      "status": "closed",
+      "fecha": "2026-12-07"
+    },
+    {
+      "id": "6189",
+      "cliente": "Consumidor Final",
+      "total": 13000,
+      "status": "closed",
+      "fecha": "2026-12-07"
+    },
+    {
+      "id": "6188",
+      "cliente": "Consumidor Final",
+      "total": 41000,
+      "status": "closed",
+      "fecha": "2026-12-07"
+    },
+    {
+      "id": "6187",
+      "cliente": "Consumidor Final",
+      "total": 106000,
+      "status": "closed",
+      "fecha": "2026-12-07"
+    },
+    {
+      "id": "6186",
+      "cliente": "CONSTRUCTORA ANROL S.A.S (Bar de Laureles)",
+      "total": 259900,
+      "status": "open",
+      "fecha": "2026-12-07"
+    },
     {
       "id": "6185",
       "cliente": "Consumidor Final",

@@ -1,15 +1,22 @@
 {
-  "generado": "2026-12-07 20:08:05",
+  "generado": "2026-12-08 06:56:20",
   "anio": "2026",
-  "total_abiertas": 193,
-  "total_anio": 173,
+  "total_abiertas": 194,
+  "total_anio": 174,
   "meses": [
     {
       "mes": "2026-12",
       "label": "Diciembre 2026",
-      "count": 12,
-      "monto": 4891932,
+      "count": 13,
+      "monto": 5151832,
       "facturas": [
+        {
+          "numero": "FE903",
+          "cliente": "CONSTRUCTORA ANROL S.A.S (Bar de Laureles)",
+          "fecha": "2026-12-07",
+          "total": 259900,
+          "balance": 259900
+        },
         {
           "numero": "FE902",
           "cliente": "JUAN ESTEBAN GOMEZ MORENO",

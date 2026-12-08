@@ -1,27 +1,27 @@
 {
-  "generado": "2026-12-07T12:59:26.509637",
-  "fecha_lectura": "2026-12-02 14:17:02",
+  "generado": "2026-12-08T04:10:13.438983",
+  "fecha_lectura": "2026-12-07 11:07:52",
   "fermentadores": [
     {
       "nombre": "F1 Frankie",
-      "estilo": "",
-      "litros": 0.0,
+      "estilo": "STOUT",
+      "litros": 370.0,
       "capacidad": 400,
-      "porcentaje": 0
+      "porcentaje": 92
     },
     {
       "nombre": "F2 Igor",
       "estilo": "IRISH RED ALE",
-      "litros": 680.0,
+      "litros": 470.0,
       "capacidad": 1200,
-      "porcentaje": 57
+      "porcentaje": 39
     },
     {
       "nombre": "F3 Principito",
       "estilo": "APA",
-      "litros": 190.0,
+      "litros": 130.0,
       "capacidad": 400,
-      "porcentaje": 48
+      "porcentaje": 32
     },
     {
       "nombre": "F4 Gargantua",
@@ -33,40 +33,40 @@
     {
       "nombre": "F5 Pantagruel",
       "estilo": "IPA",
-      "litros": 245.0,
+      "litros": 155.0,
       "capacidad": 800,
-      "porcentaje": 31
+      "porcentaje": 19
     },
     {
       "nombre": "F6 Potter",
       "estilo": "GOLDEN ALE",
-      "litros": 210.0,
+      "litros": 150.0,
       "capacidad": 1000,
-      "porcentaje": 21
+      "porcentaje": 15
     },
     {
       "nombre": "F7 HighLander",
       "estilo": "HIDROMIEL",
-      "litros": 450.0,
+      "litros": 500.0,
       "capacidad": 500,
-      "porcentaje": 90
+      "porcentaje": 100
     }
   ],
   "barriles": [
     {
       "codigo": "PTL01",
       "estilo": "GOLDEN ALE",
-      "litros": 19.4
+      "litros": 0
     },
     {
       "codigo": "PTL02",
       "estilo": "IRISH RED ALE",
-      "litros": 0
+      "litros": 35.8
     },
     {
       "codigo": "PTL03",
       "estilo": "APA",
-      "litros": 0
+      "litros": 14.2
     },
     {
       "codigo": "PTL04",
@@ -147,8 +147,8 @@
     }
   ],
   "totales": {
-    "litros_fermentando": 1800,
-    "litros_barril": 25,
-    "ventas_cop": 9944650
+    "litros_fermentando": 1831,
+    "litros_barril": 56,
+    "ventas_cop": 10154650
   }
 }

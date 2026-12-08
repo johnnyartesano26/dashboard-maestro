@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-08 06:56:08",
+  "generado": "2026-12-08 19:23:53",
   "anio": 2026,
   "kpis": {
-    "total_anual": 580498277,
-    "num_facturas": 4499,
-    "ticket_promedio": 129028
+    "total_anual": 580615899,
+    "num_facturas": 4501,
+    "ticket_promedio": 128997
   },
   "por_mes": {
     "2026-01": {
@@ -44,16 +44,16 @@
       "count": 418
     },
     "2026-10": {
-      "total": 53789434,
-      "count": 403
+      "total": 53730434,
+      "count": 402
     },
     "2026-11": {
       "total": 66476809,
       "count": 496
     },
     "2026-12": {
-      "total": 13747303,
-      "count": 123
+      "total": 13923925,
+      "count": 126
     }
   },
   "por_mes_bar": {
@@ -94,16 +94,16 @@
       "count": 357
     },
     "2026-10": {
-      "total": 23377044,
-      "count": 329
+      "total": 23318044,
+      "count": 328
     },
     "2026-11": {
       "total": 29519687,
       "count": 445
     },
     "2026-12": {
-      "total": 8340711,
-      "count": 109
+      "total": 8517333,
+      "count": 112
     }
   },
   "por_mes_externo": {
@@ -194,16 +194,16 @@
       "count": 418
     },
     "2026-10": {
-      "total": 52889934,
-      "count": 403
+      "total": 52830934,
+      "count": 402
     },
     "2026-11": {
       "total": 65888309,
       "count": 496
     },
     "2026-12": {
-      "total": 13584803,
-      "count": 123
+      "total": 13761425,
+      "count": 126
     }
   },
   "por_mes_domicilio": {
@@ -258,8 +258,8 @@
   },
   "por_estado": {
     "closed": {
-      "total": 469663524,
-      "count": 4297
+      "total": 469781146,
+      "count": 4299
     },
     "draft": {
       "total": 8906280,
@@ -284,8 +284,8 @@
       "unidades": 4329
     },
     "Cerveza American IPA - Vagabundo": {
-      "total": 43560395,
-      "unidades": 2389
+      "total": 43617395,
+      "unidades": 2392
     },
     "Cerveza en botella Irish Red Ale - Mística": {
       "total": 34738099,
@@ -308,8 +308,8 @@
       "unidades": 5
     },
     "Cerveza Golden Ale - Siempre Viva": {
-      "total": 23878397,
-      "unidades": 1558
+      "total": 23862397,
+      "unidades": 1557
     },
     "Cerveza por litro American India Pale Ale - Vagabundo": {
       "total": 21793095,
@@ -412,8 +412,8 @@
       "unidades": 148
     },
     "B Botella IPA": {
-      "total": 2150999,
-      "unidades": 123
+      "total": 2169999,
+      "unidades": 124
     },
     "Jarra Hidromiel": {
       "total": 2091000,
@@ -467,21 +467,21 @@
       "total": 1158000,
       "unidades": 161
     },
+    "Cañita de barril Golden Ale - Siempre Viva": {
+      "total": 1111981,
+      "unidades": 113
+    },
     "Patacones con guacamole": {
       "total": 1109000,
       "unidades": 110
     },
+    "Locos por las polas - Invitadas": {
+      "total": 1105000,
+      "unidades": 85
+    },
     "Tabla de quesos": {
       "total": 1105000,
       "unidades": 32
-    },
-    "Cañita de barril Golden Ale - Siempre Viva": {
-      "total": 1101981,
-      "unidades": 112
-    },
-    "Locos por las polas - Invitadas": {
-      "total": 1066000,
-      "unidades": 82
     },
     "B Botella Chope de vino": {
       "total": 999000,
@@ -650,8 +650,8 @@
   },
   "por_cliente": {
     "Consumidor Final": {
-      "total": 275648499,
-      "count": 3923
+      "total": 275766121,
+      "count": 3925
     },
     "JUAN CARLOS ORREGO ZAPATA": {
       "total": 53108227,

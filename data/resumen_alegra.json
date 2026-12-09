@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-08 19:23:53",
+  "generado": "2026-12-09 04:20:17",
   "anio": 2026,
   "kpis": {
-    "total_anual": 580615899,
-    "num_facturas": 4501,
-    "ticket_promedio": 128997
+    "total_anual": 580723899,
+    "num_facturas": 4502,
+    "ticket_promedio": 128992
   },
   "por_mes": {
     "2026-01": {
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 13923925,
-      "count": 126
+      "total": 14031925,
+      "count": 127
     }
   },
   "por_mes_bar": {
@@ -102,8 +102,8 @@
       "count": 445
     },
     "2026-12": {
-      "total": 8517333,
-      "count": 112
+      "total": 8625333,
+      "count": 113
     }
   },
   "por_mes_externo": {
@@ -202,8 +202,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 13761425,
-      "count": 126
+      "total": 13869425,
+      "count": 127
     }
   },
   "por_mes_domicilio": {
@@ -258,8 +258,8 @@
   },
   "por_estado": {
     "closed": {
-      "total": 469781146,
-      "count": 4299
+      "total": 469889146,
+      "count": 4300
     },
     "draft": {
       "total": 8906280,
@@ -284,8 +284,8 @@
       "unidades": 4329
     },
     "Cerveza American IPA - Vagabundo": {
-      "total": 43617395,
-      "unidades": 2392
+      "total": 43712395,
+      "unidades": 2397
     },
     "Cerveza en botella Irish Red Ale - Mística": {
       "total": 34738099,
@@ -300,8 +300,8 @@
       "unidades": 3193
     },
     "Cerveza Irish Red Ale - Mística": {
-      "total": 26814395,
-      "unidades": 1729
+      "total": 26827395,
+      "unidades": 1730
     },
     "Experiencia de cata de cerveza": {
       "total": 25931104,
@@ -650,8 +650,8 @@
   },
   "por_cliente": {
     "Consumidor Final": {
-      "total": 275766121,
-      "count": 3925
+      "total": 275874121,
+      "count": 3926
     },
     "JUAN CARLOS ORREGO ZAPATA": {
       "total": 53108227,

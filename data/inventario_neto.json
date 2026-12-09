@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08T17:59:34.368522",
+  "generado": "2026-12-09T03:38:34.571676",
   "fecha_lectura": "2026-12-07 11:07:52",
   "fermentadores": [
     {
@@ -149,6 +149,6 @@
   "totales": {
     "litros_fermentando": 1831,
     "litros_barril": 56,
-    "ventas_cop": 10154650
+    "ventas_cop": 9470650
   }
 }

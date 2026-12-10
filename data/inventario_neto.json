@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-09T20:27:11.163796",
+  "generado": "2026-12-10T09:19:03.757533",
   "fecha_lectura": "2026-12-07 11:07:52",
   "fermentadores": [
     {
@@ -56,12 +56,12 @@
     {
       "codigo": "PTL01",
       "estilo": "GOLDEN ALE",
-      "litros": 0
+      "litros": 7.3
     },
     {
       "codigo": "PTL02",
       "estilo": "IRISH RED ALE",
-      "litros": 35.8
+      "litros": 66.6
     },
     {
       "codigo": "PTL03",
@@ -147,8 +147,8 @@
     }
   ],
   "totales": {
-    "litros_fermentando": 1831,
-    "litros_barril": 56,
-    "ventas_cop": 9470650
+    "litros_fermentando": 1869,
+    "litros_barril": 94,
+    "ventas_cop": 7820800
   }
 }

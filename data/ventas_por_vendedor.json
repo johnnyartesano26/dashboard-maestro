@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-10 07:59:54",
+  "generado": "2026-12-11 01:16:56",
   "vendedores": [
     "Mauricio",
     "Johnny"
@@ -45,14 +45,14 @@
       "total": 11344456
     },
     "2026-12": {
-      "Mauricio": 3404090,
+      "Mauricio": 3706450,
       "Johnny": 1504982,
-      "total": 4909072
+      "total": 5211432
     }
   },
   "totales": {
-    "Mauricio": 3404090,
+    "Mauricio": 3706450,
     "Johnny": 55985985,
-    "total": 59390075
+    "total": 59692435
   }
 }

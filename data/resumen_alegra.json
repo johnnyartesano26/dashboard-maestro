@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-10 07:54:36",
+  "generado": "2026-12-11 01:11:30",
   "anio": 2026,
   "kpis": {
-    "total_anual": 581434099,
-    "num_facturas": 4518,
-    "ticket_promedio": 128693
+    "total_anual": 581560099,
+    "num_facturas": 4520,
+    "ticket_promedio": 128664
   },
   "por_mes": {
     "2026-01": {
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 14742125,
-      "count": 143
+      "total": 14868125,
+      "count": 145
     }
   },
   "por_mes_bar": {
@@ -102,8 +102,8 @@
       "count": 445
     },
     "2026-12": {
-      "total": 9335533,
-      "count": 129
+      "total": 9461533,
+      "count": 131
     }
   },
   "por_mes_externo": {
@@ -202,8 +202,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 14579625,
-      "count": 143
+      "total": 14705625,
+      "count": 145
     }
   },
   "por_mes_domicilio": {
@@ -258,8 +258,8 @@
   },
   "por_estado": {
     "closed": {
-      "total": 470599346,
-      "count": 4316
+      "total": 470725346,
+      "count": 4318
     },
     "draft": {
       "total": 8906280,
@@ -284,8 +284,8 @@
       "unidades": 4329
     },
     "Cerveza American IPA - Vagabundo": {
-      "total": 43769395,
-      "unidades": 2400
+      "total": 43788395,
+      "unidades": 2401
     },
     "Cerveza en botella Irish Red Ale - Mística": {
       "total": 34738099,
@@ -308,8 +308,8 @@
       "unidades": 5
     },
     "Cerveza Golden Ale - Siempre Viva": {
-      "total": 23910397,
-      "unidades": 1560
+      "total": 23926397,
+      "unidades": 1561
     },
     "Cerveza por litro American India Pale Ale - Vagabundo": {
       "total": 21793095,
@@ -376,8 +376,8 @@
       "unidades": 83
     },
     "Chope de vino": {
-      "total": 4590000,
-      "unidades": 232
+      "total": 4670000,
+      "unidades": 236
     },
     "Jarra APA": {
       "total": 4172000,
@@ -650,8 +650,8 @@
   },
   "por_cliente": {
     "Consumidor Final": {
-      "total": 276584321,
-      "count": 3942
+      "total": 276710321,
+      "count": 3944
     },
     "JUAN CARLOS ORREGO ZAPATA": {
       "total": 53108227,

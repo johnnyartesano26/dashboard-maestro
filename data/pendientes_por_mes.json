@@ -1,15 +1,43 @@
 {
-  "generado": "2026-12-11 01:11:42",
+  "generado": "2026-12-11 16:58:53",
   "anio": "2026",
-  "total_abiertas": 194,
-  "total_anio": 174,
+  "total_abiertas": 198,
+  "total_anio": 178,
   "meses": [
     {
       "mes": "2026-12",
       "label": "Diciembre 2026",
-      "count": 13,
-      "monto": 5151832,
+      "count": 17,
+      "monto": 7009764,
       "facturas": [
+        {
+          "numero": "FE907",
+          "cliente": "AIRENET SOLUCIONES EN AIRE ACONDICIONADO S.A.S.",
+          "fecha": "2026-12-11",
+          "total": 1401582,
+          "balance": 1401582
+        },
+        {
+          "numero": "FE906",
+          "cliente": "ERICA TATIANA CANO",
+          "fecha": "2026-12-11",
+          "total": 63070,
+          "balance": 63070
+        },
+        {
+          "numero": "FE905",
+          "cliente": "PAHOLA ANDREA ESPAÑA ARIAS",
+          "fecha": "2026-12-11",
+          "total": 90920,
+          "balance": 90920
+        },
+        {
+          "numero": "FE904",
+          "cliente": "PINEA S.A.S",
+          "fecha": "2026-12-10",
+          "total": 302360,
+          "balance": 302360
+        },
         {
           "numero": "FE903",
           "cliente": "CONSTRUCTORA ANROL S.A.S (Bar de Laureles)",

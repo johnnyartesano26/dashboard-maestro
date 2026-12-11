@@ -1,10 +1,73 @@
 {
   "fecha": "2026-12-11",
-  "total": 145,
-  "monto": 14868125,
+  "total": 154,
+  "monto": 16939057,
   "drafts": 0,
   "drafts_monto": 0,
   "facturas": [
+    {
+      "id": "6229",
+      "cliente": "AIRENET SOLUCIONES EN AIRE ACONDICIONADO S.A.S.",
+      "total": 1401582,
+      "status": "open",
+      "fecha": "2026-12-11"
+    },
+    {
+      "id": "6228",
+      "cliente": "ERICA TATIANA CANO",
+      "total": 63070,
+      "status": "open",
+      "fecha": "2026-12-11"
+    },
+    {
+      "id": "6227",
+      "cliente": "PAHOLA ANDREA ESPAÑA ARIAS",
+      "total": 90920,
+      "status": "open",
+      "fecha": "2026-12-11"
+    },
+    {
+      "id": "6226",
+      "cliente": "Consumidor Final",
+      "total": 55000,
+      "status": "closed",
+      "fecha": "2026-12-10"
+    },
+    {
+      "id": "6225",
+      "cliente": "Consumidor Final",
+      "total": 73000,
+      "status": "closed",
+      "fecha": "2026-12-10"
+    },
+    {
+      "id": "6224",
+      "cliente": "Consumidor Final",
+      "total": 19000,
+      "status": "closed",
+      "fecha": "2026-12-10"
+    },
+    {
+      "id": "6223",
+      "cliente": "Consumidor Final",
+      "total": 42000,
+      "status": "closed",
+      "fecha": "2026-12-10"
+    },
+    {
+      "id": "6222",
+      "cliente": "Consumidor Final",
+      "total": 24000,
+      "status": "closed",
+      "fecha": "2026-12-10"
+    },
+    {
+      "id": "6221",
+      "cliente": "PINEA S.A.S",
+      "total": 302360,
+      "status": "open",
+      "fecha": "2026-12-10"
+    },
     {
       "id": "6220",
       "cliente": "Consumidor Final",

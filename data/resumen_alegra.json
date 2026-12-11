@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-11 01:11:30",
+  "generado": "2026-12-11 16:58:42",
   "anio": 2026,
   "kpis": {
-    "total_anual": 581560099,
-    "num_facturas": 4520,
-    "ticket_promedio": 128664
+    "total_anual": 583631031,
+    "num_facturas": 4529,
+    "ticket_promedio": 128865
   },
   "por_mes": {
     "2026-01": {
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 14868125,
-      "count": 145
+      "total": 16939057,
+      "count": 154
     }
   },
   "por_mes_bar": {
@@ -102,8 +102,8 @@
       "count": 445
     },
     "2026-12": {
-      "total": 9461533,
-      "count": 131
+      "total": 9674533,
+      "count": 136
     }
   },
   "por_mes_externo": {
@@ -152,8 +152,8 @@
       "count": 51
     },
     "2026-12": {
-      "total": 5406592,
-      "count": 14
+      "total": 7264524,
+      "count": 18
     }
   },
   "por_mes_factura": {
@@ -202,8 +202,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 14705625,
-      "count": 145
+      "total": 16754557,
+      "count": 154
     }
   },
   "por_mes_domicilio": {
@@ -252,22 +252,22 @@
       "count": 43
     },
     "2026-12": {
-      "total": 162500,
-      "count": 13
+      "total": 184500,
+      "count": 15
     }
   },
   "por_estado": {
     "closed": {
-      "total": 470725346,
-      "count": 4318
+      "total": 470938346,
+      "count": 4323
     },
     "draft": {
       "total": 8906280,
       "count": 13
     },
     "open": {
-      "total": 101114374,
-      "count": 174
+      "total": 102972306,
+      "count": 178
     },
     "void": {
       "total": 814099,
@@ -276,40 +276,40 @@
   },
   "por_producto": {
     "Cerveza por litro Irish Red Ale - Mística": {
-      "total": 57463013,
-      "unidades": 2703
+      "total": 58074554,
+      "unidades": 2731
     },
     "Cerveza en botella American India Pale Ale - Vagabundo": {
-      "total": 48243197,
-      "unidades": 4329
+      "total": 48333637,
+      "unidades": 4337
     },
     "Cerveza American IPA - Vagabundo": {
-      "total": 43788395,
-      "unidades": 2401
+      "total": 43826395,
+      "unidades": 2403
     },
     "Cerveza en botella Irish Red Ale - Mística": {
-      "total": 34738099,
-      "unidades": 3526
+      "total": 34849364,
+      "unidades": 3537
     },
     "Cerveza en botella Stout - Sangre Negra": {
-      "total": 34115135,
-      "unidades": 3437
+      "total": 34175825,
+      "unidades": 3443
     },
     "Cerveza en botella Golden Ale - Siempre Viva": {
-      "total": 31399147,
-      "unidades": 3193
+      "total": 31510412,
+      "unidades": 3204
     },
     "Cerveza Irish Red Ale - Mística": {
-      "total": 26859395,
-      "unidades": 1732
+      "total": 26923395,
+      "unidades": 1736
     },
     "Experiencia de cata de cerveza": {
       "total": 25931104,
       "unidades": 5
     },
     "Cerveza Golden Ale - Siempre Viva": {
-      "total": 23926397,
-      "unidades": 1561
+      "total": 23990397,
+      "unidades": 1565
     },
     "Cerveza por litro American India Pale Ale - Vagabundo": {
       "total": 21793095,
@@ -324,16 +324,16 @@
       "unidades": 1020
     },
     "Cerveza en botella American Pale Ale - Cienfuegos": {
-      "total": 13090992,
-      "unidades": 1323
+      "total": 13151682,
+      "unidades": 1329
     },
     "Hidromiel - Bandada": {
       "total": 12312000,
       "unidades": 502
     },
     "Cerveza por litro Golden Ale - Siempre Viva": {
-      "total": 10019664,
-      "unidades": 473
+      "total": 10631205,
+      "unidades": 501
     },
     "Hamburguesa": {
       "total": 9150948,
@@ -352,8 +352,8 @@
       "unidades": 600
     },
     "Domicilio": {
-      "total": 6225201,
-      "unidades": 466
+      "total": 6247201,
+      "unidades": 468
     },
     "Mini hamburguesa": {
       "total": 6210885,
@@ -424,8 +424,8 @@
       "unidades": 135
     },
     "Soda": {
-      "total": 2045000,
-      "unidades": 341
+      "total": 2051000,
+      "unidades": 342
     },
     "B Botella APA": {
       "total": 1865999,
@@ -504,16 +504,16 @@
       "unidades": 79
     },
     "Finster": {
-      "total": 866982,
-      "unidades": 110
+      "total": 874982,
+      "unidades": 111
     },
     "1/2 Aguardiente": {
       "total": 843000,
       "unidades": 15
     },
     "Kombucha": {
-      "total": 812000,
-      "unidades": 58
+      "total": 826000,
+      "unidades": 59
     },
     "Cañita de barril Stout - Sangre Negra": {
       "total": 677993,
@@ -583,6 +583,10 @@
       "total": 180000,
       "unidades": 15
     },
+    "Alquiler de equipos": {
+      "total": 178500,
+      "unidades": 1
+    },
     "Vaso roto": {
       "total": 165000,
       "unidades": 10
@@ -650,8 +654,8 @@
   },
   "por_cliente": {
     "Consumidor Final": {
-      "total": 276710321,
-      "count": 3944
+      "total": 276923321,
+      "count": 3949
     },
     "JUAN CARLOS ORREGO ZAPATA": {
       "total": 53108227,
@@ -665,13 +669,13 @@
       "total": 25801104,
       "count": 3
     },
+    "PINEA S.A.S": {
+      "total": 13053555,
+      "count": 41
+    },
     "DANIEL SCHMUTTE": {
       "total": 13015005,
       "count": 30
-    },
-    "PINEA S.A.S": {
-      "total": 12751195,
-      "count": 40
     },
     "Leonardo Gaitan Zuluaga": {
       "total": 10338751,
@@ -817,6 +821,10 @@
       "total": 1421893,
       "count": 5
     },
+    "AIRENET SOLUCIONES EN AIRE ACONDICIONADO S.A.S.": {
+      "total": 1401582,
+      "count": 1
+    },
     "FUNDACION JARDIN BOTANICO \"JOAQUIN ANTONIO URIBE\" DE MEDELLIN": {
       "total": 1368600,
       "count": 5
@@ -929,6 +937,10 @@
       "total": 660080,
       "count": 2
     },
+    "ERICA TATIANA CANO": {
+      "total": 621180,
+      "count": 8
+    },
     "JUAN MAURICIO VALLEJO MARIN": {
       "total": 615230,
       "count": 2
@@ -940,10 +952,6 @@
     "Juliana Cardona Cardona": {
       "total": 583927,
       "count": 2
-    },
-    "ERICA TATIANA CANO": {
-      "total": 558110,
-      "count": 7
     },
     "David Miranda tamayo": {
       "total": 552000,
@@ -1075,6 +1083,10 @@
     },
     "CERVBEER S.A.S": {
       "total": 162993,
+      "count": 1
+    },
+    "PAHOLA ANDREA ESPAÑA ARIAS": {
+      "total": 90920,
       "count": 1
     },
     "Johnny Anderle Guerrero Bucheli": {

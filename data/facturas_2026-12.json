@@ -1,10 +1,31 @@
 {
-  "fecha": "2026-12-12",
-  "total": 170,
-  "monto": 18007407,
+  "fecha": "2026-12-13",
+  "total": 173,
+  "monto": 18282757,
   "drafts": 0,
   "drafts_monto": 0,
   "facturas": [
+    {
+      "id": "6248",
+      "cliente": "Consumidor Final",
+      "total": 32000,
+      "status": "closed",
+      "fecha": "2026-12-12"
+    },
+    {
+      "id": "6247",
+      "cliente": "Consumidor Final",
+      "total": 37000,
+      "status": "closed",
+      "fecha": "2026-12-12"
+    },
+    {
+      "id": "6246",
+      "cliente": "DANIEL SCHMUTTE",
+      "total": 206350,
+      "status": "closed",
+      "fecha": "2026-12-12"
+    },
     {
       "id": "6245",
       "cliente": "Consumidor Final",

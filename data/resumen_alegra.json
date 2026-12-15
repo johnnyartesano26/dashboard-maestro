@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-14 23:13:56",
+  "generado": "2026-12-15 17:03:52",
   "anio": 2026,
   "kpis": {
-    "total_anual": 586537731,
-    "num_facturas": 4568,
-    "ticket_promedio": 128401
+    "total_anual": 587298304,
+    "num_facturas": 4574,
+    "ticket_promedio": 128399
   },
   "por_mes": {
     "2026-01": {
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 19845757,
-      "count": 193
+      "total": 20606330,
+      "count": 199
     }
   },
   "por_mes_bar": {
@@ -102,8 +102,8 @@
       "count": 445
     },
     "2026-12": {
-      "total": 12168533,
-      "count": 173
+      "total": 12929106,
+      "count": 179
     }
   },
   "por_mes_externo": {
@@ -202,8 +202,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 19641257,
-      "count": 193
+      "total": 20401830,
+      "count": 199
     }
   },
   "por_mes_domicilio": {
@@ -258,8 +258,8 @@
   },
   "por_estado": {
     "closed": {
-      "total": 473638696,
-      "count": 4361
+      "total": 474399269,
+      "count": 4367
     },
     "draft": {
       "total": 8906280,
@@ -284,8 +284,8 @@
       "unidades": 4361
     },
     "Cerveza American IPA - Vagabundo": {
-      "total": 44719395,
-      "unidades": 2450
+      "total": 44966395,
+      "unidades": 2463
     },
     "Cerveza en botella Irish Red Ale - Mística": {
       "total": 34970744,
@@ -328,8 +328,8 @@
       "unidades": 1329
     },
     "Hidromiel - Bandada": {
-      "total": 12437000,
-      "unidades": 507
+      "total": 12537000,
+      "unidades": 511
     },
     "Cerveza por litro Golden Ale - Siempre Viva": {
       "total": 10631205,
@@ -383,13 +383,13 @@
       "total": 4172000,
       "unidades": 67
     },
+    "Papas y plátanos chips": {
+      "total": 4025441,
+      "unidades": 594
+    },
     "Cerveza Red IPA MM": {
       "total": 4022000,
       "unidades": 212
-    },
-    "Papas y plátanos chips": {
-      "total": 4018442,
-      "unidades": 593
     },
     "Jarra Stout": {
       "total": 3112600,
@@ -400,36 +400,40 @@
       "unidades": 146
     },
     "Nachos Pulled pork": {
-      "total": 2301000,
-      "unidades": 128
+      "total": 2320440,
+      "unidades": 129
     },
     "Evento banda": {
       "total": 2271040,
       "unidades": 135
     },
+    "B Botella IPA": {
+      "total": 2245999,
+      "unidades": 128
+    },
     "Cañita Hidromiel": {
       "total": 2184500,
       "unidades": 148
     },
-    "B Botella IPA": {
-      "total": 2169999,
-      "unidades": 124
+    "B Botella Golden Ale": {
+      "total": 2119999,
+      "unidades": 137
     },
     "Jarra Hidromiel": {
       "total": 2091000,
       "unidades": 23
-    },
-    "B Botella Golden Ale": {
-      "total": 2087999,
-      "unidades": 135
     },
     "Soda": {
       "total": 2069000,
       "unidades": 345
     },
     "B Botella APA": {
-      "total": 1865999,
-      "unidades": 110
+      "total": 1883999,
+      "unidades": 111
+    },
+    "B Botella Irish Red Ale": {
+      "total": 1844999,
+      "unidades": 121
     },
     "Cerveza invitada": {
       "total": 1841000,
@@ -443,10 +447,6 @@
       "total": 1715998,
       "unidades": 33
     },
-    "B Botella Irish Red Ale": {
-      "total": 1700999,
-      "unidades": 112
-    },
     "Cañita de barril American India Pale Ale - Vagabundo": {
       "total": 1464997,
       "unidades": 121
@@ -459,13 +459,13 @@
       "total": 1192997,
       "unidades": 16
     },
+    "Cañita de barril Irish Red Ale - Mística": {
+      "total": 1176986,
+      "unidades": 119
+    },
     "Americano": {
       "total": 1170000,
       "unidades": 163
-    },
-    "Cañita de barril Irish Red Ale - Mística": {
-      "total": 1166986,
-      "unidades": 118
     },
     "Locos por las polas - Invitadas": {
       "total": 1118000,
@@ -503,6 +503,10 @@
       "total": 946799,
       "unidades": 79
     },
+    "Kombucha": {
+      "total": 882000,
+      "unidades": 63
+    },
     "Finster": {
       "total": 874982,
       "unidades": 111
@@ -510,10 +514,6 @@
     "1/2 Aguardiente": {
       "total": 843000,
       "unidades": 15
-    },
-    "Kombucha": {
-      "total": 840000,
-      "unidades": 60
     },
     "Cañita de barril Stout - Sangre Negra": {
       "total": 677993,
@@ -654,8 +654,8 @@
   },
   "por_cliente": {
     "Consumidor Final": {
-      "total": 279417321,
-      "count": 3986
+      "total": 280177894,
+      "count": 3992
     },
     "JUAN CARLOS ORREGO ZAPATA": {
       "total": 53108227,

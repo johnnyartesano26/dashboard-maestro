@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-14T13:33:43.248963",
-  "fecha_lectura": "2026-12-07 11:07:52",
+  "generado": "2026-12-15T11:56:03.967603",
+  "fecha_lectura": "2026-12-14 13:42:37",
   "fermentadores": [
     {
       "nombre": "F1 Frankie",
@@ -12,37 +12,37 @@
     {
       "nombre": "F2 Igor",
       "estilo": "IRISH RED ALE",
-      "litros": 470.0,
+      "litros": 360.0,
       "capacidad": 1200,
-      "porcentaje": 39
+      "porcentaje": 30
     },
     {
       "nombre": "F3 Principito",
       "estilo": "APA",
-      "litros": 130.0,
+      "litros": 60.0,
       "capacidad": 400,
-      "porcentaje": 32
+      "porcentaje": 15
     },
     {
       "nombre": "F4 Gargantua",
-      "estilo": "",
-      "litros": 0.0,
+      "estilo": "IPA",
+      "litros": 600.0,
       "capacidad": 700,
-      "porcentaje": 0
+      "porcentaje": 86
     },
     {
       "nombre": "F5 Pantagruel",
-      "estilo": "IPA",
-      "litros": 155.0,
+      "estilo": "",
+      "litros": 0.0,
       "capacidad": 800,
-      "porcentaje": 19
+      "porcentaje": 0
     },
     {
       "nombre": "F6 Potter",
-      "estilo": "GOLDEN ALE",
-      "litros": 150.0,
+      "estilo": "",
+      "litros": 0.0,
       "capacidad": 1000,
-      "porcentaje": 15
+      "porcentaje": 0
     },
     {
       "nombre": "F7 HighLander",
@@ -56,22 +56,22 @@
     {
       "codigo": "PTL01",
       "estilo": "GOLDEN ALE",
-      "litros": 0
+      "litros": 87.9
     },
     {
       "codigo": "PTL02",
       "estilo": "IRISH RED ALE",
-      "litros": 36.4
+      "litros": 0
     },
     {
       "codigo": "PTL03",
       "estilo": "APA",
-      "litros": 12.3
+      "litros": 0.2
     },
     {
       "codigo": "PTL04",
       "estilo": "IPA",
-      "litros": 0
+      "litros": 7.5
     },
     {
       "codigo": "PTL05",
@@ -86,7 +86,7 @@
     {
       "codigo": "",
       "estilo": "HIDROMIEL",
-      "litros": 6.0
+      "litros": 0
     },
     {
       "codigo": "",
@@ -147,8 +147,8 @@
     }
   ],
   "totales": {
-    "litros_fermentando": 1829,
-    "litros_barril": 54,
-    "ventas_cop": 8793600
+    "litros_fermentando": 1985,
+    "litros_barril": 95,
+    "ventas_cop": 6645600
   }
 }

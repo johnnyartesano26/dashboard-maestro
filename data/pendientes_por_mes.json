@@ -1,15 +1,22 @@
 {
-  "generado": "2026-12-15 17:04:04",
+  "generado": "2026-12-16 07:57:58",
   "anio": "2026",
-  "total_abiertas": 199,
-  "total_anio": 179,
+  "total_abiertas": 200,
+  "total_anio": 180,
   "meses": [
     {
       "mes": "2026-12",
       "label": "Diciembre 2026",
-      "count": 18,
-      "monto": 7216114,
+      "count": 19,
+      "monto": 8459196,
       "facturas": [
+        {
+          "numero": "FE910",
+          "cliente": "JUAN CARLOS ORREGO ZAPATA",
+          "fecha": "2026-12-15",
+          "total": 1243082,
+          "balance": 1243082
+        },
         {
           "numero": "FE908",
           "cliente": "DANIEL SCHMUTTE",

@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17T12:45:20.874684",
+  "generado": "2026-12-17T19:38:24.571842",
   "fecha_lectura": "2026-12-14 13:42:37",
   "fermentadores": [
     {
@@ -56,7 +56,7 @@
     {
       "codigo": "PTL01",
       "estilo": "GOLDEN ALE",
-      "litros": 95.5
+      "litros": 76.3
     },
     {
       "codigo": "PTL02",
@@ -66,12 +66,12 @@
     {
       "codigo": "PTL03",
       "estilo": "APA",
-      "litros": 1.5
+      "litros": 0
     },
     {
       "codigo": "PTL04",
       "estilo": "IPA",
-      "litros": 2.6
+      "litros": 0
     },
     {
       "codigo": "PTL05",
@@ -103,7 +103,7 @@
     {
       "codigo": "PTB01",
       "estilo": "GOLDEN ALE",
-      "cantidad": 15
+      "cantidad": 0
     },
     {
       "codigo": "PTB02",
@@ -147,8 +147,8 @@
     }
   ],
   "totales": {
-    "litros_fermentando": 1989,
-    "litros_barril": 99,
-    "ventas_cop": 7926400
+    "litros_fermentando": 1966,
+    "litros_barril": 76,
+    "ventas_cop": 10042400
   }
 }

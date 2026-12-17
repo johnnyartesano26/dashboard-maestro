@@ -220,10 +220,10 @@
     {
       "mes": "Diciembre 2026",
       "ventas_bar": {
-        "total_ventas": 13187440,
-        "dias_con_dato": 14,
-        "promedio_diario": 941960,
-        "crecimiento": -49.4,
+        "total_ventas": 13978440,
+        "dias_con_dato": 15,
+        "promedio_diario": 931896,
+        "crecimiento": -46.3,
         "meta_mes": 26000000
       },
       "inventario": null,

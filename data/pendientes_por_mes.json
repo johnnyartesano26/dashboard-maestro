@@ -1,15 +1,22 @@
 {
-  "generado": "2026-12-17 06:59:03",
+  "generado": "2026-12-17 14:04:35",
   "anio": "2026",
-  "total_abiertas": 203,
-  "total_anio": 183,
+  "total_abiertas": 204,
+  "total_anio": 184,
   "meses": [
     {
       "mes": "2026-12",
       "label": "Diciembre 2026",
-      "count": 22,
-      "monto": 9654066,
+      "count": 23,
+      "monto": 10081996,
       "facturas": [
+        {
+          "numero": "FE914",
+          "cliente": "ALTANA ROOFTOP S.A.S",
+          "fecha": "2026-12-17",
+          "total": 427930,
+          "balance": 427930
+        },
         {
           "numero": "FE913",
           "cliente": "JUAN ESTEBAN GOMEZ MORENO",

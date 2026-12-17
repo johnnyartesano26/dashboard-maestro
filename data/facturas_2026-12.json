@@ -1,10 +1,17 @@
 {
   "fecha": "2026-12-17",
-  "total": 232,
-  "monto": 25105782,
-  "drafts": 0,
-  "drafts_monto": 0,
+  "total": 233,
+  "monto": 25533712,
+  "drafts": 1,
+  "drafts_monto": 427930,
   "facturas": [
+    {
+      "id": "6308",
+      "cliente": "ALTANA ROOFTOP S.A.S",
+      "total": 427930,
+      "status": "draft",
+      "fecha": "2026-12-17"
+    },
     {
       "id": "6307",
       "cliente": "Consumidor Final",

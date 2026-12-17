@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-17 06:58:50",
+  "generado": "2026-12-17 14:04:23",
   "anio": 2026,
   "kpis": {
-    "total_anual": 591797756,
-    "num_facturas": 4607,
-    "ticket_promedio": 128456
+    "total_anual": 592225686,
+    "num_facturas": 4608,
+    "ticket_promedio": 128521
   },
   "por_mes": {
     "2026-01": {
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 25105782,
-      "count": 232
+      "total": 25533712,
+      "count": 233
     }
   },
   "por_mes_bar": {
@@ -152,8 +152,8 @@
       "count": 51
     },
     "2026-12": {
-      "total": 10115176,
-      "count": 24
+      "total": 10543106,
+      "count": 25
     }
   },
   "por_mes_factura": {
@@ -202,8 +202,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 24844282,
-      "count": 232
+      "total": 25257212,
+      "count": 233
     }
   },
   "por_mes_domicilio": {
@@ -252,8 +252,8 @@
       "count": 43
     },
     "2026-12": {
-      "total": 261500,
-      "count": 21
+      "total": 276500,
+      "count": 22
     }
   },
   "por_estado": {
@@ -262,8 +262,8 @@
       "count": 4396
     },
     "draft": {
-      "total": 8906280,
-      "count": 13
+      "total": 9334210,
+      "count": 14
     },
     "open": {
       "total": 105616608,
@@ -280,16 +280,16 @@
       "unidades": 2788
     },
     "Cerveza en botella American India Pale Ale - Vagabundo": {
-      "total": 49034547,
-      "unidades": 4399
+      "total": 49305867,
+      "unidades": 4423
     },
     "Cerveza American IPA - Vagabundo": {
       "total": 45194395,
       "unidades": 2475
     },
     "Cerveza en botella Irish Red Ale - Mística": {
-      "total": 35253964,
-      "unidades": 3577
+      "total": 35395574,
+      "unidades": 3591
     },
     "Cerveza en botella Stout - Sangre Negra": {
       "total": 34479275,
@@ -352,8 +352,8 @@
       "unidades": 600
     },
     "Domicilio": {
-      "total": 6324201,
-      "unidades": 474
+      "total": 6339201,
+      "unidades": 475
     },
     "Jarra IPA": {
       "total": 6286000,
@@ -809,6 +809,10 @@
       "total": 1546037,
       "count": 6
     },
+    "ALTANA ROOFTOP S.A.S": {
+      "total": 1539615,
+      "count": 3
+    },
     "JUAN FELIPE ARTEAGA GIRALDO": {
       "total": 1512790,
       "count": 4
@@ -856,10 +860,6 @@
     "CONSTRUCTORA ANROL S.A.S (Bar de Laureles)": {
       "total": 1137065,
       "count": 5
-    },
-    "ALTANA ROOFTOP S.A.S": {
-      "total": 1111685,
-      "count": 2
     },
     "ORRO S.A.S.": {
       "total": 1021320,

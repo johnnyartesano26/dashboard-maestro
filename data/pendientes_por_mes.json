@@ -1,15 +1,57 @@
 {
-  "generado": "2026-12-17 14:04:35",
+  "generado": "2026-12-17 19:00:10",
   "anio": "2026",
-  "total_abiertas": 204,
-  "total_anio": 184,
+  "total_abiertas": 210,
+  "total_anio": 190,
   "meses": [
     {
       "mes": "2026-12",
       "label": "Diciembre 2026",
-      "count": 23,
-      "monto": 10081996,
+      "count": 29,
+      "monto": 12292106,
       "facturas": [
+        {
+          "numero": "FE920",
+          "cliente": "JOSE MAURICIO GALLEGO QUINTERO",
+          "fecha": "2026-12-17",
+          "total": 272040,
+          "balance": 272040
+        },
+        {
+          "numero": "FE919",
+          "cliente": "ALTANA ROOFTOP S.A.S",
+          "fecha": "2026-12-17",
+          "total": 449945,
+          "balance": 449945
+        },
+        {
+          "numero": "FE918",
+          "cliente": "Leonardo Gaitan Zuluaga",
+          "fecha": "2026-12-17",
+          "total": 374975,
+          "balance": 374975
+        },
+        {
+          "numero": "FE917",
+          "cliente": "Restaurante bar Mirador de la Eterna Primavera",
+          "fecha": "2026-12-17",
+          "total": 335350,
+          "balance": 335350
+        },
+        {
+          "numero": "FE916",
+          "cliente": "ORLANDO VICENTE CEBALLOS ROMERO",
+          "fecha": "2026-12-17",
+          "total": 262760,
+          "balance": 262760
+        },
+        {
+          "numero": "FE915",
+          "cliente": "ORLANDO VICENTE CEBALLOS ROMERO",
+          "fecha": "2026-12-17",
+          "total": 515040,
+          "balance": 515040
+        },
         {
           "numero": "FE914",
           "cliente": "ALTANA ROOFTOP S.A.S",

@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-17 14:04:23",
+  "generado": "2026-12-17 18:59:56",
   "anio": 2026,
   "kpis": {
-    "total_anual": 592225686,
-    "num_facturas": 4608,
-    "ticket_promedio": 128521
+    "total_anual": 594435796,
+    "num_facturas": 4614,
+    "ticket_promedio": 128833
   },
   "por_mes": {
     "2026-01": {
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 25533712,
-      "count": 233
+      "total": 27743822,
+      "count": 239
     }
   },
   "por_mes_bar": {
@@ -152,8 +152,8 @@
       "count": 51
     },
     "2026-12": {
-      "total": 10543106,
-      "count": 25
+      "total": 12753216,
+      "count": 31
     }
   },
   "por_mes_factura": {
@@ -202,8 +202,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 25257212,
-      "count": 233
+      "total": 27362322,
+      "count": 239
     }
   },
   "por_mes_domicilio": {
@@ -252,8 +252,8 @@
       "count": 43
     },
     "2026-12": {
-      "total": 276500,
-      "count": 22
+      "total": 381500,
+      "count": 28
     }
   },
   "por_estado": {
@@ -262,12 +262,12 @@
       "count": 4396
     },
     "draft": {
-      "total": 9334210,
-      "count": 14
+      "total": 8906280,
+      "count": 13
     },
     "open": {
-      "total": 105616608,
-      "count": 183
+      "total": 108254648,
+      "count": 190
     },
     "void": {
       "total": 814099,
@@ -280,24 +280,24 @@
       "unidades": 2788
     },
     "Cerveza en botella American India Pale Ale - Vagabundo": {
-      "total": 49305867,
-      "unidades": 4423
+      "total": 49701542,
+      "unidades": 4458
     },
     "Cerveza American IPA - Vagabundo": {
       "total": 45194395,
       "unidades": 2475
     },
     "Cerveza en botella Irish Red Ale - Mística": {
-      "total": 35395574,
-      "unidades": 3591
+      "total": 35840634,
+      "unidades": 3635
     },
     "Cerveza en botella Stout - Sangre Negra": {
-      "total": 34479275,
-      "unidades": 3473
+      "total": 34985025,
+      "unidades": 3523
     },
     "Cerveza en botella Golden Ale - Siempre Viva": {
-      "total": 31571102,
-      "unidades": 3210
+      "total": 32157772,
+      "unidades": 3268
     },
     "Cerveza Irish Red Ale - Mística": {
       "total": 27691395,
@@ -324,8 +324,8 @@
       "unidades": 1048
     },
     "Cerveza en botella American Pale Ale - Cienfuegos": {
-      "total": 13232602,
-      "unidades": 1337
+      "total": 13404557,
+      "unidades": 1354
     },
     "Hidromiel - Bandada": {
       "total": 12637000,
@@ -352,8 +352,8 @@
       "unidades": 600
     },
     "Domicilio": {
-      "total": 6339201,
-      "unidades": 475
+      "total": 6444201,
+      "unidades": 481
     },
     "Jarra IPA": {
       "total": 6286000,
@@ -678,8 +678,8 @@
       "count": 42
     },
     "Leonardo Gaitan Zuluaga": {
-      "total": 10338751,
-      "count": 27
+      "total": 10713726,
+      "count": 28
     },
     "JUAN ESTEBAN GOMEZ MORENO": {
       "total": 9306780,
@@ -720,6 +720,10 @@
     "Manuel Felipe  Hernandez Gallego": {
       "total": 3090636,
       "count": 3
+    },
+    "ORLANDO VICENTE CEBALLOS ROMERO": {
+      "total": 2780100,
+      "count": 7
     },
     "Inversiones Zeppelin S.A.S": {
       "total": 2747649,
@@ -773,9 +777,9 @@
       "total": 2008845,
       "count": 7
     },
-    "ORLANDO VICENTE CEBALLOS ROMERO": {
-      "total": 2002300,
-      "count": 5
+    "ALTANA ROOFTOP S.A.S": {
+      "total": 1989560,
+      "count": 4
     },
     "ORRO S.A.S. Los Patios Boutique": {
       "total": 1835580,
@@ -793,6 +797,10 @@
       "total": 1704880,
       "count": 9
     },
+    "JOSE MAURICIO GALLEGO QUINTERO": {
+      "total": 1693933,
+      "count": 6
+    },
     "ASTRID ELENA (Divergente) ARANGO QUIROS": {
       "total": 1588705,
       "count": 6
@@ -809,10 +817,6 @@
       "total": 1546037,
       "count": 6
     },
-    "ALTANA ROOFTOP S.A.S": {
-      "total": 1539615,
-      "count": 3
-    },
     "JUAN FELIPE ARTEAGA GIRALDO": {
       "total": 1512790,
       "count": 4
@@ -820,10 +824,6 @@
     "GRUPO BACCHUS S.A.S": {
       "total": 1488000,
       "count": 3
-    },
-    "JOSE MAURICIO GALLEGO QUINTERO": {
-      "total": 1421893,
-      "count": 5
     },
     "AIRENET SOLUCIONES EN AIRE ACONDICIONADO S.A.S.": {
       "total": 1401582,
@@ -860,6 +860,10 @@
     "CONSTRUCTORA ANROL S.A.S (Bar de Laureles)": {
       "total": 1137065,
       "count": 5
+    },
+    "Restaurante bar Mirador de la Eterna Primavera": {
+      "total": 1052933,
+      "count": 3
     },
     "ORRO S.A.S.": {
       "total": 1021320,
@@ -924,10 +928,6 @@
     "BOHORQUEZ ARREDONDO CRISTIAN DANILO": {
       "total": 721316,
       "count": 3
-    },
-    "Restaurante bar Mirador de la Eterna Primavera": {
-      "total": 717583,
-      "count": 2
     },
     "Cervecería La Cima S.A.S": {
       "total": 682772,

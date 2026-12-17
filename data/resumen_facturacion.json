@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-17 15:24:11",
+  "fecha": "2026-12-17 15:37:47",
   "dry_run": false,
   "pendientes_procesar": 1,
   "emitidas": 1,
@@ -50,29 +50,29 @@
   },
   "inventario_final": {
     "GOLDEN ALE": {
-      "bot": 133.0,
+      "bot": 127.0,
       "barril": 158.0,
       "litros": 0.0
     },
     "IRISH RED ALE": {
-      "bot": 79.0,
+      "bot": 85.0,
       "barril": 86.0,
       "litros": 360.0
     },
     "APA": {
-      "bot": 86.0,
+      "bot": 84.0,
       "barril": 18.0,
       "litros": 60.0
     },
     "IPA": {
-      "bot": 122.0,
+      "bot": 127.0,
       "barril": 58.0,
       "litros": 600.0
     },
     "STOUT": {
       "bot": 0.0,
       "barril": 0.0,
-      "litros": 370.0
+      "litros": 367.4
     },
     "GERMAN PILS": {
       "bot": 0.0,
@@ -92,44 +92,44 @@
   },
   "descuento_inventario": {
     "GOLDEN ALE": {
-      "bot_pedidas": 10,
-      "bot_descontadas_de_stock": 10,
+      "bot_pedidas": 16,
+      "bot_descontadas_de_stock": 16,
       "bot_cubiertas_por_litros": 0,
       "litros_pedidos": 0.0,
       "litros_descontados_de_barril": 0.0,
       "litros_descontados_de_fermentador": 0.0
     },
     "IRISH RED ALE": {
-      "bot_pedidas": 10,
-      "bot_descontadas_de_stock": 10,
+      "bot_pedidas": 4,
+      "bot_descontadas_de_stock": 4,
       "bot_cubiertas_por_litros": 0,
       "litros_pedidos": 0.0,
       "litros_descontados_de_barril": 0.0,
       "litros_descontados_de_fermentador": 0.0
     },
     "APA": {
-      "bot_pedidas": 0,
-      "bot_descontadas_de_stock": 0,
+      "bot_pedidas": 2,
+      "bot_descontadas_de_stock": 2,
       "bot_cubiertas_por_litros": 0,
       "litros_pedidos": 0.0,
       "litros_descontados_de_barril": 0.0,
       "litros_descontados_de_fermentador": 0.0
     },
     "IPA": {
-      "bot_pedidas": 10,
-      "bot_descontadas_de_stock": 10,
+      "bot_pedidas": 5,
+      "bot_descontadas_de_stock": 5,
       "bot_cubiertas_por_litros": 0,
       "litros_pedidos": 0.0,
       "litros_descontados_de_barril": 0.0,
       "litros_descontados_de_fermentador": 0.0
     },
     "STOUT": {
-      "bot_pedidas": 0,
+      "bot_pedidas": 8,
       "bot_descontadas_de_stock": 0,
-      "bot_cubiertas_por_litros": 0,
+      "bot_cubiertas_por_litros": 8,
       "litros_pedidos": 0.0,
       "litros_descontados_de_barril": 0.0,
-      "litros_descontados_de_fermentador": 0.0
+      "litros_descontados_de_fermentador": 2.6
     },
     "GERMAN PILS": {
       "bot_pedidas": 0,

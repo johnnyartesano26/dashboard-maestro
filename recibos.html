@@ -53,11 +53,21 @@
         <label>Fecha (ej: 20/May)</label>
         <input type="text" id="fecha" placeholder="20/May">
       </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🛵 Domicilio</h2>
+    <div class="row">
       <div>
-        <label>Domicilio ($)</label>
-        <input type="number" id="domicilio" value="12000" min="0" step="500">
+        <label>Valor del domicilio ($)</label>
+        <input type="number" id="domicilio" min="0" step="500" placeholder="0">
+      </div>
+      <div style="display:flex;align-items:flex-end">
+        <button class="sec" onclick="agregarDomicilio()">+ Agregar domicilio</button>
       </div>
     </div>
+    <div class="hint">El domicilio se cobra solo si lo agregas como ítem. Aparece en la tabla y puedes quitarlo con ✕.</div>
   </div>
 
   <div class="card">
@@ -119,6 +129,7 @@ const MOSTRAR = { golden:"Golden", apa:"APA", ipa:"IPA", irish:"Irish", stout:"S
 const MESES = ["Ene","Feb","Mar","Abr","May","Jun","Jul","Ago","Sep","Oct","Nov","Dic"];
 
 let productos = [];
+let domicilioItem = null;
 
 const hoy = new Date();
 document.getElementById("fecha").value = hoy.getDate() + "/" + MESES[hoy.getMonth()];
@@ -146,42 +157,66 @@ function agregar(){
 
 function quitar(i){ productos.splice(i, 1); render(); }
 
-function limpiar(){ productos = []; render(); }
+function agregarDomicilio(){
+  const valor = parseFloat(document.getElementById("domicilio").value);
+  if (!valor || valor <= 0) { alert("Ingresa un valor de domicilio mayor a 0."); return; }
+  domicilioItem = { presentacion: "Domicilio", precio: valor, total: valor };
+  document.getElementById("domicilio").value = "";
+  render();
+}
+
+function quitarDomicilio(){ domicilioItem = null; render(); }
+
+function limpiar(){ productos = []; domicilioItem = null; render(); }
 
 function render(){
   const tabla = document.getElementById("tabla");
   const tbody = document.getElementById("tbody");
-  tabla.style.display = productos.length ? "table" : "none";
-  tbody.innerHTML = productos.map((p, i) =>
+  const hayItems = productos.length || domicilioItem;
+  tabla.style.display = hayItems ? "table" : "none";
+
+  let filas = productos.map((p, i) =>
     `<tr><td>${i+1}</td><td>${p.presentacion}</td><td class="right">${cantTexto(p)}</td>` +
     `<td class="right">${fmt(p.precio)}</td><td class="right">${fmt(p.total)}</td>` +
     `<td class="right"><button class="danger" onclick="quitar(${i})">✕</button></td></tr>`
-  ).join("");
+  );
+  if (domicilioItem) {
+    filas.push(
+      `<tr><td>${productos.length + 1}</td><td>Domicilio</td><td class="right">—</td>` +
+      `<td class="right">${fmt(domicilioItem.precio)}</td><td class="right">${fmt(domicilioItem.total)}</td>` +
+      `<td class="right"><button class="danger" onclick="quitarDomicilio()">✕</button></td></tr>`
+    );
+  }
+  tbody.innerHTML = filas.join("");
 
   const res = document.getElementById("resultado");
   const det = document.getElementById("detalle");
-  if (!productos.length) { res.textContent = "Agrega productos para generar el recibo…"; det.innerHTML = ""; return; }
+  if (!hayItems) { res.textContent = "Agrega productos para generar el recibo…"; det.innerHTML = ""; return; }
 
   const fecha = document.getElementById("fecha").value.trim() || "s/f";
-  const domicilio = parseFloat(document.getElementById("domicilio").value) || 0;
   const partes = productos.map(p =>
     `(${cantTexto(p)} ${p.presentacion}: ${fmt(p.precio)}=${fmt(p.total)})`
   );
   const subtotal = productos.reduce((s, p) => s + p.total, 0);
-  const total = subtotal + domicilio;
-  res.textContent = `${fecha} ${partes.join(" + ")} + (domicilio: ${fmt(domicilio)})=${fmt(total)}`;
+  const hayDomicilio = !!domicilioItem;
+  const total = subtotal + (hayDomicilio ? domicilioItem.total : 0);
+  res.textContent = `${fecha} ${partes.join(" + ")}` +
+    (hayDomicilio ? ` + (domicilio: ${fmt(domicilioItem.total)})` : "") +
+    `=${fmt(total)}`;
 
-  det.innerHTML = productos.map(p =>
+  let detLineas = productos.map(p =>
     p.tipo === "b"
       ? `• ${Math.trunc(p.cantidad)} botella(s) de ${MOSTRAR[p.estilo]}: ${fmt(p.total)}`
       : `• ${cantTexto(p)} litros de ${MOSTRAR[p.estilo]}: ${fmt(p.total)}`
-  ).join("<br>") +
-  `<br>• Domicilio: ${fmt(domicilio)}<br><span class="total">• TOTAL: ${fmt(total)}</span>`;
+  );
+  if (hayDomicilio) detLineas.push(`• Domicilio: ${fmt(domicilioItem.total)}`);
+  detLineas.push(`<span class="total">• TOTAL: ${fmt(total)}</span>`);
+  det.innerHTML = detLineas.join("<br>");
 }
 
 function copiar(){
   const txt = document.getElementById("resultado").textContent;
-  if (!productos.length) return;
+  if (!productos.length && !domicilioItem) return;
   navigator.clipboard.writeText(txt).then(() => {
     const c = document.getElementById("copiado");
     c.textContent = "✅ Copiado";
@@ -191,9 +226,9 @@ function copiar(){
 }
 
 function registrar(){
-  if (!productos.length) return;
+  if (!productos.length && !domicilioItem) return;
   const fecha = document.getElementById("fecha").value.trim() || "s/f";
-  const domicilio = parseFloat(document.getElementById("domicilio").value) || 0;
+  const domicilio = domicilioItem ? domicilioItem.total : 0;
   const recibo = {
     timestamp: new Date().toISOString(),
     fecha,
@@ -261,7 +296,6 @@ function exportarPendientes(){
 showPendientes();
 
 document.getElementById("fecha").addEventListener("input", render);
-document.getElementById("domicilio").addEventListener("input", render);
 </script>
 
 </body>

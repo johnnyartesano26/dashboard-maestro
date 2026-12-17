@@ -1,10 +1,52 @@
 {
-  "fecha": "2026-12-16",
-  "total": 219,
-  "monto": 23057912,
+  "fecha": "2026-12-17",
+  "total": 225,
+  "monto": 24557782,
   "drafts": 0,
   "drafts_monto": 0,
   "facturas": [
+    {
+      "id": "6300",
+      "cliente": "Consumidor Final",
+      "total": 52000,
+      "status": "closed",
+      "fecha": "2026-12-16"
+    },
+    {
+      "id": "6299",
+      "cliente": "Consumidor Final",
+      "total": 221000,
+      "status": "closed",
+      "fecha": "2026-12-16"
+    },
+    {
+      "id": "6298",
+      "cliente": "Consumidor Final",
+      "total": 32000,
+      "status": "closed",
+      "fecha": "2026-12-16"
+    },
+    {
+      "id": "6297",
+      "cliente": "JUAN ESTEBAN GOMEZ MORENO",
+      "total": 569540,
+      "status": "open",
+      "fecha": "2026-12-16"
+    },
+    {
+      "id": "6296",
+      "cliente": "PINEA S.A.S",
+      "total": 367810,
+      "status": "open",
+      "fecha": "2026-12-16"
+    },
+    {
+      "id": "6295",
+      "cliente": "SEVEN MINIMERCADO",
+      "total": 257520,
+      "status": "open",
+      "fecha": "2026-12-16"
+    },
     {
       "id": "6294",
       "cliente": "Consumidor Final",

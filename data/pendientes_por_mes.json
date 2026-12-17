@@ -1,15 +1,36 @@
 {
-  "generado": "2026-12-16 18:45:48",
+  "generado": "2026-12-17 00:50:22",
   "anio": "2026",
-  "total_abiertas": 200,
-  "total_anio": 180,
+  "total_abiertas": 203,
+  "total_anio": 183,
   "meses": [
     {
       "mes": "2026-12",
       "label": "Diciembre 2026",
-      "count": 19,
-      "monto": 8459196,
+      "count": 22,
+      "monto": 9654066,
       "facturas": [
+        {
+          "numero": "FE913",
+          "cliente": "JUAN ESTEBAN GOMEZ MORENO",
+          "fecha": "2026-12-16",
+          "total": 569540,
+          "balance": 569540
+        },
+        {
+          "numero": "FE912",
+          "cliente": "PINEA S.A.S",
+          "fecha": "2026-12-16",
+          "total": 367810,
+          "balance": 367810
+        },
+        {
+          "numero": "FE911",
+          "cliente": "SEVEN MINIMERCADO",
+          "fecha": "2026-12-16",
+          "total": 257520,
+          "balance": 257520
+        },
         {
           "numero": "FE910",
           "cliente": "JUAN CARLOS ORREGO ZAPATA",

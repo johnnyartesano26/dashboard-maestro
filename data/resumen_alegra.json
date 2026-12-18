@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-18 19:35:04",
+  "generado": "2026-12-18 23:06:53",
   "anio": 2026,
   "kpis": {
-    "total_anual": 596717386,
-    "num_facturas": 4637,
-    "ticket_promedio": 128686
+    "total_anual": 598695646,
+    "num_facturas": 4643,
+    "ticket_promedio": 128946
   },
   "por_mes": {
     "2026-01": {
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 30025412,
-      "count": 262
+      "total": 32003672,
+      "count": 268
     }
   },
   "por_mes_bar": {
@@ -152,8 +152,8 @@
       "count": 51
     },
     "2026-12": {
-      "total": 13075806,
-      "count": 32
+      "total": 15054066,
+      "count": 38
     }
   },
   "por_mes_factura": {
@@ -202,8 +202,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 29631912,
-      "count": 262
+      "total": 31540672,
+      "count": 268
     }
   },
   "por_mes_domicilio": {
@@ -252,8 +252,8 @@
       "count": 43
     },
     "2026-12": {
-      "total": 393500,
-      "count": 29
+      "total": 463000,
+      "count": 35
     }
   },
   "por_estado": {
@@ -266,8 +266,8 @@
       "count": 13
     },
     "open": {
-      "total": 108577238,
-      "count": 191
+      "total": 110555498,
+      "count": 197
     },
     "void": {
       "total": 814099,
@@ -280,24 +280,24 @@
       "unidades": 2788
     },
     "Cerveza en botella American India Pale Ale - Vagabundo": {
-      "total": 49769372,
-      "unidades": 4464
+      "total": 50413757,
+      "unidades": 4521
     },
     "Cerveza American IPA - Vagabundo": {
       "total": 45251395,
       "unidades": 2478
     },
     "Cerveza en botella Irish Red Ale - Mística": {
-      "total": 35901324,
-      "unidades": 3641
+      "total": 36275579,
+      "unidades": 3678
     },
     "Cerveza en botella Stout - Sangre Negra": {
-      "total": 35045715,
-      "unidades": 3529
+      "total": 35531235,
+      "unidades": 3577
     },
     "Cerveza en botella Golden Ale - Siempre Viva": {
-      "total": 32218462,
-      "unidades": 3274
+      "total": 32420762,
+      "unidades": 3294
     },
     "Cerveza Irish Red Ale - Mística": {
       "total": 27739395,
@@ -324,8 +324,8 @@
       "unidades": 1057
     },
     "Cerveza en botella American Pale Ale - Cienfuegos": {
-      "total": 13465247,
-      "unidades": 1360
+      "total": 13667547,
+      "unidades": 1380
     },
     "Hidromiel - Bandada": {
       "total": 12962000,
@@ -352,8 +352,8 @@
       "unidades": 600
     },
     "Domicilio": {
-      "total": 6456201,
-      "unidades": 482
+      "total": 6525701,
+      "unidades": 488
     },
     "Mini hamburguesa": {
       "total": 6290882,
@@ -670,12 +670,12 @@
       "count": 3
     },
     "DANIEL SCHMUTTE": {
-      "total": 13427705,
-      "count": 32
+      "total": 14015975,
+      "count": 33
     },
     "PINEA S.A.S": {
-      "total": 13421365,
-      "count": 42
+      "total": 13743955,
+      "count": 43
     },
     "Leonardo Gaitan Zuluaga": {
       "total": 10713726,
@@ -698,8 +698,8 @@
       "count": 1
     },
     "CECILIA ALICIA BRAVO DE NOHAVA": {
-      "total": 5957622,
-      "count": 19
+      "total": 6169922,
+      "count": 20
     },
     "Martin La Vendimia Emilio Jaramillo Marín": {
       "total": 5833516,
@@ -733,6 +733,10 @@
       "total": 2747649,
       "count": 5
     },
+    "CEMIEL SAS (Papi Tienda)": {
+      "total": 2717975,
+      "count": 10
+    },
     "LUIS ALFONSO ARANGO VASQUEZ": {
       "total": 2684905,
       "count": 2
@@ -753,13 +757,13 @@
       "total": 2531439,
       "count": 10
     },
+    "SAMUEL DAVID GAMBA LUQUE": {
+      "total": 2435440,
+      "count": 8
+    },
     "CHARCUTERIA CERDEÑA": {
       "total": 2424030,
       "count": 7
-    },
-    "CEMIEL SAS (Papi Tienda)": {
-      "total": 2395385,
-      "count": 9
     },
     "SEVEN MINIMERCADO": {
       "total": 2352190,
@@ -769,10 +773,6 @@
       "total": 2241500,
       "count": 9
     },
-    "SAMUEL DAVID GAMBA LUQUE": {
-      "total": 2161260,
-      "count": 7
-    },
     "LOREPA AREPAS SAS": {
       "total": 2008845,
       "count": 7
@@ -780,6 +780,10 @@
     "ALTANA ROOFTOP S.A.S": {
       "total": 1989560,
       "count": 4
+    },
+    "ASTRID ELENA (Divergente) ARANGO QUIROS": {
+      "total": 1847035,
+      "count": 7
     },
     "ORRO S.A.S. Los Patios Boutique": {
       "total": 1835580,
@@ -799,10 +803,6 @@
     },
     "JOSE MAURICIO GALLEGO QUINTERO": {
       "total": 1693933,
-      "count": 6
-    },
-    "ASTRID ELENA (Divergente) ARANGO QUIROS": {
-      "total": 1588705,
       "count": 6
     },
     "ASTRID VERONICA PORRAS GIRALDO": {

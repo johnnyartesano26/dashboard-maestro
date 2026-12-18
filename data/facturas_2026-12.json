@@ -1,10 +1,52 @@
 {
   "fecha": "2026-12-18",
-  "total": 262,
-  "monto": 30025412,
+  "total": 268,
+  "monto": 32003672,
   "drafts": 0,
   "drafts_monto": 0,
   "facturas": [
+    {
+      "id": "6343",
+      "cliente": "DANIEL SCHMUTTE",
+      "total": 588270,
+      "status": "open",
+      "fecha": "2026-12-18"
+    },
+    {
+      "id": "6342",
+      "cliente": "CECILIA ALICIA BRAVO DE NOHAVA",
+      "total": 212300,
+      "status": "open",
+      "fecha": "2026-12-18"
+    },
+    {
+      "id": "6341",
+      "cliente": "CEMIEL SAS (Papi Tienda)",
+      "total": 322590,
+      "status": "open",
+      "fecha": "2026-12-18"
+    },
+    {
+      "id": "6340",
+      "cliente": "ASTRID ELENA (Divergente) ARANGO QUIROS",
+      "total": 258330,
+      "status": "open",
+      "fecha": "2026-12-18"
+    },
+    {
+      "id": "6339",
+      "cliente": "SAMUEL DAVID GAMBA LUQUE",
+      "total": 274180,
+      "status": "open",
+      "fecha": "2026-12-18"
+    },
+    {
+      "id": "6338",
+      "cliente": "PINEA S.A.S",
+      "total": 322590,
+      "status": "open",
+      "fecha": "2026-12-18"
+    },
     {
       "id": "6337",
       "cliente": "ANTHONY CRAIG WATSON",

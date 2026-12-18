@@ -1,15 +1,57 @@
 {
-  "generado": "2026-12-18 19:35:18",
+  "generado": "2026-12-18 23:07:07",
   "anio": "2026",
-  "total_abiertas": 211,
-  "total_anio": 191,
+  "total_abiertas": 217,
+  "total_anio": 197,
   "meses": [
     {
       "mes": "2026-12",
       "label": "Diciembre 2026",
-      "count": 30,
-      "monto": 12614696,
+      "count": 36,
+      "monto": 14592956,
       "facturas": [
+        {
+          "numero": "FE927",
+          "cliente": "DANIEL SCHMUTTE",
+          "fecha": "2026-12-18",
+          "total": 588270,
+          "balance": 588270
+        },
+        {
+          "numero": "FE926",
+          "cliente": "CECILIA ALICIA BRAVO DE NOHAVA",
+          "fecha": "2026-12-18",
+          "total": 212300,
+          "balance": 212300
+        },
+        {
+          "numero": "FE925",
+          "cliente": "CEMIEL SAS (Papi Tienda)",
+          "fecha": "2026-12-18",
+          "total": 322590,
+          "balance": 322590
+        },
+        {
+          "numero": "FE924",
+          "cliente": "ASTRID ELENA (Divergente) ARANGO QUIROS",
+          "fecha": "2026-12-18",
+          "total": 258330,
+          "balance": 258330
+        },
+        {
+          "numero": "FE923",
+          "cliente": "SAMUEL DAVID GAMBA LUQUE",
+          "fecha": "2026-12-18",
+          "total": 274180,
+          "balance": 274180
+        },
+        {
+          "numero": "FE922",
+          "cliente": "PINEA S.A.S",
+          "fecha": "2026-12-18",
+          "total": 322590,
+          "balance": 322590
+        },
         {
           "numero": "FE921",
           "cliente": "ANTHONY CRAIG WATSON",

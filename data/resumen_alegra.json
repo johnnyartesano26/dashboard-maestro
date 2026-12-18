@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-18 07:54:25",
+  "generado": "2026-12-18 14:46:33",
   "anio": 2026,
   "kpis": {
-    "total_anual": 596394796,
-    "num_facturas": 4636,
-    "ticket_promedio": 128644
+    "total_anual": 596717386,
+    "num_facturas": 4637,
+    "ticket_promedio": 128686
   },
   "por_mes": {
     "2026-01": {
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 29702822,
-      "count": 261
+      "total": 30025412,
+      "count": 262
     }
   },
   "por_mes_bar": {
@@ -152,8 +152,8 @@
       "count": 51
     },
     "2026-12": {
-      "total": 12753216,
-      "count": 31
+      "total": 13075806,
+      "count": 32
     }
   },
   "por_mes_factura": {
@@ -202,8 +202,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 29321322,
-      "count": 261
+      "total": 29631912,
+      "count": 262
     }
   },
   "por_mes_domicilio": {
@@ -252,8 +252,8 @@
       "count": 43
     },
     "2026-12": {
-      "total": 381500,
-      "count": 28
+      "total": 393500,
+      "count": 29
     }
   },
   "por_estado": {
@@ -266,8 +266,8 @@
       "count": 13
     },
     "open": {
-      "total": 108254648,
-      "count": 190
+      "total": 108577238,
+      "count": 191
     },
     "void": {
       "total": 814099,
@@ -280,24 +280,24 @@
       "unidades": 2788
     },
     "Cerveza en botella American India Pale Ale - Vagabundo": {
-      "total": 49701542,
-      "unidades": 4458
+      "total": 49769372,
+      "unidades": 4464
     },
     "Cerveza American IPA - Vagabundo": {
       "total": 45251395,
       "unidades": 2478
     },
     "Cerveza en botella Irish Red Ale - Mística": {
-      "total": 35840634,
-      "unidades": 3635
+      "total": 35901324,
+      "unidades": 3641
     },
     "Cerveza en botella Stout - Sangre Negra": {
-      "total": 34985025,
-      "unidades": 3523
+      "total": 35045715,
+      "unidades": 3529
     },
     "Cerveza en botella Golden Ale - Siempre Viva": {
-      "total": 32157772,
-      "unidades": 3268
+      "total": 32218462,
+      "unidades": 3274
     },
     "Cerveza Irish Red Ale - Mística": {
       "total": 27739395,
@@ -324,8 +324,8 @@
       "unidades": 1057
     },
     "Cerveza en botella American Pale Ale - Cienfuegos": {
-      "total": 13404557,
-      "unidades": 1354
+      "total": 13465247,
+      "unidades": 1360
     },
     "Hidromiel - Bandada": {
       "total": 12962000,
@@ -352,8 +352,8 @@
       "unidades": 600
     },
     "Domicilio": {
-      "total": 6444201,
-      "unidades": 481
+      "total": 6456201,
+      "unidades": 482
     },
     "Mini hamburguesa": {
       "total": 6290882,
@@ -721,6 +721,10 @@
       "total": 3090636,
       "count": 3
     },
+    "ANTHONY CRAIG WATSON": {
+      "total": 3066640,
+      "count": 13
+    },
     "ORLANDO VICENTE CEBALLOS ROMERO": {
       "total": 2780100,
       "count": 7
@@ -728,10 +732,6 @@
     "Inversiones Zeppelin S.A.S": {
       "total": 2747649,
       "count": 5
-    },
-    "ANTHONY CRAIG WATSON": {
-      "total": 2744050,
-      "count": 12
     },
     "LUIS ALFONSO ARANGO VASQUEZ": {
       "total": 2684905,

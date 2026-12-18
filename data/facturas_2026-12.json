@@ -1,10 +1,17 @@
 {
   "fecha": "2026-12-18",
-  "total": 261,
-  "monto": 29702822,
+  "total": 262,
+  "monto": 30025412,
   "drafts": 0,
   "drafts_monto": 0,
   "facturas": [
+    {
+      "id": "6337",
+      "cliente": "ANTHONY CRAIG WATSON",
+      "total": 322590,
+      "status": "open",
+      "fecha": "2026-12-18"
+    },
     {
       "id": "6336",
       "cliente": "Consumidor Final",

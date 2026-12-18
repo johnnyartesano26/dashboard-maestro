@@ -1,15 +1,22 @@
 {
-  "generado": "2026-12-18 07:54:39",
+  "generado": "2026-12-18 14:46:47",
   "anio": "2026",
-  "total_abiertas": 210,
-  "total_anio": 190,
+  "total_abiertas": 211,
+  "total_anio": 191,
   "meses": [
     {
       "mes": "2026-12",
       "label": "Diciembre 2026",
-      "count": 29,
-      "monto": 12292106,
+      "count": 30,
+      "monto": 12614696,
       "facturas": [
+        {
+          "numero": "FE921",
+          "cliente": "ANTHONY CRAIG WATSON",
+          "fecha": "2026-12-18",
+          "total": 322590,
+          "balance": 322590
+        },
         {
           "numero": "FE920",
           "cliente": "JOSE MAURICIO GALLEGO QUINTERO",

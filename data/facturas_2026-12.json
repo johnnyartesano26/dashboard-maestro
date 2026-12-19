@@ -1,10 +1,73 @@
 {
   "fecha": "2026-12-19",
-  "total": 274,
-  "monto": 32355672,
+  "total": 283,
+  "monto": 33148672,
   "drafts": 0,
   "drafts_monto": 0,
   "facturas": [
+    {
+      "id": "6358",
+      "cliente": "Consumidor Final",
+      "total": 229000,
+      "status": "closed",
+      "fecha": "2026-12-19"
+    },
+    {
+      "id": "6357",
+      "cliente": "Consumidor Final",
+      "total": 77000,
+      "status": "closed",
+      "fecha": "2026-12-19"
+    },
+    {
+      "id": "6356",
+      "cliente": "Consumidor Final",
+      "total": 50000,
+      "status": "closed",
+      "fecha": "2026-12-18"
+    },
+    {
+      "id": "6355",
+      "cliente": "Consumidor Final",
+      "total": 110000,
+      "status": "closed",
+      "fecha": "2026-12-18"
+    },
+    {
+      "id": "6354",
+      "cliente": "Consumidor Final",
+      "total": 90000,
+      "status": "closed",
+      "fecha": "2026-12-18"
+    },
+    {
+      "id": "6353",
+      "cliente": "Consumidor Final",
+      "total": 40000,
+      "status": "closed",
+      "fecha": "2026-12-18"
+    },
+    {
+      "id": "6352",
+      "cliente": "Consumidor Final",
+      "total": 112000,
+      "status": "closed",
+      "fecha": "2026-12-18"
+    },
+    {
+      "id": "6351",
+      "cliente": "Consumidor Final",
+      "total": 35000,
+      "status": "closed",
+      "fecha": "2026-12-18"
+    },
+    {
+      "id": "6350",
+      "cliente": "Consumidor Final",
+      "total": 50000,
+      "status": "closed",
+      "fecha": "2026-12-18"
+    },
     {
       "id": "6349",
       "cliente": "Consumidor Final",

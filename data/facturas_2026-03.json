@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-18",
-  "total": 415,
-  "monto": 59129316,
+  "fecha": "2026-12-19",
+  "total": 416,
+  "monto": 59515596,
   "drafts": 1,
   "drafts_monto": 1135141,
   "facturas": [
@@ -1633,6 +1633,13 @@
       "id": "2627",
       "cliente": "JUAN FELIPE Vulgaro Bar ARTEAGA GIRALDO",
       "total": 257760,
+      "status": "closed",
+      "fecha": "2026-03-16"
+    },
+    {
+      "id": "2626",
+      "cliente": "JOSE MAURICIO GALLEGO QUINTERO",
+      "total": 386280,
       "status": "closed",
       "fecha": "2026-03-16"
     },

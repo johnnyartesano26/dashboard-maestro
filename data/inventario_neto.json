@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-18T21:47:35.580958",
+  "generado": "2026-12-19T04:44:44.680807",
   "fecha_lectura": "2026-12-14 13:42:37",
   "fermentadores": [
     {
@@ -56,7 +56,7 @@
     {
       "codigo": "PTL01",
       "estilo": "GOLDEN ALE",
-      "litros": 77.0
+      "litros": 84.2
     },
     {
       "codigo": "PTL02",
@@ -147,8 +147,8 @@
     }
   ],
   "totales": {
-    "litros_fermentando": 1966,
-    "litros_barril": 76,
-    "ventas_cop": 11096400
+    "litros_fermentando": 1974,
+    "litros_barril": 84,
+    "ventas_cop": 9122600
   }
 }

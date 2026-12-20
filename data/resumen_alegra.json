@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-20 05:37:56",
+  "generado": "2026-12-20 11:44:56",
   "anio": 2026,
   "kpis": {
-    "total_anual": 600695646,
-    "num_facturas": 4670,
-    "ticket_promedio": 128629
+    "total_anual": 600785646,
+    "num_facturas": 4671,
+    "ticket_promedio": 128620
   },
   "por_mes": {
     "2026-01": {
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 34003672,
-      "count": 295
+      "total": 34093672,
+      "count": 296
     }
   },
   "por_mes_bar": {
@@ -102,8 +102,8 @@
       "count": 445
     },
     "2026-12": {
-      "total": 18949606,
-      "count": 257
+      "total": 19039606,
+      "count": 258
     }
   },
   "por_mes_externo": {
@@ -202,8 +202,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 33540672,
-      "count": 295
+      "total": 33630672,
+      "count": 296
     }
   },
   "por_mes_domicilio": {
@@ -258,8 +258,8 @@
   },
   "por_estado": {
     "closed": {
-      "total": 480419769,
-      "count": 4445
+      "total": 480509769,
+      "count": 4446
     },
     "draft": {
       "total": 8906280,
@@ -284,8 +284,8 @@
       "unidades": 4521
     },
     "Cerveza American IPA - Vagabundo": {
-      "total": 45536395,
-      "unidades": 2493
+      "total": 45555395,
+      "unidades": 2494
     },
     "Cerveza en botella Irish Red Ale - Mística": {
       "total": 36275579,
@@ -300,16 +300,16 @@
       "unidades": 3294
     },
     "Cerveza Irish Red Ale - Mística": {
-      "total": 27979395,
-      "unidades": 1802
+      "total": 27995395,
+      "unidades": 1803
     },
     "Experiencia de cata de cerveza": {
       "total": 25931104,
       "unidades": 5
     },
     "Cerveza Golden Ale - Siempre Viva": {
-      "total": 24982397,
-      "unidades": 1627
+      "total": 24998397,
+      "unidades": 1628
     },
     "Cerveza por litro American India Pale Ale - Vagabundo": {
       "total": 21793095,
@@ -320,8 +320,8 @@
       "unidades": 1089
     },
     "Cerveza APA - Cienfuegos": {
-      "total": 18561798,
-      "unidades": 1062
+      "total": 18579798,
+      "unidades": 1063
     },
     "Cerveza en botella American Pale Ale - Cienfuegos": {
       "total": 13667547,
@@ -384,8 +384,8 @@
       "unidades": 68
     },
     "Papas y plátanos chips": {
-      "total": 4116432,
-      "unidades": 607
+      "total": 4130431,
+      "unidades": 609
     },
     "Cerveza Red IPA MM": {
       "total": 4022000,
@@ -654,8 +654,8 @@
   },
   "por_cliente": {
     "Consumidor Final": {
-      "total": 286198394,
-      "count": 4070
+      "total": 286288394,
+      "count": 4071
     },
     "JUAN CARLOS ORREGO ZAPATA": {
       "total": 54351309,

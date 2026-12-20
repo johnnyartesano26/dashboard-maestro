@@ -1,10 +1,17 @@
 {
-  "fecha": "2026-12-19",
-  "total": 283,
-  "monto": 33148672,
+  "fecha": "2026-12-20",
+  "total": 284,
+  "monto": 33167672,
   "drafts": 0,
   "drafts_monto": 0,
   "facturas": [
+    {
+      "id": "6359",
+      "cliente": "Consumidor Final",
+      "total": 19000,
+      "status": "closed",
+      "fecha": "2026-12-19"
+    },
     {
       "id": "6358",
       "cliente": "Consumidor Final",

@@ -1045,7 +1045,7 @@
       "id": "6229",
       "cliente": "AIRENET SOLUCIONES EN AIRE ACONDICIONADO S.A.S.",
       "total": 1401582,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-12-11"
     },
     {
@@ -1388,14 +1388,14 @@
       "id": "6180",
       "cliente": "SEBASTIAN KILBY RESTREPO",
       "total": 516560,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-12-06"
     },
     {
       "id": "6179",
       "cliente": "ORRO S.A.S. Los Patios Boutique",
       "total": 269040,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-12-06"
     },
     {
@@ -1675,7 +1675,7 @@
       "id": "6139",
       "cliente": "MARTHA ELENA  (Punta Arena) PERDOMO JIMENEZ",
       "total": 261900,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-12-04"
     },
     {
@@ -1696,7 +1696,7 @@
       "id": "6136",
       "cliente": "DANIEL SCHMUTTE",
       "total": 267040,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-12-04"
     },
     {
@@ -1801,7 +1801,7 @@
       "id": "6121",
       "cliente": "JARDIN CERVECERO MED SAS.",
       "total": 322590,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-12-03"
     },
     {

@@ -247,7 +247,7 @@
       "id": "5142",
       "cliente": "CONSTRUCTORA ANROL S.A.S (Bar de Laureles)",
       "total": 146255,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-09-29"
     },
     {
@@ -261,14 +261,14 @@
       "id": "5140",
       "cliente": "PINEA S.A.S",
       "total": 431880,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-09-29"
     },
     {
       "id": "5139",
       "cliente": "FUNDACION JARDIN BOTANICO \"JOAQUIN ANTONIO URIBE\" DE MEDELLIN",
       "total": 155295,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-09-29"
     },
     {
@@ -282,7 +282,7 @@
       "id": "5137",
       "cliente": "DANIEL SCHMUTTE",
       "total": 329730,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-09-29"
     },
     {
@@ -1689,7 +1689,7 @@
       "id": "4936",
       "cliente": "JUAN ESTEBAN GOMEZ MORENO",
       "total": 529080,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-09-12"
     },
     {
@@ -2214,7 +2214,7 @@
       "id": "4861",
       "cliente": "JUAN ESTEBAN GOMEZ MORENO",
       "total": 512800,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-09-06"
     },
     {

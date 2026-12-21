@@ -9,7 +9,7 @@
       "id": "5579",
       "cliente": "PINEA S.A.S",
       "total": 196450,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-10-31"
     },
     {
@@ -149,7 +149,7 @@
       "id": "5559",
       "cliente": "CEMIEL SAS (Papi Tienda)",
       "total": 516560,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-10-31"
     },
     {
@@ -163,7 +163,7 @@
       "id": "5557",
       "cliente": "CECILIA ALICIA BRAVO DE NOHAVA",
       "total": 471340,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-10-31"
     },
     {
@@ -338,7 +338,7 @@
       "id": "5531",
       "cliente": "DANIEL SCHMUTTE",
       "total": 648960,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-10-29"
     },
     {
@@ -751,7 +751,7 @@
       "id": "5472",
       "cliente": "GOMEZ DE MARINILLA S.A.S. (LA PAMPA PROVENZA)",
       "total": 254760,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-10-24"
     },
     {
@@ -772,7 +772,7 @@
       "id": "5469",
       "cliente": "PINEA S.A.S",
       "total": 272610,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-10-24"
     },
     {
@@ -870,7 +870,7 @@
       "id": "5455",
       "cliente": "GOMEZ DE MARINILLA S.A.S. (LA PAMPA AV JARDIN)",
       "total": 254760,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-10-23"
     },
     {
@@ -919,7 +919,7 @@
       "id": "5448",
       "cliente": "JUAN ESTEBAN GOMEZ MORENO",
       "total": 529080,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-10-22"
     },
     {
@@ -1570,7 +1570,7 @@
       "id": "5355",
       "cliente": "JUAN ESTEBAN GOMEZ MORENO",
       "total": 544550,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-10-15"
     },
     {
@@ -2109,7 +2109,7 @@
       "id": "5278",
       "cliente": "DANIEL SCHMUTTE",
       "total": 466890,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-10-09"
     },
     {
@@ -2123,7 +2123,7 @@
       "id": "5276",
       "cliente": "ERICA TATIANA CANO",
       "total": 70805,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-10-09"
     },
     {
@@ -2634,7 +2634,7 @@
       "id": "5203",
       "cliente": "DANIEL SCHMUTTE",
       "total": 336870,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-10-03"
     },
     {
@@ -2760,7 +2760,7 @@
       "id": "5185",
       "cliente": "ANTHONY CRAIG WATSON",
       "total": 264280,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-10-02"
     },
     {

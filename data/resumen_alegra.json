@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-21 11:44:28",
+  "generado": "2026-12-21 20:53:59",
   "anio": 2026,
   "kpis": {
     "total_anual": 601320646,
@@ -258,16 +258,16 @@
   },
   "por_estado": {
     "closed": {
-      "total": 481044769,
-      "count": 4452
+      "total": 503079856,
+      "count": 4490
     },
     "draft": {
       "total": 8906280,
       "count": 13
     },
     "open": {
-      "total": 110555498,
-      "count": 197
+      "total": 88520411,
+      "count": 159
     },
     "void": {
       "total": 814099,

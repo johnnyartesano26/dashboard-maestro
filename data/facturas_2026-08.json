@@ -730,7 +730,7 @@
       "id": "4655",
       "cliente": "PINEA S.A.S",
       "total": 269040,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-08-24"
     },
     {
@@ -1031,7 +1031,7 @@
       "id": "4612",
       "cliente": "JUAN ESTEBAN GOMEZ MORENO",
       "total": 518560,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-08-21"
     },
     {
@@ -1059,7 +1059,7 @@
       "id": "4608",
       "cliente": "DANIEL SCHMUTTE",
       "total": 648460,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-08-21"
     },
     {
@@ -1934,7 +1934,7 @@
       "id": "4483",
       "cliente": "PINEA S.A.S",
       "total": 329730,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-08-11"
     },
     {
@@ -2424,7 +2424,7 @@
       "id": "4411",
       "cliente": "LAVATO MED SAS",
       "total": 259900,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-08-05"
     },
     {

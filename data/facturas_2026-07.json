@@ -72,14 +72,14 @@
       "id": "4314",
       "cliente": "PINEA S.A.S",
       "total": 260710,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-07-31"
     },
     {
       "id": "4313",
       "cliente": "MONKEY BURGER ENVIGADO",
       "total": 986040,
-      "status": "open",
+      "status": "closed",
       "fecha": "2026-07-31"
     },
     {

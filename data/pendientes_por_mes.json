@@ -1,14 +1,14 @@
 {
-  "generado": "2026-12-21 19:52:32",
+  "generado": "2026-12-21 20:21:04",
   "anio": "2026",
-  "total_abiertas": 187,
-  "total_anio": 167,
+  "total_abiertas": 186,
+  "total_anio": 166,
   "meses": [
     {
       "mes": "2026-12",
       "label": "Diciembre 2026",
-      "count": 34,
-      "monto": 12929474,
+      "count": 33,
+      "monto": 12412914,
       "facturas": [
         {
           "numero": "FE927",
@@ -177,13 +177,6 @@
           "fecha": "2026-12-06",
           "total": 690920,
           "balance": 690920
-        },
-        {
-          "numero": "FE901",
-          "cliente": "SEBASTIAN KILBY RESTREPO",
-          "fecha": "2026-12-06",
-          "total": 516560,
-          "balance": 516560
         },
         {
           "numero": "FE900",

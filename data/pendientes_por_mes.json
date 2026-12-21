@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-21 20:26:39",
+  "generado": "2026-12-21 20:27:31",
   "anio": "2026",
-  "total_abiertas": 180,
-  "total_anio": 160,
+  "total_abiertas": 179,
+  "total_anio": 159,
   "meses": [
     {
       "mes": "2026-12",
@@ -225,8 +225,8 @@
     {
       "mes": "2026-11",
       "label": "Noviembre 2026",
-      "count": 44,
-      "monto": 28256187,
+      "count": 43,
+      "monto": 27991907,
       "facturas": [
         {
           "numero": "FE889",
@@ -311,13 +311,6 @@
           "fecha": "2026-11-25",
           "total": 198830,
           "balance": 198830
-        },
-        {
-          "numero": "FE871",
-          "cliente": "ANTHONY CRAIG WATSON",
-          "fecha": "2026-11-21",
-          "total": 264280,
-          "balance": 264280
         },
         {
           "numero": "FE870",

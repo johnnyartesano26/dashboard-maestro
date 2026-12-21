@@ -1,14 +1,14 @@
 {
-  "generado": "2026-12-21 15:56:33",
+  "generado": "2026-12-21 15:57:58",
   "anio": "2026",
-  "total_abiertas": 215,
-  "total_anio": 195,
+  "total_abiertas": 214,
+  "total_anio": 194,
   "meses": [
     {
       "mes": "2026-12",
       "label": "Diciembre 2026",
-      "count": 35,
-      "monto": 14331056,
+      "count": 34,
+      "monto": 12929474,
       "facturas": [
         {
           "numero": "FE927",
@@ -142,13 +142,6 @@
           "fecha": "2026-12-11",
           "total": 206350,
           "balance": 206350
-        },
-        {
-          "numero": "FE907",
-          "cliente": "AIRENET SOLUCIONES EN AIRE ACONDICIONADO S.A.S.",
-          "fecha": "2026-12-11",
-          "total": 1401582,
-          "balance": 1401582
         },
         {
           "numero": "FE906",

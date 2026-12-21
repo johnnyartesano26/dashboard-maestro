@@ -2803,7 +2803,7 @@ async function cargarPendientesMensuales() {
           </tr></thead>
           <tbody>
             ${m.facturas.map(f => `
-              <tr>
+              <tr id="fila-${f.numero}">
                 <td><strong>${f.numero}</strong></td>
                 <td>${f.cliente}</td>
                 <td style="font-size:.8em;color:var(--mm-dim)">${f.fecha}</td>
@@ -2936,8 +2936,11 @@ async function confirmarAsentar() {
     );
     if (resp.status === 204) {
       cerrarAsentar();
-      showToast('✅ Pago de ' + asentarActual.numero + ' en proceso. Recarga en ~30 s.');
-      setTimeout(() => cargarPendientesMensuales(), 30000);
+      const num = asentarActual.numero;
+      delete pendientesIndex[num];
+      const fila = document.getElementById('fila-' + num);
+      if (fila) fila.remove();
+      showToast('✅ Pago de ' + num + ' en proceso. La factura desapareció de la lista.');
     } else {
       throw new Error('HTTP ' + resp.status);
     }

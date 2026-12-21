@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-21 19:36:59",
+  "generado": "2026-12-21 19:39:44",
   "anio": "2026",
-  "total_abiertas": 200,
-  "total_anio": 180,
+  "total_abiertas": 199,
+  "total_anio": 179,
   "meses": [
     {
       "mes": "2026-12",
@@ -590,16 +590,9 @@
     {
       "mes": "2026-10",
       "label": "Octubre 2026",
-      "count": 34,
-      "monto": 12562242,
+      "count": 33,
+      "monto": 12365792,
       "facturas": [
-        {
-          "numero": "FE838",
-          "cliente": "PINEA S.A.S",
-          "fecha": "2026-10-31",
-          "total": 196450,
-          "balance": 196450
-        },
         {
           "numero": "FE837",
           "cliente": "JUAN ESTEBAN GOMEZ MORENO",

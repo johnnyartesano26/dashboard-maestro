@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-21 19:46:26",
+  "generado": "2026-12-21 19:47:26",
   "anio": "2026",
-  "total_abiertas": 193,
-  "total_anio": 173,
+  "total_abiertas": 192,
+  "total_anio": 172,
   "meses": [
     {
       "mes": "2026-12",
@@ -590,8 +590,8 @@
     {
       "mes": "2026-10",
       "label": "Octubre 2026",
-      "count": 27,
-      "monto": 9690332,
+      "count": 26,
+      "monto": 9145782,
       "facturas": [
         {
           "numero": "FE837",
@@ -690,13 +690,6 @@
           "fecha": "2026-10-15",
           "total": 1277057,
           "balance": 1277057
-        },
-        {
-          "numero": "FE798",
-          "cliente": "JUAN ESTEBAN GOMEZ MORENO",
-          "fecha": "2026-10-15",
-          "total": 544550,
-          "balance": 544550
         },
         {
           "numero": "FE793",

@@ -1,14 +1,14 @@
 {
-  "generado": "2026-12-21 10:35:12",
+  "generado": "2026-12-21 15:56:33",
   "anio": "2026",
-  "total_abiertas": 216,
-  "total_anio": 196,
+  "total_abiertas": 215,
+  "total_anio": 195,
   "meses": [
     {
       "mes": "2026-12",
       "label": "Diciembre 2026",
-      "count": 36,
-      "monto": 14592956,
+      "count": 35,
+      "monto": 14331056,
       "facturas": [
         {
           "numero": "FE927",
@@ -198,13 +198,6 @@
           "fecha": "2026-12-06",
           "total": 269040,
           "balance": 269040
-        },
-        {
-          "numero": "FE899",
-          "cliente": "MARTHA ELENA  (Punta Arena) PERDOMO JIMENEZ",
-          "fecha": "2026-12-04",
-          "total": 261900,
-          "balance": 261900
         },
         {
           "numero": "FE898",

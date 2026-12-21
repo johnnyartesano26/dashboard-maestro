@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-21 19:42:25",
+  "generado": "2026-12-21 19:43:20",
   "anio": "2026",
-  "total_abiertas": 196,
-  "total_anio": 176,
+  "total_abiertas": 195,
+  "total_anio": 175,
   "meses": [
     {
       "mes": "2026-12",
@@ -590,8 +590,8 @@
     {
       "mes": "2026-10",
       "label": "Octubre 2026",
-      "count": 30,
-      "monto": 10728932,
+      "count": 29,
+      "monto": 10474172,
       "facturas": [
         {
           "numero": "FE837",
@@ -634,13 +634,6 @@
           "fecha": "2026-10-26",
           "total": 511900,
           "balance": 146875
-        },
-        {
-          "numero": "FE823",
-          "cliente": "GOMEZ DE MARINILLA S.A.S. (LA PAMPA PROVENZA)",
-          "fecha": "2026-10-24",
-          "total": 254760,
-          "balance": 254760
         },
         {
           "numero": "FE822",

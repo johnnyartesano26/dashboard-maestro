@@ -154,9 +154,12 @@ class LedgerInventario:
         self._sync_dashboard()
 
     def _sync_dashboard(self):
+        # Rutas relativas al repo (funcionan local y en el runner de GitHub):
+        #   LEDGER_DIR = .../dashboard-maestro/inventario
+        repo_root = LEDGER_DIR.parent
         destinos = [
-            Path("/mnt/c/Users/USUARIO/dashboard-maestro/data"),
-            Path("/mnt/c/Users/USUARIO/madremonte-dashboard/data"),
+            repo_root / "data",                                     # dashboard-maestro/data
+            repo_root.parent / "madremonte-dashboard" / "data",     # hermano (solo local)
         ]
         for destino in destinos:
             try:

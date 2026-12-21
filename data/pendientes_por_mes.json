@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-21 19:39:44",
+  "generado": "2026-12-21 19:40:38",
   "anio": "2026",
-  "total_abiertas": 199,
-  "total_anio": 179,
+  "total_abiertas": 198,
+  "total_anio": 178,
   "meses": [
     {
       "mes": "2026-12",
@@ -590,8 +590,8 @@
     {
       "mes": "2026-10",
       "label": "Octubre 2026",
-      "count": 33,
-      "monto": 12365792,
+      "count": 32,
+      "monto": 11849232,
       "facturas": [
         {
           "numero": "FE837",
@@ -599,13 +599,6 @@
           "fecha": "2026-10-31",
           "total": 500520,
           "balance": 500520
-        },
-        {
-          "numero": "FE836",
-          "cliente": "CEMIEL SAS (Papi Tienda)",
-          "fecha": "2026-10-31",
-          "total": 516560,
-          "balance": 516560
         },
         {
           "numero": "FE835",

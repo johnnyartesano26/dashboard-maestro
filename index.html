@@ -773,7 +773,8 @@ function copiarSync() {
   <div class="lock-box" style="width:min(460px,92vw)">
     <h3>✅ Asentar pago</h3>
     <p id="asentarFactura" style="color:var(--mm-text);font-weight:600;margin-bottom:4px"></p>
-    <p id="asentarBalance" style="margin-bottom:16px"></p>
+    <p id="asentarBalance" style="margin-bottom:4px"></p>
+    <p id="asentarResponsable" style="color:var(--mm-dim);font-size:.82em;margin-bottom:16px"></p>
 
     <label style="display:block;color:var(--mm-dim);font-size:.8em;margin-bottom:6px">Valor</label>
     <div style="display:flex;gap:16px;margin-bottom:8px;font-size:.85em;color:var(--mm-text)">
@@ -2798,7 +2799,7 @@ async function cargarPendientesMensuales() {
         </summary>
         <div class="table-wrap" style="margin-top:6px">
           <table><thead><tr>
-            <th>Factura</th><th>Cliente</th><th>Fecha factura</th><th>Total</th><th>Balance</th><th>Cuenta</th><th>Fecha pago</th><th>Acción</th>
+            <th>Factura</th><th>Cliente</th><th>Fecha factura</th><th>Total</th><th>Balance</th><th>Cuenta</th><th>Fecha pago</th><th>Responsable</th><th>Acción</th>
           </tr></thead>
           <tbody>
             ${m.facturas.map(f => `
@@ -2815,6 +2816,11 @@ async function cargarPendientesMensuales() {
                   <option value="Efectivo">Efectivo</option>
                 </select></td>
                 <td><input type="date" id="fpago-${f.numero}" value="${hoyStr}" style="background:var(--mm-bg);border:1px solid var(--mm-border);color:var(--mm-text);padding:5px 8px;border-radius:6px;font-size:.8em;font-family:inherit;width:132px"></td>
+                <td><select id="resp-${f.numero}" style="background:var(--mm-bg);border:1px solid var(--mm-border);color:var(--mm-text);padding:5px 8px;border-radius:6px;font-size:.8em;font-family:inherit">
+                  <option value="Johnny Guerrero">Johnny Guerrero</option>
+                  <option value="Mauricio Garcia">Mauricio Garcia</option>
+                  <option value="Juliana Cardona">Juliana Cardona</option>
+                </select></td>
                 <td><button onclick="abrirAsentar('${f.numero}')" style="background:var(--mm-gold);color:#fff;border:none;padding:6px 12px;border-radius:6px;cursor:pointer;font-size:.8em;font-weight:600;font-family:inherit">Asentar ✓</button></td>
               </tr>`).join('')}
           </tbody></table>
@@ -2845,6 +2851,10 @@ function abrirAsentar(numero) {
   if (inlineCta && inlineCta.value) document.getElementById('asentarCuenta').value = inlineCta.value;
   const inline = document.getElementById('fpago-' + numero);
   document.getElementById('asentarFecha').value = (inline && inline.value) ? inline.value : fechaLocal(new Date());
+  const inlineResp = document.getElementById('resp-' + numero);
+  const responsable = (inlineResp && inlineResp.value) ? inlineResp.value : 'Johnny Guerrero';
+  asentarActual.responsable = responsable;
+  document.getElementById('asentarResponsable').textContent = 'Responsable: ' + responsable;
   const err = document.getElementById('asentarError');
   err.textContent = ''; err.style.display = 'none';
   document.getElementById('asentarOverlay').style.display = 'flex';
@@ -2918,7 +2928,8 @@ async function confirmarAsentar() {
             factura: asentarActual.numero,
             monto: String(monto),
             cuenta: cuenta,
-            fecha: fecha
+            fecha: fecha,
+            responsable: asentarActual.responsable || ''
           }
         })
       }

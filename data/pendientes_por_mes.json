@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-21 19:40:38",
+  "generado": "2026-12-21 19:41:32",
   "anio": "2026",
-  "total_abiertas": 198,
-  "total_anio": 178,
+  "total_abiertas": 197,
+  "total_anio": 177,
   "meses": [
     {
       "mes": "2026-12",
@@ -590,8 +590,8 @@
     {
       "mes": "2026-10",
       "label": "Octubre 2026",
-      "count": 32,
-      "monto": 11849232,
+      "count": 31,
+      "monto": 11377892,
       "facturas": [
         {
           "numero": "FE837",
@@ -606,13 +606,6 @@
           "fecha": "2026-10-31",
           "total": 385660,
           "balance": 385660
-        },
-        {
-          "numero": "FE834",
-          "cliente": "CECILIA ALICIA BRAVO DE NOHAVA",
-          "fecha": "2026-10-31",
-          "total": 471340,
-          "balance": 471340
         },
         {
           "numero": "FE831",

@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-21 19:28:35",
+  "generado": "2026-12-21 19:30:45",
   "anio": "2026",
-  "total_abiertas": 207,
-  "total_anio": 187,
+  "total_abiertas": 206,
+  "total_anio": 186,
   "meses": [
     {
       "mes": "2026-12",
@@ -935,8 +935,8 @@
     {
       "mes": "2026-08",
       "label": "Agosto 2026",
-      "count": 14,
-      "monto": 7627725,
+      "count": 13,
+      "monto": 7367825,
       "facturas": [
         {
           "numero": "FE693",
@@ -1014,13 +1014,6 @@
           "fecha": "2026-08-06",
           "total": 263710,
           "balance": 263710
-        },
-        {
-          "numero": "FE646",
-          "cliente": "LAVATO MED SAS",
-          "fecha": "2026-08-05",
-          "total": 259900,
-          "balance": 259900
         },
         {
           "numero": "FE643",

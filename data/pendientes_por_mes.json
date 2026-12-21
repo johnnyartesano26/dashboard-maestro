@@ -1,14 +1,14 @@
 {
-  "generado": "2026-12-21 20:22:56",
+  "generado": "2026-12-21 20:23:52",
   "anio": "2026",
-  "total_abiertas": 184,
-  "total_anio": 164,
+  "total_abiertas": 183,
+  "total_anio": 163,
   "meses": [
     {
       "mes": "2026-12",
       "label": "Diciembre 2026",
-      "count": 31,
-      "monto": 11876834,
+      "count": 30,
+      "monto": 11554244,
       "facturas": [
         {
           "numero": "FE927",
@@ -205,13 +205,6 @@
           "fecha": "2026-12-04",
           "total": 242760,
           "balance": 242760
-        },
-        {
-          "numero": "FE893",
-          "cliente": "JARDIN CERVECERO MED SAS.",
-          "fecha": "2026-12-03",
-          "total": 322590,
-          "balance": 322590
         },
         {
           "numero": "FE892",

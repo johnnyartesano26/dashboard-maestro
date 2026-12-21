@@ -2798,7 +2798,7 @@ async function cargarPendientesMensuales() {
         </summary>
         <div class="table-wrap" style="margin-top:6px">
           <table><thead><tr>
-            <th>Factura</th><th>Cliente</th><th>Fecha factura</th><th>Total</th><th>Balance</th><th>Fecha pago</th><th>Acción</th>
+            <th>Factura</th><th>Cliente</th><th>Fecha factura</th><th>Total</th><th>Balance</th><th>Cuenta</th><th>Fecha pago</th><th>Acción</th>
           </tr></thead>
           <tbody>
             ${m.facturas.map(f => `
@@ -2808,6 +2808,12 @@ async function cargarPendientesMensuales() {
                 <td style="font-size:.8em;color:var(--mm-dim)">${f.fecha}</td>
                 <td>$${(f.total || 0).toLocaleString('es-CO')}</td>
                 <td style="color:var(--mm-red);font-weight:600">$${(f.balance || 0).toLocaleString('es-CO')}</td>
+                <td><select id="cuenta-${f.numero}" style="background:var(--mm-bg);border:1px solid var(--mm-border);color:var(--mm-text);padding:5px 8px;border-radius:6px;font-size:.8em;font-family:inherit">
+                  <option value="3598">3598</option>
+                  <option value="1490">1490</option>
+                  <option value="9437">9437</option>
+                  <option value="Efectivo">Efectivo</option>
+                </select></td>
                 <td><input type="date" id="fpago-${f.numero}" value="${hoyStr}" style="background:var(--mm-bg);border:1px solid var(--mm-border);color:var(--mm-text);padding:5px 8px;border-radius:6px;font-size:.8em;font-family:inherit;width:132px"></td>
                 <td><button onclick="abrirAsentar('${f.numero}')" style="background:var(--mm-gold);color:#fff;border:none;padding:6px 12px;border-radius:6px;cursor:pointer;font-size:.8em;font-weight:600;font-family:inherit">Asentar ✓</button></td>
               </tr>`).join('')}
@@ -2835,6 +2841,8 @@ function abrirAsentar(numero) {
   monto.value = f.balance || 0;
   monto.disabled = true;
   document.getElementById('asentarCuenta').value = '3598';
+  const inlineCta = document.getElementById('cuenta-' + numero);
+  if (inlineCta && inlineCta.value) document.getElementById('asentarCuenta').value = inlineCta.value;
   const inline = document.getElementById('fpago-' + numero);
   document.getElementById('asentarFecha').value = (inline && inline.value) ? inline.value : fechaLocal(new Date());
   const err = document.getElementById('asentarError');

@@ -768,6 +768,43 @@ function copiarSync() {
 <!-- ═══════════════ TOAST ═══════════════ -->
 <div class="toast" id="toast"></div>
 
+<!-- ═══════════════ MODAL ASENTAR PAGO ═══════════════ -->
+<div class="lock-overlay" id="asentarOverlay">
+  <div class="lock-box" style="width:min(460px,92vw)">
+    <h3>✅ Asentar pago</h3>
+    <p id="asentarFactura" style="color:var(--mm-text);font-weight:600;margin-bottom:4px"></p>
+    <p id="asentarBalance" style="margin-bottom:16px"></p>
+
+    <label style="display:block;color:var(--mm-dim);font-size:.8em;margin-bottom:6px">Valor</label>
+    <div style="display:flex;gap:16px;margin-bottom:8px;font-size:.85em;color:var(--mm-text)">
+      <label style="cursor:pointer"><input type="radio" name="asentarTipo" value="total" checked onchange="toggleAbono()"> Pago total</label>
+      <label style="cursor:pointer"><input type="radio" name="asentarTipo" value="abono" onchange="toggleAbono()"> Abono</label>
+    </div>
+    <input type="number" id="asentarMonto" placeholder="Valor a asentar" step="1" min="0" style="width:100%;box-sizing:border-box;background:var(--mm-bg);border:1px solid var(--mm-border);color:var(--mm-text);padding:11px 14px;border-radius:6px;font-size:.95em;margin-bottom:12px">
+
+    <label style="display:block;color:var(--mm-dim);font-size:.8em;margin-bottom:6px">Cuenta de destino</label>
+    <select id="asentarCuenta" style="width:100%;box-sizing:border-box;background:var(--mm-bg);border:1px solid var(--mm-border);color:var(--mm-text);padding:11px 14px;border-radius:6px;font-size:.95em;margin-bottom:12px">
+      <option value="3598">3598 — Cervecería Madre Monte</option>
+      <option value="1490">1490 — Juliana Cardona</option>
+      <option value="9437">9437 — Johnny Guerrero</option>
+      <option value="Efectivo">Efectivo — Caja</option>
+    </select>
+
+    <label style="display:block;color:var(--mm-dim);font-size:.8em;margin-bottom:6px">Fecha de pago (Alegra la exige)</label>
+    <input type="date" id="asentarFecha" style="width:100%;box-sizing:border-box;background:var(--mm-bg);border:1px solid var(--mm-border);color:var(--mm-text);padding:11px 14px;border-radius:6px;font-size:.95em;margin-bottom:6px">
+    <div style="display:flex;gap:6px;margin-bottom:12px">
+      <button type="button" onclick="setFechaHoy()" style="background:var(--mm-block);border:1px solid var(--mm-border);color:var(--mm-dim);padding:6px 12px;border-radius:6px;cursor:pointer;font-size:.8em;font-family:inherit">Hoy</button>
+      <button type="button" onclick="setFechaAyer()" style="background:var(--mm-block);border:1px solid var(--mm-border);color:var(--mm-dim);padding:6px 12px;border-radius:6px;cursor:pointer;font-size:.8em;font-family:inherit">Ayer</button>
+    </div>
+
+    <div class="lock-error" id="asentarError"></div>
+    <div class="lock-actions">
+      <button class="lock-cancel" onclick="cerrarAsentar()">Cancelar</button>
+      <button class="lock-ok" id="btnAsentarOk" onclick="confirmarAsentar()">Asentar ✓</button>
+    </div>
+  </div>
+</div>
+
 <script>
 // ═══════════════════════════════════════════════════
 // GLOBAL STATE
@@ -2751,6 +2788,8 @@ async function cargarPendientesMensuales() {
       cont.innerHTML = '<p style="color:var(--mm-dim)">Sin facturas pendientes.</p>';
       return;
     }
+    pendientesIndex = {};
+    d.meses.forEach(m => (m.facturas || []).forEach(f => { pendientesIndex[f.numero] = f; }));
     cont.innerHTML = d.meses.map((m, i) => `
       <details style="margin-bottom:8px" ${i === 0 ? 'open' : ''}>
         <summary style="cursor:pointer;font-weight:600;padding:10px 14px;background:var(--mm-block);border:1px solid var(--mm-border);border-radius:8px;list-style:none">
@@ -2758,7 +2797,7 @@ async function cargarPendientesMensuales() {
         </summary>
         <div class="table-wrap" style="margin-top:6px">
           <table><thead><tr>
-            <th>Factura</th><th>Cliente</th><th>Fecha</th><th>Total</th><th>Balance</th>
+            <th>Factura</th><th>Cliente</th><th>Fecha</th><th>Total</th><th>Balance</th><th>Acción</th>
           </tr></thead>
           <tbody>
             ${m.facturas.map(f => `
@@ -2768,6 +2807,7 @@ async function cargarPendientesMensuales() {
                 <td style="font-size:.8em;color:var(--mm-dim)">${f.fecha}</td>
                 <td>$${(f.total || 0).toLocaleString('es-CO')}</td>
                 <td style="color:var(--mm-red);font-weight:600">$${(f.balance || 0).toLocaleString('es-CO')}</td>
+                <td><button onclick="abrirAsentar('${f.numero}')" style="background:var(--mm-gold);color:#fff;border:none;padding:6px 12px;border-radius:6px;cursor:pointer;font-size:.8em;font-weight:600;font-family:inherit">Asentar ✓</button></td>
               </tr>`).join('')}
           </tbody></table>
         </div>
@@ -2775,6 +2815,114 @@ async function cargarPendientesMensuales() {
     `).join('');
   } catch (e) {
     cont.innerHTML = '<p style="color:var(--mm-red)">⚠️ No se pudo cargar el listado de pendientes.</p>';
+  }
+}
+
+// ═══════════════ ASENTAR PAGO (por factura) ═══════════════
+let pendientesIndex = {};
+let asentarActual = null;
+
+function abrirAsentar(numero) {
+  const f = pendientesIndex[numero];
+  if (!f) { showToast('⚠️ No se encontró la factura'); return; }
+  asentarActual = f;
+  document.getElementById('asentarFactura').textContent = f.numero + ' · ' + f.cliente;
+  document.getElementById('asentarBalance').textContent = 'Balance en Alegra: $' + (f.balance || 0).toLocaleString('es-CO');
+  document.querySelector('input[name="asentarTipo"][value="total"]').checked = true;
+  const monto = document.getElementById('asentarMonto');
+  monto.value = f.balance || 0;
+  monto.disabled = true;
+  document.getElementById('asentarCuenta').value = '3598';
+  document.getElementById('asentarFecha').value = fechaLocal(new Date());
+  const err = document.getElementById('asentarError');
+  err.textContent = ''; err.style.display = 'none';
+  document.getElementById('asentarOverlay').style.display = 'flex';
+}
+
+function cerrarAsentar() {
+  document.getElementById('asentarOverlay').style.display = 'none';
+}
+
+function fechaLocal(d) {
+  const pad = n => String(n).padStart(2, '0');
+  return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+}
+
+function setFechaHoy() {
+  document.getElementById('asentarFecha').value = fechaLocal(new Date());
+}
+
+function setFechaAyer() {
+  const d = new Date();
+  d.setDate(d.getDate() - 1);
+  document.getElementById('asentarFecha').value = fechaLocal(d);
+}
+
+function toggleAbono() {
+  const esAbono = document.querySelector('input[name="asentarTipo"]:checked').value === 'abono';
+  const monto = document.getElementById('asentarMonto');
+  monto.disabled = !esAbono;
+  if (esAbono) {
+    monto.value = '';
+  } else if (asentarActual) {
+    monto.value = asentarActual.balance || 0;
+  }
+}
+
+async function confirmarAsentar() {
+  const err = document.getElementById('asentarError');
+  if (!asentarActual) return;
+  const monto = parseFloat(document.getElementById('asentarMonto').value);
+  const cuenta = document.getElementById('asentarCuenta').value;
+  const fecha = document.getElementById('asentarFecha').value;
+
+  if (!monto || monto <= 0) {
+    err.textContent = 'Ingresa un valor válido.'; err.style.display = 'block'; return;
+  }
+  if (monto > (asentarActual.balance || 0) + 0.5) {
+    err.textContent = 'El valor supera el balance de la factura.'; err.style.display = 'block'; return;
+  }
+  if (!fecha) {
+    err.textContent = 'Selecciona la fecha de pago (Alegra la exige).'; err.style.display = 'block'; return;
+  }
+
+  const token = getGithubToken();
+  if (!token) { showToast('⚠️ Falta configurar el token de GitHub'); return; }
+
+  const btn = document.getElementById('btnAsentarOk');
+  btn.disabled = true; btn.textContent = '⏳ Asentando...';
+  try {
+    const resp = await fetch(
+      'https://api.github.com/repos/' + GITHUB_REPO + '/actions/workflows/asentar.yml/dispatches',
+      {
+        method: 'POST',
+        headers: {
+          'Accept': 'application/vnd.github+json',
+          'Authorization': 'Bearer ' + token,
+          'X-GitHub-Api-Version': '2022-11-28'
+        },
+        body: JSON.stringify({
+          ref: 'main',
+          inputs: {
+            factura: asentarActual.numero,
+            monto: String(monto),
+            cuenta: cuenta,
+            fecha: fecha
+          }
+        })
+      }
+    );
+    if (resp.status === 204) {
+      cerrarAsentar();
+      showToast('✅ Pago de ' + asentarActual.numero + ' en proceso. Recarga en ~30 s.');
+      setTimeout(() => cargarPendientesMensuales(), 30000);
+    } else {
+      throw new Error('HTTP ' + resp.status);
+    }
+  } catch (e) {
+    err.textContent = 'No se pudo asentar: ' + e.message; err.style.display = 'block';
+  } finally {
+    btn.disabled = false; btn.textContent = 'Asentar ✓';
   }
 }
 

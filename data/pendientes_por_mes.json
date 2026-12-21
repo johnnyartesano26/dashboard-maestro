@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-21 19:49:34",
+  "generado": "2026-12-21 19:50:27",
   "anio": "2026",
-  "total_abiertas": 190,
-  "total_anio": 170,
+  "total_abiertas": 189,
+  "total_anio": 169,
   "meses": [
     {
       "mes": "2026-12",
@@ -590,8 +590,8 @@
     {
       "mes": "2026-10",
       "label": "Octubre 2026",
-      "count": 24,
-      "monto": 8608087,
+      "count": 23,
+      "monto": 8271217,
       "facturas": [
         {
           "numero": "FE837",
@@ -732,13 +732,6 @@
           "fecha": "2026-10-05",
           "total": 252280,
           "balance": 252280
-        },
-        {
-          "numero": "FE770",
-          "cliente": "DANIEL SCHMUTTE",
-          "fecha": "2026-10-03",
-          "total": 336870,
-          "balance": 336870
         },
         {
           "numero": "FE767",

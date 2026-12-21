@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-21 16:02:20",
+  "generado": "2026-12-21 19:18:29",
   "anio": "2026",
-  "total_abiertas": 213,
-  "total_anio": 193,
+  "total_abiertas": 212,
+  "total_anio": 192,
   "meses": [
     {
       "mes": "2026-12",
@@ -1069,16 +1069,9 @@
     {
       "mes": "2026-07",
       "label": "Julio 2026",
-      "count": 8,
-      "monto": 3171405,
+      "count": 7,
+      "monto": 2910695,
       "facturas": [
-        {
-          "numero": "FE634",
-          "cliente": "PINEA S.A.S",
-          "fecha": "2026-07-31",
-          "total": 260710,
-          "balance": 260710
-        },
         {
           "numero": "FE633",
           "cliente": "MONKEY BURGER ENVIGADO",

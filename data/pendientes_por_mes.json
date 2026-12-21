@@ -1,14 +1,14 @@
 {
-  "generado": "2026-12-21 20:21:04",
+  "generado": "2026-12-21 20:22:00",
   "anio": "2026",
-  "total_abiertas": 186,
-  "total_anio": 166,
+  "total_abiertas": 185,
+  "total_anio": 165,
   "meses": [
     {
       "mes": "2026-12",
       "label": "Diciembre 2026",
-      "count": 33,
-      "monto": 12412914,
+      "count": 32,
+      "monto": 12143874,
       "facturas": [
         {
           "numero": "FE927",
@@ -177,13 +177,6 @@
           "fecha": "2026-12-06",
           "total": 690920,
           "balance": 690920
-        },
-        {
-          "numero": "FE900",
-          "cliente": "ORRO S.A.S. Los Patios Boutique",
-          "fecha": "2026-12-06",
-          "total": 269040,
-          "balance": 269040
         },
         {
           "numero": "FE898",

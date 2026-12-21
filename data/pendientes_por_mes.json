@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-21 19:18:29",
+  "generado": "2026-12-21 19:19:54",
   "anio": "2026",
-  "total_abiertas": 212,
-  "total_anio": 192,
+  "total_abiertas": 211,
+  "total_anio": 191,
   "meses": [
     {
       "mes": "2026-12",
@@ -1069,16 +1069,9 @@
     {
       "mes": "2026-07",
       "label": "Julio 2026",
-      "count": 7,
-      "monto": 2910695,
+      "count": 6,
+      "monto": 1924655,
       "facturas": [
-        {
-          "numero": "FE633",
-          "cliente": "MONKEY BURGER ENVIGADO",
-          "fecha": "2026-07-31",
-          "total": 986040,
-          "balance": 986040
-        },
         {
           "numero": "FE623",
           "cliente": "Martin La Vendimia Emilio Jaramillo Marín",

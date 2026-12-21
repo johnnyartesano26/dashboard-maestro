@@ -896,6 +896,22 @@ function switchTab(name) {
 let alegraCharts = {};
 let resumenAlegra = null;
 
+// Cifras principales del Resumen General, tomadas de Alegra (al día) con
+// fallback al consolidado de Google Sheets (clientes_mensuales.json).
+function resumenPrincipal() {
+  const k = (resumenAlegra && resumenAlegra.kpis) || null;
+  let clientes = 0;
+  if (resumenAlegra && resumenAlegra.por_cliente) {
+    clientes = Object.keys(resumenAlegra.por_cliente).filter(n => n !== 'Consumidor Final').length;
+  }
+  return {
+    anio: (resumenAlegra && resumenAlegra.anio) || '',
+    totalFacturado: (k && k.total_anual) ? k.total_anual : importeConsolidado,
+    numFacturas: (k && k.num_facturas) ? k.num_facturas : totalFacturasConsolidado,
+    clientesActivos: clientes || totalClientesConsolidado
+  };
+}
+
 function metaAnual(anio) {
   const m = catalogoData && catalogoData.metas_anuales;
   const v = m ? m[String(anio)] : null;
@@ -1369,14 +1385,15 @@ function updateOverviewFromData() {
 
   const inv = periodoActual.inventario || {};
   const vb = periodoActual.ventas_bar || {};
+  const rp = resumenPrincipal();
 
   document.getElementById('kpiOverview').innerHTML = `
     <div class="kpi"><div class="val green">$${vb.total_ventas ? (vb.total_ventas/1e6).toFixed(1)+'M' : '--'}</div><div class="lab">Ventas Bar ${periodoActual.mes}</div></div>
-    <div class="kpi"><div class="val cyan">${totalFacturasConsolidado || '--'}</div><div class="lab">Facturas emitidas (consolidado)</div></div>
-    <div class="kpi"><div class="val blue">$${(importeConsolidado/1e6).toFixed(1)}M</div><div class="lab">Total facturado</div></div>
+    <div class="kpi"><div class="val cyan">${rp.numFacturas ? rp.numFacturas.toLocaleString('es-CO') : '--'}</div><div class="lab">Facturas emitidas ${rp.anio}</div></div>
+    <div class="kpi"><div class="val blue">$${(rp.totalFacturado/1e6).toFixed(1)}M</div><div class="lab">Total facturado ${rp.anio}</div></div>
     <div class="kpi"><div class="val yellow">${inv.ocupacion_tanques ? inv.ocupacion_tanques+'%' : '--'}</div><div class="lab">Ocupación tanques</div></div>
     <div class="kpi"><div class="val green">${inv.litros_activos ? inv.litros_activos.toLocaleString()+' L' : '--'}</div><div class="lab">Producción activa</div></div>
-    <div class="kpi"><div class="val cyan">${totalClientesConsolidado || '--'}</div><div class="lab">Clientes activos</div></div>
+    <div class="kpi"><div class="val cyan">${rp.clientesActivos || '--'}</div><div class="lab">Clientes activos ${rp.anio}</div></div>
   `;
 
   document.getElementById('summaryCards').innerHTML = `
@@ -1392,10 +1409,10 @@ function updateOverviewFromData() {
     <div class="summary-card">
       <div class="icon">📄</div>
       <div class="info">
-        <h3>Facturación Total — Consolidado</h3>
-        <p>${totalFacturasConsolidado} facturas · $${importeConsolidado.toLocaleString('es-CO')} COP<br>
-        ${totalClientesConsolidado} clientes · ${rangoClientesLabel || 'Consolidado'}<br>
-        Actualizado desde Google Sheets</p>
+        <h3>Facturación Total — ${rp.anio ? 'Alegra ' + rp.anio : 'Consolidado'}</h3>
+        <p>${rp.numFacturas ? rp.numFacturas.toLocaleString('es-CO') : '--'} facturas · $${rp.totalFacturado.toLocaleString('es-CO')} COP<br>
+        ${rp.clientesActivos || '--'} clientes activos<br>
+        Actualizado desde Alegra API</p>
       </div>
     </div>
     <div class="summary-card">
@@ -1460,6 +1477,7 @@ function updateOverviewFromCatalogo() {
   const vb = periodoActual.ventas_bar || {};
   const inv = periodoActual.inventario || {};
   const f = periodoActual.facturacion || {};
+  const rp = resumenPrincipal();
 
   // Calcular datos de inventario desde plantaData como fallback
   let plantaOcupacion = null, plantaLitros = null, plantaBotellas = null, plantaBarriles = null, plantaFermentadores = 0;
@@ -1492,11 +1510,11 @@ function updateOverviewFromCatalogo() {
 
   document.getElementById('kpiOverview').innerHTML = `
     <div class="kpi"><div class="val green">$${vb.total_ventas ? (vb.total_ventas/1e6).toFixed(1)+'M' : '--'}</div><div class="lab">Ventas Bar ${periodoActual.mes}</div></div>
-    <div class="kpi"><div class="val cyan">${totalFacturasConsolidado || '--'}</div><div class="lab">Facturas emitidas (consolidado)</div></div>
-    <div class="kpi"><div class="val blue">$${(importeConsolidado/1e6).toFixed(1)}M</div><div class="lab">Total facturado</div></div>
+    <div class="kpi"><div class="val cyan">${rp.numFacturas ? rp.numFacturas.toLocaleString('es-CO') : '--'}</div><div class="lab">Facturas emitidas ${rp.anio}</div></div>
+    <div class="kpi"><div class="val blue">$${(rp.totalFacturado/1e6).toFixed(1)}M</div><div class="lab">Total facturado ${rp.anio}</div></div>
     <div class="kpi"><div class="val yellow">${inv.ocupacion_tanques ? inv.ocupacion_tanques+'%' : '--'}</div><div class="lab">Ocupación tanques</div></div>
     <div class="kpi"><div class="val green">${inv.litros_activos ? inv.litros_activos.toLocaleString()+' L' : '--'}</div><div class="lab">Producción activa</div></div>
-    <div class="kpi"><div class="val cyan">${totalClientesConsolidado || '--'}</div><div class="lab">Clientes activos</div></div>
+    <div class="kpi"><div class="val cyan">${rp.clientesActivos || '--'}</div><div class="lab">Clientes activos ${rp.anio}</div></div>
   `;
 
   document.getElementById('summaryCards').innerHTML = `
@@ -1512,10 +1530,10 @@ function updateOverviewFromCatalogo() {
     <div class="summary-card">
       <div class="icon">📄</div>
       <div class="info">
-        <h3>Facturación Total — Consolidado</h3>
-        <p>${totalFacturasConsolidado} facturas · $${importeConsolidado.toLocaleString('es-CO')} COP<br>
-        ${totalClientesConsolidado} clientes · ${rangoClientesLabel || 'Consolidado'}<br>
-        Actualizado desde Google Sheets</p>
+        <h3>Facturación Total — ${rp.anio ? 'Alegra ' + rp.anio : 'Consolidado'}</h3>
+        <p>${rp.numFacturas ? rp.numFacturas.toLocaleString('es-CO') : '--'} facturas · $${rp.totalFacturado.toLocaleString('es-CO')} COP<br>
+        ${rp.clientesActivos || '--'} clientes activos<br>
+        Actualizado desde Alegra API</p>
       </div>
     </div>
     <div class="summary-card">
@@ -1585,9 +1603,10 @@ function updateHeroBanner() {
   const mEl = document.getElementById('heroMeta');
   const mLab = document.getElementById('heroMetaLab');
   const aEl = document.getElementById('heroAvance');
-  if (fEl) fEl.textContent = '$' + (importeConsolidado / 1e6).toFixed(1) + 'M';
-  if (nEl) nEl.textContent = totalFacturasConsolidado || '--';
-  if (cEl) cEl.textContent = totalClientesConsolidado || '--';
+  const rp = resumenPrincipal();
+  if (fEl) fEl.textContent = '$' + (rp.totalFacturado / 1e6).toFixed(1) + 'M';
+  if (nEl) nEl.textContent = rp.numFacturas ? rp.numFacturas.toLocaleString('es-CO') : '--';
+  if (cEl) cEl.textContent = rp.clientesActivos || '--';
   if (pEl) pEl.textContent = periodoActual ? periodoActual.mes : '--';
 
   const anio = (resumenAlegra && resumenAlegra.anio) || new Date().getFullYear();

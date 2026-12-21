@@ -2790,6 +2790,7 @@ async function cargarPendientesMensuales() {
     }
     pendientesIndex = {};
     d.meses.forEach(m => (m.facturas || []).forEach(f => { pendientesIndex[f.numero] = f; }));
+    const hoyStr = fechaLocal(new Date());
     cont.innerHTML = d.meses.map((m, i) => `
       <details style="margin-bottom:8px" ${i === 0 ? 'open' : ''}>
         <summary style="cursor:pointer;font-weight:600;padding:10px 14px;background:var(--mm-block);border:1px solid var(--mm-border);border-radius:8px;list-style:none">
@@ -2797,7 +2798,7 @@ async function cargarPendientesMensuales() {
         </summary>
         <div class="table-wrap" style="margin-top:6px">
           <table><thead><tr>
-            <th>Factura</th><th>Cliente</th><th>Fecha</th><th>Total</th><th>Balance</th><th>Acción</th>
+            <th>Factura</th><th>Cliente</th><th>Fecha factura</th><th>Total</th><th>Balance</th><th>Fecha pago</th><th>Acción</th>
           </tr></thead>
           <tbody>
             ${m.facturas.map(f => `
@@ -2807,6 +2808,7 @@ async function cargarPendientesMensuales() {
                 <td style="font-size:.8em;color:var(--mm-dim)">${f.fecha}</td>
                 <td>$${(f.total || 0).toLocaleString('es-CO')}</td>
                 <td style="color:var(--mm-red);font-weight:600">$${(f.balance || 0).toLocaleString('es-CO')}</td>
+                <td><input type="date" id="fpago-${f.numero}" value="${hoyStr}" style="background:var(--mm-bg);border:1px solid var(--mm-border);color:var(--mm-text);padding:5px 8px;border-radius:6px;font-size:.8em;font-family:inherit;width:132px"></td>
                 <td><button onclick="abrirAsentar('${f.numero}')" style="background:var(--mm-gold);color:#fff;border:none;padding:6px 12px;border-radius:6px;cursor:pointer;font-size:.8em;font-weight:600;font-family:inherit">Asentar ✓</button></td>
               </tr>`).join('')}
           </tbody></table>
@@ -2833,7 +2835,8 @@ function abrirAsentar(numero) {
   monto.value = f.balance || 0;
   monto.disabled = true;
   document.getElementById('asentarCuenta').value = '3598';
-  document.getElementById('asentarFecha').value = fechaLocal(new Date());
+  const inline = document.getElementById('fpago-' + numero);
+  document.getElementById('asentarFecha').value = (inline && inline.value) ? inline.value : fechaLocal(new Date());
   const err = document.getElementById('asentarError');
   err.textContent = ''; err.style.display = 'none';
   document.getElementById('asentarOverlay').style.display = 'flex';

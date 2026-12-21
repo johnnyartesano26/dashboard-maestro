@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-21 19:25:56",
+  "generado": "2026-12-21 19:28:35",
   "anio": "2026",
-  "total_abiertas": 208,
-  "total_anio": 188,
+  "total_abiertas": 207,
+  "total_anio": 187,
   "meses": [
     {
       "mes": "2026-12",
@@ -935,8 +935,8 @@
     {
       "mes": "2026-08",
       "label": "Agosto 2026",
-      "count": 15,
-      "monto": 7957455,
+      "count": 14,
+      "monto": 7627725,
       "facturas": [
         {
           "numero": "FE693",
@@ -979,13 +979,6 @@
           "fecha": "2026-08-12",
           "total": 263710,
           "balance": 263710
-        },
-        {
-          "numero": "FE660",
-          "cliente": "PINEA S.A.S",
-          "fecha": "2026-08-11",
-          "total": 329730,
-          "balance": 329730
         },
         {
           "numero": "FE659",

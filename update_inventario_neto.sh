@@ -57,11 +57,11 @@ fi
 echo "[$(date)] ✅ nucleo_de_inventario.py completado" >> $LOG
 
 # Verificar si hay cambios respecto al backup
-if ! diff -q "$JSON_FILE" /tmp/inventario_neto_backup.json > /dev/null 2>&1; then
-    echo "[$(date)] Cambios detectados en inventario_neto.json. Pusheando..." >> $LOG
-    
-    cd "$REPO_DIR"
-    git add data/inventario_neto.json update_inventario_neto.sh
+cd "$REPO_DIR"
+git add data/inventario_neto.json data/ledger_inventario.json update_inventario_neto.sh
+
+if ! git diff --cached --quiet; then
+    echo "[$(date)] Cambios detectados en inventario (neto/ledger). Pusheando..." >> $LOG
     
     # Commit con resumen
     RESUMEN=$(python3 -c "
@@ -106,7 +106,21 @@ if token:
 " >> $LOG 2>&1
 
 else
-    echo "[$(date)] Sin cambios en inventario_neto.json" >> $LOG
+    echo "[$(date)] Sin cambios en inventario (neto ni ledger)" >> $LOG
+fi
+
+# ── Push del ledger al dashboard de planta (madremonte-dashboard) ──
+MADRE_REPO="/mnt/c/Users/USUARIO/madremonte-dashboard"
+if [ -f "$MADRE_REPO/data/ledger_inventario.json" ]; then
+    git -C "$MADRE_REPO" remote set-url origin git@github.com:johnnyartesano26/madremonte-dashboard.git 2>>$LOG
+    git -C "$MADRE_REPO" pull --rebase origin main >> $LOG 2>&1 || { git -C "$MADRE_REPO" rebase --abort >> $LOG 2>&1 || true; }
+    git -C "$MADRE_REPO" add data/ledger_inventario.json
+    if git -C "$MADRE_REPO" diff --cached --quiet; then
+        echo "[$(date)] Sin cambios en ledger de madremonte-dashboard" >> $LOG
+    else
+        git -C "$MADRE_REPO" commit -m "Auto-ledger: $(date '+%Y-%m-%d %H:%M')" >> $LOG 2>&1
+        git -C "$MADRE_REPO" push origin main >> $LOG 2>&1 && echo "[$(date)] ✅ Push ledger planta OK" >> $LOG || echo "[$(date)] ⚠️ Push ledger planta falló" >> $LOG
+    fi
 fi
 
 echo "[$(date)] ✅ Finalizado" >> $LOG

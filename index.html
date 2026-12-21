@@ -2682,6 +2682,30 @@ async function initConciliacion() {
 
 // ═══════════════ DISPARADOR MANUAL (GitHub Actions) ═══════════════
 const GITHUB_REPO = 'johnnyartesano26/alegra-conciliacion-pagos';
+const DASHBOARD_REPO = 'johnnyartesano26/dashboard-maestro';
+
+// Dispara el workflow de actualización del dashboard (regenera pendientes_por_mes.json).
+// Es "fire-and-forget": si el token no tiene acceso a ese repo, no rompe el asentamiento.
+async function dispararActualizacionDashboard() {
+  const token = getGithubToken();
+  if (!token) return;
+  try {
+    await fetch(
+      'https://api.github.com/repos/' + DASHBOARD_REPO + '/actions/workflows/actualizar-diario.yml/dispatches',
+      {
+        method: 'POST',
+        headers: {
+          'Accept': 'application/vnd.github+json',
+          'Authorization': 'Bearer ' + token,
+          'X-GitHub-Api-Version': '2022-11-28'
+        },
+        body: JSON.stringify({ ref: 'main' })
+      }
+    );
+  } catch (e) {
+    // Silencioso: el pago ya quedó asentado; solo no se refrescó el JSON al instante.
+  }
+}
 
 // El token se guarda en el navegador (localStorage), NO en el código,
 // para no exponerlo en el repositorio público.
@@ -2940,6 +2964,7 @@ async function confirmarAsentar() {
       delete pendientesIndex[num];
       const fila = document.getElementById('fila-' + num);
       if (fila) fila.remove();
+      dispararActualizacionDashboard();
       showToast('✅ Pago de ' + num + ' en proceso. La factura desapareció de la lista.');
     } else {
       throw new Error('HTTP ' + resp.status);

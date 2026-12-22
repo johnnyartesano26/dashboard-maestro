@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-22 02:38:51",
+  "generado": "2026-12-22 09:56:31",
   "anio": 2026,
   "kpis": {
-    "total_anual": 601526546,
-    "num_facturas": 4681,
-    "ticket_promedio": 128504
+    "total_anual": 601852138,
+    "num_facturas": 4685,
+    "ticket_promedio": 128464
   },
   "por_mes": {
     "2026-01": {
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 34834572,
-      "count": 306
+      "total": 35160164,
+      "count": 310
     }
   },
   "por_mes_bar": {
@@ -102,8 +102,8 @@
       "count": 445
     },
     "2026-12": {
-      "total": 19780506,
-      "count": 268
+      "total": 20106098,
+      "count": 272
     }
   },
   "por_mes_externo": {
@@ -202,8 +202,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 34371572,
-      "count": 306
+      "total": 34697164,
+      "count": 310
     }
   },
   "por_mes_domicilio": {
@@ -258,8 +258,8 @@
   },
   "por_estado": {
     "closed": {
-      "total": 503285756,
-      "count": 4494
+      "total": 503611348,
+      "count": 4498
     },
     "draft": {
       "total": 8906280,
@@ -400,12 +400,12 @@
       "unidades": 146
     },
     "B Botella IPA": {
-      "total": 2419999,
-      "unidades": 139
+      "total": 2457999,
+      "unidades": 141
     },
     "Nachos Pulled pork": {
-      "total": 2320440,
-      "unidades": 129
+      "total": 2338440,
+      "unidades": 130
     },
     "Evento banda": {
       "total": 2271040,
@@ -415,25 +415,25 @@
       "total": 2184500,
       "unidades": 148
     },
+    "B Botella Golden Ale": {
+      "total": 2135999,
+      "unidades": 138
+    },
     "Soda": {
       "total": 2129000,
       "unidades": 355
-    },
-    "B Botella Golden Ale": {
-      "total": 2119999,
-      "unidades": 137
     },
     "Jarra Hidromiel": {
       "total": 2091000,
       "unidades": 23
     },
+    "B Botella APA": {
+      "total": 1997999,
+      "unidades": 119
+    },
     "B Botella Irish Red Ale": {
       "total": 1968999,
       "unidades": 130
-    },
-    "B Botella APA": {
-      "total": 1943999,
-      "unidades": 116
     },
     "Cerveza invitada": {
       "total": 1841000,
@@ -451,13 +451,13 @@
       "total": 1488997,
       "unidades": 123
     },
+    "B Botella Stout": {
+      "total": 1478999,
+      "unidades": 88
+    },
     "Jarra Chope de vino": {
       "total": 1344997,
       "unidades": 18
-    },
-    "B Botella Stout": {
-      "total": 1316999,
-      "unidades": 79
     },
     "Cañita de barril Irish Red Ale - Mística": {
       "total": 1176986,
@@ -516,8 +516,8 @@
       "unidades": 114
     },
     "Cañita de barril Stout - Sangre Negra": {
-      "total": 687993,
-      "unidades": 68
+      "total": 697993,
+      "unidades": 69
     },
     "Aguas frescas": {
       "total": 665993,
@@ -654,8 +654,8 @@
   },
   "por_cliente": {
     "Consumidor Final": {
-      "total": 287029294,
-      "count": 4081
+      "total": 287354886,
+      "count": 4085
     },
     "JUAN CARLOS ORREGO ZAPATA": {
       "total": 54351309,

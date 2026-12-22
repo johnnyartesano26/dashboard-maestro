@@ -1,10 +1,38 @@
 {
   "fecha": "2026-12-22",
-  "total": 306,
-  "monto": 34834572,
+  "total": 310,
+  "monto": 35160164,
   "drafts": 0,
   "drafts_monto": 0,
   "facturas": [
+    {
+      "id": "6385",
+      "cliente": "Consumidor Final",
+      "total": 128926,
+      "status": "closed",
+      "fecha": "2026-12-22"
+    },
+    {
+      "id": "6384",
+      "cliente": "Consumidor Final",
+      "total": 20759,
+      "status": "closed",
+      "fecha": "2026-12-21"
+    },
+    {
+      "id": "6383",
+      "cliente": "Consumidor Final",
+      "total": 57907,
+      "status": "closed",
+      "fecha": "2026-12-21"
+    },
+    {
+      "id": "6382",
+      "cliente": "Consumidor Final",
+      "total": 118000,
+      "status": "closed",
+      "fecha": "2026-12-21"
+    },
     {
       "id": "6381",
       "cliente": "Consumidor Final",

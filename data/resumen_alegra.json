@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-22 22:23:26",
+  "generado": "2026-12-23 02:49:31",
   "anio": 2026,
   "kpis": {
-    "total_anual": 601852138,
-    "num_facturas": 4685,
-    "ticket_promedio": 128464
+    "total_anual": 602273083,
+    "num_facturas": 4692,
+    "ticket_promedio": 128362
   },
   "por_mes": {
     "2026-01": {
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 35160164,
-      "count": 310
+      "total": 35581109,
+      "count": 317
     }
   },
   "por_mes_bar": {
@@ -102,8 +102,8 @@
       "count": 445
     },
     "2026-12": {
-      "total": 20106098,
-      "count": 272
+      "total": 20527043,
+      "count": 279
     }
   },
   "por_mes_externo": {
@@ -202,8 +202,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 34697164,
-      "count": 310
+      "total": 35118109,
+      "count": 317
     }
   },
   "por_mes_domicilio": {
@@ -258,8 +258,8 @@
   },
   "por_estado": {
     "closed": {
-      "total": 503611348,
-      "count": 4498
+      "total": 504032293,
+      "count": 4505
     },
     "draft": {
       "total": 8906280,
@@ -284,8 +284,8 @@
       "unidades": 4521
     },
     "Cerveza American IPA - Vagabundo": {
-      "total": 45821395,
-      "unidades": 2508
+      "total": 45973395,
+      "unidades": 2516
     },
     "Cerveza en botella Irish Red Ale - Mística": {
       "total": 36275579,
@@ -300,8 +300,8 @@
       "unidades": 3294
     },
     "Cerveza Irish Red Ale - Mística": {
-      "total": 28043395,
-      "unidades": 1806
+      "total": 28091395,
+      "unidades": 1809
     },
     "Experiencia de cata de cerveza": {
       "total": 25931104,
@@ -316,20 +316,20 @@
       "unidades": 973
     },
     "Cerveza Stout - Sangre Negra": {
-      "total": 19296096,
-      "unidades": 1095
+      "total": 19314096,
+      "unidades": 1096
     },
     "Cerveza APA - Cienfuegos": {
-      "total": 18651798,
-      "unidades": 1067
+      "total": 18669798,
+      "unidades": 1068
     },
     "Cerveza en botella American Pale Ale - Cienfuegos": {
       "total": 13667547,
       "unidades": 1380
     },
     "Hidromiel - Bandada": {
-      "total": 13287000,
-      "unidades": 541
+      "total": 13337000,
+      "unidades": 543
     },
     "Cerveza por litro Golden Ale - Siempre Viva": {
       "total": 10631205,
@@ -368,8 +368,8 @@
       "unidades": 102
     },
     "Soda saborizada": {
-      "total": 5564883,
-      "unidades": 557
+      "total": 5604882,
+      "unidades": 561
     },
     "Jarra Golden Ale": {
       "total": 4909997,
@@ -384,8 +384,8 @@
       "unidades": 68
     },
     "Papas y plátanos chips": {
-      "total": 4130431,
-      "unidades": 609
+      "total": 4137430,
+      "unidades": 610
     },
     "Cerveza Red IPA MM": {
       "total": 4022000,
@@ -412,16 +412,16 @@
       "unidades": 135
     },
     "Cañita Hidromiel": {
-      "total": 2184500,
-      "unidades": 148
+      "total": 2229500,
+      "unidades": 151
     },
     "B Botella Golden Ale": {
       "total": 2135999,
       "unidades": 138
     },
     "Soda": {
-      "total": 2129000,
-      "unidades": 355
+      "total": 2135000,
+      "unidades": 356
     },
     "Jarra Hidromiel": {
       "total": 2091000,
@@ -464,8 +464,8 @@
       "unidades": 119
     },
     "Americano": {
-      "total": 1170000,
-      "unidades": 163
+      "total": 1176000,
+      "unidades": 164
     },
     "Locos por las polas - Invitadas": {
       "total": 1118000,
@@ -654,8 +654,8 @@
   },
   "por_cliente": {
     "Consumidor Final": {
-      "total": 287354886,
-      "count": 4085
+      "total": 287775831,
+      "count": 4092
     },
     "JUAN CARLOS ORREGO ZAPATA": {
       "total": 54351309,

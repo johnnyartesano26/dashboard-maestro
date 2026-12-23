@@ -1,15 +1,29 @@
 {
-  "generado": "2026-12-23 17:06:58",
+  "generado": "2026-12-23 22:08:00",
   "anio": "2026",
-  "total_abiertas": 179,
-  "total_anio": 159,
+  "total_abiertas": 181,
+  "total_anio": 161,
   "meses": [
     {
       "mes": "2026-12",
       "label": "Diciembre 2026",
-      "count": 30,
-      "monto": 11554244,
+      "count": 32,
+      "monto": 12459464,
       "facturas": [
+        {
+          "numero": "FE930",
+          "cliente": "JUAN ESTEBAN GOMEZ MORENO",
+          "fecha": "2026-12-23",
+          "total": 645700,
+          "balance": 645700
+        },
+        {
+          "numero": "FE929",
+          "cliente": "PINEA S.A.S",
+          "fecha": "2026-12-23",
+          "total": 259520,
+          "balance": 259520
+        },
         {
           "numero": "FE927",
           "cliente": "DANIEL SCHMUTTE",

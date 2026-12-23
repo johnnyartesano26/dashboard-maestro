@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-23 17:06:48",
+  "generado": "2026-12-23 22:07:49",
   "anio": 2026,
   "kpis": {
-    "total_anual": 603649083,
-    "num_facturas": 4710,
-    "ticket_promedio": 128163
+    "total_anual": 604554303,
+    "num_facturas": 4712,
+    "ticket_promedio": 128301
   },
   "por_mes": {
     "2026-01": {
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 36957109,
-      "count": 335
+      "total": 37862329,
+      "count": 337
     }
   },
   "por_mes_bar": {
@@ -152,8 +152,8 @@
       "count": 51
     },
     "2026-12": {
-      "total": 15054066,
-      "count": 38
+      "total": 15959286,
+      "count": 40
     }
   },
   "por_mes_factura": {
@@ -202,8 +202,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 36494109,
-      "count": 335
+      "total": 37372329,
+      "count": 337
     }
   },
   "por_mes_domicilio": {
@@ -252,8 +252,8 @@
       "count": 43
     },
     "2026-12": {
-      "total": 463000,
-      "count": 35
+      "total": 490000,
+      "count": 37
     }
   },
   "por_estado": {
@@ -266,8 +266,8 @@
       "count": 13
     },
     "open": {
-      "total": 88520411,
-      "count": 159
+      "total": 89425631,
+      "count": 161
     },
     "void": {
       "total": 814099,
@@ -280,24 +280,24 @@
       "unidades": 2788
     },
     "Cerveza en botella American India Pale Ale - Vagabundo": {
-      "total": 50413757,
-      "unidades": 4521
+      "total": 50685077,
+      "unidades": 4545
     },
     "Cerveza American IPA - Vagabundo": {
       "total": 45992395,
       "unidades": 2517
     },
     "Cerveza en botella Irish Red Ale - Mística": {
-      "total": 36275579,
-      "unidades": 3678
+      "total": 36518339,
+      "unidades": 3702
     },
     "Cerveza en botella Stout - Sangre Negra": {
-      "total": 35531235,
-      "unidades": 3577
+      "total": 35571695,
+      "unidades": 3581
     },
     "Cerveza en botella Golden Ale - Siempre Viva": {
-      "total": 32420762,
-      "unidades": 3294
+      "total": 32744442,
+      "unidades": 3326
     },
     "Cerveza Irish Red Ale - Mística": {
       "total": 28443395,
@@ -352,8 +352,8 @@
       "unidades": 600
     },
     "Domicilio": {
-      "total": 6525701,
-      "unidades": 488
+      "total": 6552701,
+      "unidades": 490
     },
     "Mini hamburguesa": {
       "total": 6290882,
@@ -674,16 +674,16 @@
       "count": 33
     },
     "PINEA S.A.S": {
-      "total": 13743955,
-      "count": 43
+      "total": 14003475,
+      "count": 44
     },
     "Leonardo Gaitan Zuluaga": {
       "total": 10713726,
       "count": 28
     },
     "JUAN ESTEBAN GOMEZ MORENO": {
-      "total": 9306780,
-      "count": 17
+      "total": 9952480,
+      "count": 18
     },
     "INVERSIONES BISONTALAS S.A.S.": {
       "total": 8848602,

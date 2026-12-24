@@ -1,15 +1,36 @@
 {
-  "generado": "2026-12-24 17:07:45",
+  "generado": "2026-12-24 22:12:14",
   "anio": "2026",
-  "total_abiertas": 185,
-  "total_anio": 165,
+  "total_abiertas": 188,
+  "total_anio": 168,
   "meses": [
     {
       "mes": "2026-12",
       "label": "Diciembre 2026",
-      "count": 36,
-      "monto": 15232012,
+      "count": 39,
+      "monto": 16228722,
       "facturas": [
+        {
+          "numero": "FE938",
+          "cliente": "SEBASTIAN KILBY RESTREPO",
+          "fecha": "2026-12-24",
+          "total": 516560,
+          "balance": 516560
+        },
+        {
+          "numero": "FE937",
+          "cliente": "PATRICIA MELO GONZALEZ",
+          "fecha": "2026-12-24",
+          "total": 220250,
+          "balance": 220250
+        },
+        {
+          "numero": "FE936",
+          "cliente": "MIX DE LA VILLA",
+          "fecha": "2026-12-24",
+          "total": 259900,
+          "balance": 259900
+        },
         {
           "numero": "FE935",
           "cliente": "Martin La Vendimia Emilio Jaramillo Marín",

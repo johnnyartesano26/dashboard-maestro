@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-24 17:07:33",
+  "generado": "2026-12-24 22:12:03",
   "anio": 2026,
   "kpis": {
-    "total_anual": 609159217,
-    "num_facturas": 4735,
-    "ticket_promedio": 128650
+    "total_anual": 610155927,
+    "num_facturas": 4738,
+    "ticket_promedio": 128779
   },
   "por_mes": {
     "2026-01": {
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 42467243,
-      "count": 360
+      "total": 43463953,
+      "count": 363
     }
   },
   "por_mes_bar": {
@@ -152,8 +152,8 @@
       "count": 51
     },
     "2026-12": {
-      "total": 18731834,
-      "count": 44
+      "total": 19728544,
+      "count": 47
     }
   },
   "por_mes_factura": {
@@ -202,8 +202,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 41912243,
-      "count": 360
+      "total": 42874953,
+      "count": 363
     }
   },
   "por_mes_domicilio": {
@@ -252,8 +252,8 @@
       "count": 43
     },
     "2026-12": {
-      "total": 555000,
-      "count": 41
+      "total": 589000,
+      "count": 44
     }
   },
   "por_estado": {
@@ -266,8 +266,8 @@
       "count": 13
     },
     "open": {
-      "total": 92198179,
-      "count": 165
+      "total": 93194889,
+      "count": 168
     },
     "void": {
       "total": 814099,
@@ -280,24 +280,24 @@
       "unidades": 2844
     },
     "Cerveza en botella American India Pale Ale - Vagabundo": {
-      "total": 51159887,
-      "unidades": 4587
+      "total": 51465122,
+      "unidades": 4614
     },
     "Cerveza American IPA - Vagabundo": {
       "total": 46346745,
       "unidades": 2536
     },
     "Cerveza en botella Irish Red Ale - Mística": {
-      "total": 36518339,
-      "unidades": 3702
+      "total": 36639719,
+      "unidades": 3714
     },
     "Cerveza en botella Stout - Sangre Negra": {
-      "total": 35632385,
-      "unidades": 3587
+      "total": 35945950,
+      "unidades": 3618
     },
     "Cerveza en botella Golden Ale - Siempre Viva": {
-      "total": 32926512,
-      "unidades": 3344
+      "total": 33058007,
+      "unidades": 3357
     },
     "Cerveza Irish Red Ale - Mística": {
       "total": 28683395,
@@ -324,8 +324,8 @@
       "unidades": 1086
     },
     "Cerveza en botella American Pale Ale - Cienfuegos": {
-      "total": 13788927,
-      "unidades": 1392
+      "total": 13879962,
+      "unidades": 1401
     },
     "Hidromiel - Bandada": {
       "total": 13387000,
@@ -352,8 +352,8 @@
       "unidades": 600
     },
     "Domicilio": {
-      "total": 6617701,
-      "unidades": 494
+      "total": 6651701,
+      "unidades": 497
     },
     "Jarra IPA": {
       "total": 6408000,
@@ -781,6 +781,10 @@
       "total": 1989560,
       "count": 4
     },
+    "PATRICIA MELO GONZALEZ": {
+      "total": 1925130,
+      "count": 10
+    },
     "ASTRID ELENA (Divergente) ARANGO QUIROS": {
       "total": 1847035,
       "count": 7
@@ -797,13 +801,13 @@
       "total": 1729320,
       "count": 2
     },
-    "PATRICIA MELO GONZALEZ": {
-      "total": 1704880,
-      "count": 9
-    },
     "JOSE MAURICIO GALLEGO QUINTERO": {
       "total": 1693933,
       "count": 6
+    },
+    "SEBASTIAN KILBY RESTREPO": {
+      "total": 1685440,
+      "count": 4
     },
     "ASTRID VERONICA PORRAS GIRALDO": {
       "total": 1579580,
@@ -824,6 +828,10 @@
     "GRUPO BACCHUS S.A.S": {
       "total": 1488000,
       "count": 3
+    },
+    "MIX DE LA VILLA": {
+      "total": 1475390,
+      "count": 7
     },
     "AIRENET SOLUCIONES EN AIRE ACONDICIONADO S.A.S.": {
       "total": 1401582,
@@ -848,14 +856,6 @@
     "INVERSIONES DE PASO S.A.S": {
       "total": 1218023,
       "count": 2
-    },
-    "MIX DE LA VILLA": {
-      "total": 1215490,
-      "count": 6
-    },
-    "SEBASTIAN KILBY RESTREPO": {
-      "total": 1168880,
-      "count": 3
     },
     "CONSTRUCTORA ANROL S.A.S (Bar de Laureles)": {
       "total": 1137065,

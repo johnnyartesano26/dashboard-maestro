@@ -1,10 +1,94 @@
 {
   "fecha": "2026-12-24",
-  "total": 344,
-  "monto": 38398329,
+  "total": 356,
+  "monto": 39694695,
   "drafts": 0,
   "drafts_monto": 0,
   "facturas": [
+    {
+      "id": "6431",
+      "cliente": "Consumidor Final",
+      "total": 148000,
+      "status": "closed",
+      "fecha": "2026-12-24"
+    },
+    {
+      "id": "6430",
+      "cliente": "Consumidor Final",
+      "total": 50000,
+      "status": "closed",
+      "fecha": "2026-12-24"
+    },
+    {
+      "id": "6429",
+      "cliente": "Consumidor Final",
+      "total": 77000,
+      "status": "closed",
+      "fecha": "2026-12-24"
+    },
+    {
+      "id": "6428",
+      "cliente": "Consumidor Final",
+      "total": 81000,
+      "status": "closed",
+      "fecha": "2026-12-24"
+    },
+    {
+      "id": "6427",
+      "cliente": "Consumidor Final",
+      "total": 65000,
+      "status": "closed",
+      "fecha": "2026-12-24"
+    },
+    {
+      "id": "6426",
+      "cliente": "Consumidor Final",
+      "total": 130000,
+      "status": "closed",
+      "fecha": "2026-12-24"
+    },
+    {
+      "id": "6425",
+      "cliente": "Consumidor Final",
+      "total": 40000,
+      "status": "closed",
+      "fecha": "2026-12-23"
+    },
+    {
+      "id": "6424",
+      "cliente": "Consumidor Final",
+      "total": 125000,
+      "status": "closed",
+      "fecha": "2026-12-23"
+    },
+    {
+      "id": "6423",
+      "cliente": "Consumidor Final",
+      "total": 38000,
+      "status": "closed",
+      "fecha": "2026-12-23"
+    },
+    {
+      "id": "6422",
+      "cliente": "Consumidor Final",
+      "total": 95000,
+      "status": "closed",
+      "fecha": "2026-12-23"
+    },
+    {
+      "id": "6421",
+      "cliente": "Consumidor Final",
+      "total": 305216,
+      "status": "closed",
+      "fecha": "2026-12-23"
+    },
+    {
+      "id": "6420",
+      "cliente": "Consumidor Final",
+      "total": 142150,
+      "status": "closed",
+      "fecha": "2026-12-23"
+    },
     {
       "id": "6419",
       "cliente": "Consumidor Final",

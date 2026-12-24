@@ -1,10 +1,38 @@
 {
   "fecha": "2026-12-24",
-  "total": 356,
-  "monto": 39694695,
+  "total": 360,
+  "monto": 42467243,
   "drafts": 0,
   "drafts_monto": 0,
   "facturas": [
+    {
+      "id": "6435",
+      "cliente": "Martin La Vendimia Emilio Jaramillo Marín",
+      "total": 529080,
+      "status": "open",
+      "fecha": "2026-12-24"
+    },
+    {
+      "id": "6434",
+      "cliente": "Azucena (HOUSE OF DEMONS) Rallon Benjumea",
+      "total": 339870,
+      "status": "open",
+      "fecha": "2026-12-24"
+    },
+    {
+      "id": "6433",
+      "cliente": "JUAN CARLOS ORREGO ZAPATA",
+      "total": 1277057,
+      "status": "open",
+      "fecha": "2026-12-24"
+    },
+    {
+      "id": "6432",
+      "cliente": "JUAN CARLOS ORREGO ZAPATA",
+      "total": 626541,
+      "status": "open",
+      "fecha": "2026-12-24"
+    },
     {
       "id": "6431",
       "cliente": "Consumidor Final",

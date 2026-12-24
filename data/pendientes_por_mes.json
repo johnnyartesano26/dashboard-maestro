@@ -1,15 +1,43 @@
 {
-  "generado": "2026-12-24 09:56:57",
+  "generado": "2026-12-24 17:07:45",
   "anio": "2026",
-  "total_abiertas": 181,
-  "total_anio": 161,
+  "total_abiertas": 185,
+  "total_anio": 165,
   "meses": [
     {
       "mes": "2026-12",
       "label": "Diciembre 2026",
-      "count": 32,
-      "monto": 12459464,
+      "count": 36,
+      "monto": 15232012,
       "facturas": [
+        {
+          "numero": "FE935",
+          "cliente": "Martin La Vendimia Emilio Jaramillo Marín",
+          "fecha": "2026-12-24",
+          "total": 529080,
+          "balance": 529080
+        },
+        {
+          "numero": "FE934",
+          "cliente": "Azucena (HOUSE OF DEMONS) Rallon Benjumea",
+          "fecha": "2026-12-24",
+          "total": 339870,
+          "balance": 339870
+        },
+        {
+          "numero": "FE933",
+          "cliente": "JUAN CARLOS ORREGO ZAPATA",
+          "fecha": "2026-12-24",
+          "total": 1277057,
+          "balance": 1277057
+        },
+        {
+          "numero": "FE932",
+          "cliente": "JUAN CARLOS ORREGO ZAPATA",
+          "fecha": "2026-12-24",
+          "total": 626541,
+          "balance": 626541
+        },
         {
           "numero": "FE930",
           "cliente": "JUAN ESTEBAN GOMEZ MORENO",

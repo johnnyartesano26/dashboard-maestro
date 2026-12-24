@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-24 09:56:46",
+  "generado": "2026-12-24 17:07:33",
   "anio": 2026,
   "kpis": {
-    "total_anual": 606386669,
-    "num_facturas": 4731,
-    "ticket_promedio": 128173
+    "total_anual": 609159217,
+    "num_facturas": 4735,
+    "ticket_promedio": 128650
   },
   "por_mes": {
     "2026-01": {
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 39694695,
-      "count": 356
+      "total": 42467243,
+      "count": 360
     }
   },
   "por_mes_bar": {
@@ -152,8 +152,8 @@
       "count": 51
     },
     "2026-12": {
-      "total": 15959286,
-      "count": 40
+      "total": 18731834,
+      "count": 44
     }
   },
   "por_mes_factura": {
@@ -202,8 +202,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 39204695,
-      "count": 356
+      "total": 41912243,
+      "count": 360
     }
   },
   "por_mes_domicilio": {
@@ -252,8 +252,8 @@
       "count": 43
     },
     "2026-12": {
-      "total": 490000,
-      "count": 37
+      "total": 555000,
+      "count": 41
     }
   },
   "por_estado": {
@@ -266,8 +266,8 @@
       "count": 13
     },
     "open": {
-      "total": 89425631,
-      "count": 161
+      "total": 92198179,
+      "count": 165
     },
     "void": {
       "total": 814099,
@@ -276,12 +276,12 @@
   },
   "por_producto": {
     "Cerveza por litro Irish Red Ale - Mística": {
-      "total": 59297636,
-      "unidades": 2788
+      "total": 60520718,
+      "unidades": 2844
     },
     "Cerveza en botella American India Pale Ale - Vagabundo": {
-      "total": 50685077,
-      "unidades": 4545
+      "total": 51159887,
+      "unidades": 4587
     },
     "Cerveza American IPA - Vagabundo": {
       "total": 46346745,
@@ -292,12 +292,12 @@
       "unidades": 3702
     },
     "Cerveza en botella Stout - Sangre Negra": {
-      "total": 35571695,
-      "unidades": 3581
+      "total": 35632385,
+      "unidades": 3587
     },
     "Cerveza en botella Golden Ale - Siempre Viva": {
-      "total": 32744442,
-      "unidades": 3326
+      "total": 32926512,
+      "unidades": 3344
     },
     "Cerveza Irish Red Ale - Mística": {
       "total": 28683395,
@@ -312,8 +312,8 @@
       "unidades": 1652
     },
     "Cerveza por litro American India Pale Ale - Vagabundo": {
-      "total": 21793095,
-      "unidades": 973
+      "total": 22438610,
+      "unidades": 1001
     },
     "Cerveza Stout - Sangre Negra": {
       "total": 19512096,
@@ -324,8 +324,8 @@
       "unidades": 1086
     },
     "Cerveza en botella American Pale Ale - Cienfuegos": {
-      "total": 13667547,
-      "unidades": 1380
+      "total": 13788927,
+      "unidades": 1392
     },
     "Hidromiel - Bandada": {
       "total": 13387000,
@@ -352,8 +352,8 @@
       "unidades": 600
     },
     "Domicilio": {
-      "total": 6552701,
-      "unidades": 490
+      "total": 6617701,
+      "unidades": 494
     },
     "Jarra IPA": {
       "total": 6408000,
@@ -658,8 +658,8 @@
       "count": 4129
     },
     "JUAN CARLOS ORREGO ZAPATA": {
-      "total": 54351309,
-      "count": 51
+      "total": 56254907,
+      "count": 53
     },
     "INVERSIONES LATINERIA S.A.S": {
       "total": 35650673,
@@ -697,13 +697,13 @@
       "total": 7497000,
       "count": 1
     },
+    "Martin La Vendimia Emilio Jaramillo Marín": {
+      "total": 6362596,
+      "count": 13
+    },
     "CECILIA ALICIA BRAVO DE NOHAVA": {
       "total": 6169922,
       "count": 20
-    },
-    "Martin La Vendimia Emilio Jaramillo Marín": {
-      "total": 5833516,
-      "count": 12
     },
     "MARTHA ELENA  (Punta Arena) PERDOMO JIMENEZ": {
       "total": 5607501,
@@ -753,6 +753,10 @@
       "total": 2586710,
       "count": 10
     },
+    "Azucena (HOUSE OF DEMONS) Rallon Benjumea": {
+      "total": 2581370,
+      "count": 10
+    },
     "Elena Ossa Sanchez": {
       "total": 2531439,
       "count": 10
@@ -767,10 +771,6 @@
     },
     "SEVEN MINIMERCADO": {
       "total": 2352190,
-      "count": 9
-    },
-    "Azucena (HOUSE OF DEMONS) Rallon Benjumea": {
-      "total": 2241500,
       "count": 9
     },
     "LOREPA AREPAS SAS": {

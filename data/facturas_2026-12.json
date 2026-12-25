@@ -1,10 +1,31 @@
 {
-  "fecha": "2026-12-24",
-  "total": 363,
-  "monto": 43463953,
+  "fecha": "2026-12-25",
+  "total": 366,
+  "monto": 43960953,
   "drafts": 0,
   "drafts_monto": 0,
   "facturas": [
+    {
+      "id": "6441",
+      "cliente": "Consumidor Final",
+      "total": 85000,
+      "status": "closed",
+      "fecha": "2026-12-24"
+    },
+    {
+      "id": "6440",
+      "cliente": "Consumidor Final",
+      "total": 168000,
+      "status": "closed",
+      "fecha": "2026-12-24"
+    },
+    {
+      "id": "6439",
+      "cliente": "Consumidor Final",
+      "total": 244000,
+      "status": "closed",
+      "fecha": "2026-12-24"
+    },
     {
       "id": "6438",
       "cliente": "SEBASTIAN KILBY RESTREPO",

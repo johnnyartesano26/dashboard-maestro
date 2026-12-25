@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-24 22:12:03",
+  "generado": "2026-12-25 02:48:07",
   "anio": 2026,
   "kpis": {
-    "total_anual": 610155927,
-    "num_facturas": 4738,
-    "ticket_promedio": 128779
+    "total_anual": 610652927,
+    "num_facturas": 4741,
+    "ticket_promedio": 128803
   },
   "por_mes": {
     "2026-01": {
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 43463953,
-      "count": 363
+      "total": 43960953,
+      "count": 366
     }
   },
   "por_mes_bar": {
@@ -102,8 +102,8 @@
       "count": 445
     },
     "2026-12": {
-      "total": 23735409,
-      "count": 316
+      "total": 24232409,
+      "count": 319
     }
   },
   "por_mes_externo": {
@@ -202,8 +202,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 42874953,
-      "count": 363
+      "total": 43371953,
+      "count": 366
     }
   },
   "por_mes_domicilio": {
@@ -258,8 +258,8 @@
   },
   "por_estado": {
     "closed": {
-      "total": 507240659,
-      "count": 4542
+      "total": 507737659,
+      "count": 4545
     },
     "draft": {
       "total": 8906280,
@@ -284,8 +284,8 @@
       "unidades": 4614
     },
     "Cerveza American IPA - Vagabundo": {
-      "total": 46346745,
-      "unidades": 2536
+      "total": 46384745,
+      "unidades": 2538
     },
     "Cerveza en botella Irish Red Ale - Mística": {
       "total": 36639719,
@@ -300,8 +300,8 @@
       "unidades": 3357
     },
     "Cerveza Irish Red Ale - Mística": {
-      "total": 28683395,
-      "unidades": 1846
+      "total": 28747395,
+      "unidades": 1850
     },
     "Experiencia de cata de cerveza": {
       "total": 25931104,
@@ -356,8 +356,8 @@
       "unidades": 497
     },
     "Jarra IPA": {
-      "total": 6408000,
-      "unidades": 96
+      "total": 6508000,
+      "unidades": 97
     },
     "Mini hamburguesa": {
       "total": 6290882,
@@ -400,8 +400,8 @@
       "unidades": 146
     },
     "B Botella IPA": {
-      "total": 2512999,
-      "unidades": 145
+      "total": 2550999,
+      "unidades": 147
     },
     "Nachos Pulled pork": {
       "total": 2338440,
@@ -420,8 +420,8 @@
       "unidades": 371
     },
     "B Botella Golden Ale": {
-      "total": 2179999,
-      "unidades": 141
+      "total": 2195999,
+      "unidades": 142
     },
     "Jarra Hidromiel": {
       "total": 2091000,
@@ -432,36 +432,36 @@
       "unidades": 121
     },
     "B Botella Irish Red Ale": {
-      "total": 1980999,
-      "unidades": 131
+      "total": 2012999,
+      "unidades": 133
     },
     "Cerveza invitada": {
       "total": 1841000,
       "unidades": 118
     },
     "Sampler x 4 cañitas": {
-      "total": 1757500,
-      "unidades": 54
+      "total": 1787500,
+      "unidades": 55
     },
     "Jarra Golden Ale / Irish Red Ale": {
       "total": 1715998,
       "unidades": 33
     },
+    "B Botella Stout": {
+      "total": 1652998,
+      "unidades": 102
+    },
     "Cañita de barril American India Pale Ale - Vagabundo": {
       "total": 1512997,
       "unidades": 125
-    },
-    "B Botella Stout": {
-      "total": 1490999,
-      "unidades": 89
     },
     "Jarra Chope de vino": {
       "total": 1344997,
       "unidades": 18
     },
     "Cañita de barril Irish Red Ale - Mística": {
-      "total": 1236984,
-      "unidades": 125
+      "total": 1246984,
+      "unidades": 126
     },
     "Americano": {
       "total": 1182000,
@@ -654,8 +654,8 @@
   },
   "por_cliente": {
     "Consumidor Final": {
-      "total": 290984197,
-      "count": 4129
+      "total": 291481197,
+      "count": 4132
     },
     "JUAN CARLOS ORREGO ZAPATA": {
       "total": 56254907,

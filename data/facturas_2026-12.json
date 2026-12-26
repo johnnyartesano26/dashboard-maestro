@@ -1,10 +1,24 @@
 {
   "fecha": "2026-12-26",
-  "total": 366,
-  "monto": 43960953,
+  "total": 368,
+  "monto": 44572218,
   "drafts": 0,
   "drafts_monto": 0,
   "facturas": [
+    {
+      "id": "6443",
+      "cliente": "JOHN CARLOS PINEDA AREVALO",
+      "total": 295815,
+      "status": "open",
+      "fecha": "2026-12-26"
+    },
+    {
+      "id": "6442",
+      "cliente": "DANIEL SCHMUTTE",
+      "total": 315450,
+      "status": "open",
+      "fecha": "2026-12-26"
+    },
     {
       "id": "6441",
       "cliente": "Consumidor Final",

@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-26 20:02:15",
+  "generado": "2026-12-26 23:30:34",
   "anio": 2026,
   "kpis": {
-    "total_anual": 610652927,
-    "num_facturas": 4741,
-    "ticket_promedio": 128803
+    "total_anual": 611264192,
+    "num_facturas": 4743,
+    "ticket_promedio": 128877
   },
   "por_mes": {
     "2026-01": {
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 43960953,
-      "count": 366
+      "total": 44572218,
+      "count": 368
     }
   },
   "por_mes_bar": {
@@ -152,8 +152,8 @@
       "count": 51
     },
     "2026-12": {
-      "total": 19728544,
-      "count": 47
+      "total": 20339809,
+      "count": 49
     }
   },
   "por_mes_factura": {
@@ -202,8 +202,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 43371953,
-      "count": 366
+      "total": 43959218,
+      "count": 368
     }
   },
   "por_mes_domicilio": {
@@ -252,8 +252,8 @@
       "count": 43
     },
     "2026-12": {
-      "total": 589000,
-      "count": 44
+      "total": 613000,
+      "count": 46
     }
   },
   "por_estado": {
@@ -266,8 +266,8 @@
       "count": 13
     },
     "open": {
-      "total": 93194889,
-      "count": 168
+      "total": 93806154,
+      "count": 170
     },
     "void": {
       "total": 814099,
@@ -280,20 +280,20 @@
       "unidades": 2844
     },
     "Cerveza en botella American India Pale Ale - Vagabundo": {
-      "total": 51465122,
-      "unidades": 4614
+      "total": 51566867,
+      "unidades": 4623
     },
     "Cerveza American IPA - Vagabundo": {
       "total": 46384745,
       "unidades": 2538
     },
     "Cerveza en botella Irish Red Ale - Mística": {
-      "total": 36639719,
-      "unidades": 3714
+      "total": 36912824,
+      "unidades": 3741
     },
     "Cerveza en botella Stout - Sangre Negra": {
-      "total": 35945950,
-      "unidades": 3618
+      "total": 36158365,
+      "unidades": 3639
     },
     "Cerveza en botella Golden Ale - Siempre Viva": {
       "total": 33058007,
@@ -352,8 +352,8 @@
       "unidades": 600
     },
     "Domicilio": {
-      "total": 6651701,
-      "unidades": 497
+      "total": 6675701,
+      "unidades": 499
     },
     "Jarra IPA": {
       "total": 6508000,
@@ -670,8 +670,8 @@
       "count": 3
     },
     "DANIEL SCHMUTTE": {
-      "total": 14015975,
-      "count": 33
+      "total": 14331425,
+      "count": 34
     },
     "PINEA S.A.S": {
       "total": 14003475,
@@ -953,6 +953,10 @@
       "total": 583927,
       "count": 2
     },
+    "JOHN CARLOS PINEDA AREVALO": {
+      "total": 557715,
+      "count": 2
+    },
     "David Miranda tamayo": {
       "total": 552000,
       "count": 7
@@ -1023,10 +1027,6 @@
     },
     "OTRABANDA PARRILLA Y RANCHO": {
       "total": 263090,
-      "count": 1
-    },
-    "JOHN CARLOS PINEDA AREVALO": {
-      "total": 261900,
       "count": 1
     },
     "LAVATO MED SAS": {

@@ -1,15 +1,29 @@
 {
-  "generado": "2026-12-26 20:02:28",
+  "generado": "2026-12-26 23:30:46",
   "anio": "2026",
-  "total_abiertas": 188,
-  "total_anio": 168,
+  "total_abiertas": 190,
+  "total_anio": 170,
   "meses": [
     {
       "mes": "2026-12",
       "label": "Diciembre 2026",
-      "count": 39,
-      "monto": 16228722,
+      "count": 41,
+      "monto": 16839987,
       "facturas": [
+        {
+          "numero": "FE940",
+          "cliente": "JOHN CARLOS PINEDA AREVALO",
+          "fecha": "2026-12-26",
+          "total": 295815,
+          "balance": 295815
+        },
+        {
+          "numero": "FE939",
+          "cliente": "DANIEL SCHMUTTE",
+          "fecha": "2026-12-26",
+          "total": 315450,
+          "balance": 315450
+        },
         {
           "numero": "FE938",
           "cliente": "SEBASTIAN KILBY RESTREPO",

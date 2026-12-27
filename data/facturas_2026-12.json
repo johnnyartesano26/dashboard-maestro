@@ -1,10 +1,87 @@
 {
-  "fecha": "2026-12-26",
-  "total": 368,
-  "monto": 44572218,
+  "fecha": "2026-12-27",
+  "total": 379,
+  "monto": 45022218,
   "drafts": 0,
   "drafts_monto": 0,
   "facturas": [
+    {
+      "id": "6454",
+      "cliente": "Consumidor Final",
+      "total": 35000,
+      "status": "closed",
+      "fecha": "2026-12-26"
+    },
+    {
+      "id": "6453",
+      "cliente": "Consumidor Final",
+      "total": 22000,
+      "status": "closed",
+      "fecha": "2026-12-26"
+    },
+    {
+      "id": "6452",
+      "cliente": "Consumidor Final",
+      "total": 18000,
+      "status": "closed",
+      "fecha": "2026-12-26"
+    },
+    {
+      "id": "6451",
+      "cliente": "Consumidor Final",
+      "total": 20000,
+      "status": "closed",
+      "fecha": "2026-12-26"
+    },
+    {
+      "id": "6450",
+      "cliente": "Consumidor Final",
+      "total": 15000,
+      "status": "closed",
+      "fecha": "2026-12-26"
+    },
+    {
+      "id": "6449",
+      "cliente": "Consumidor Final",
+      "total": 11000,
+      "status": "closed",
+      "fecha": "2026-12-26"
+    },
+    {
+      "id": "6448",
+      "cliente": "Consumidor Final",
+      "total": 20000,
+      "status": "closed",
+      "fecha": "2026-12-26"
+    },
+    {
+      "id": "6447",
+      "cliente": "Consumidor Final",
+      "total": 19000,
+      "status": "closed",
+      "fecha": "2026-12-26"
+    },
+    {
+      "id": "6446",
+      "cliente": "Consumidor Final",
+      "total": 196000,
+      "status": "closed",
+      "fecha": "2026-12-26"
+    },
+    {
+      "id": "6445",
+      "cliente": "Consumidor Final",
+      "total": 19000,
+      "status": "closed",
+      "fecha": "2026-12-26"
+    },
+    {
+      "id": "6444",
+      "cliente": "Consumidor Final",
+      "total": 75000,
+      "status": "closed",
+      "fecha": "2026-12-26"
+    },
     {
       "id": "6443",
       "cliente": "JOHN CARLOS PINEDA AREVALO",

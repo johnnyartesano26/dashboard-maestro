@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-27 21:21:06",
+  "generado": "2026-12-28 01:34:37",
   "anio": 2026,
   "kpis": {
-    "total_anual": 612368192,
-    "num_facturas": 4762,
-    "ticket_promedio": 128595
+    "total_anual": 612566692,
+    "num_facturas": 4765,
+    "ticket_promedio": 128555
   },
   "por_mes": {
     "2026-01": {
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 45676218,
-      "count": 387
+      "total": 45874718,
+      "count": 390
     }
   },
   "por_mes_bar": {
@@ -102,8 +102,8 @@
       "count": 445
     },
     "2026-12": {
-      "total": 25336409,
-      "count": 338
+      "total": 25534909,
+      "count": 341
     }
   },
   "por_mes_externo": {
@@ -202,8 +202,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 45063218,
-      "count": 387
+      "total": 45261718,
+      "count": 390
     }
   },
   "por_mes_domicilio": {
@@ -258,8 +258,8 @@
   },
   "por_estado": {
     "closed": {
-      "total": 508841659,
-      "count": 4564
+      "total": 509040159,
+      "count": 4567
     },
     "draft": {
       "total": 8906280,
@@ -284,8 +284,8 @@
       "unidades": 4623
     },
     "Cerveza American IPA - Vagabundo": {
-      "total": 46612745,
-      "unidades": 2550
+      "total": 46650745,
+      "unidades": 2552
     },
     "Cerveza en botella Irish Red Ale - Mística": {
       "total": 36912824,
@@ -316,8 +316,8 @@
       "unidades": 1001
     },
     "Cerveza Stout - Sangre Negra": {
-      "total": 19530096,
-      "unidades": 1108
+      "total": 19566096,
+      "unidades": 1110
     },
     "Cerveza APA - Cienfuegos": {
       "total": 19097298,
@@ -328,8 +328,8 @@
       "unidades": 1401
     },
     "Hidromiel - Bandada": {
-      "total": 13387000,
-      "unidades": 545
+      "total": 13487000,
+      "unidades": 549
     },
     "Cerveza por litro Golden Ale - Siempre Viva": {
       "total": 10631205,
@@ -384,8 +384,8 @@
       "unidades": 69
     },
     "Papas y plátanos chips": {
-      "total": 4225974,
-      "unidades": 623
+      "total": 4232973,
+      "unidades": 624
     },
     "Cerveza Red IPA MM": {
       "total": 4022000,
@@ -654,8 +654,8 @@
   },
   "por_cliente": {
     "Consumidor Final": {
-      "total": 292585197,
-      "count": 4151
+      "total": 292783697,
+      "count": 4154
     },
     "JUAN CARLOS ORREGO ZAPATA": {
       "total": 56254907,

@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-28 01:34:37",
+  "generado": "2026-12-28 08:49:31",
   "anio": 2026,
   "kpis": {
-    "total_anual": 612566692,
-    "num_facturas": 4765,
-    "ticket_promedio": 128555
+    "total_anual": 613029692,
+    "num_facturas": 4768,
+    "ticket_promedio": 128572
   },
   "por_mes": {
     "2026-01": {
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 45874718,
-      "count": 390
+      "total": 46337718,
+      "count": 393
     }
   },
   "por_mes_bar": {
@@ -102,8 +102,8 @@
       "count": 445
     },
     "2026-12": {
-      "total": 25534909,
-      "count": 341
+      "total": 25997909,
+      "count": 344
     }
   },
   "por_mes_externo": {
@@ -202,8 +202,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 45261718,
-      "count": 390
+      "total": 45724718,
+      "count": 393
     }
   },
   "por_mes_domicilio": {
@@ -258,8 +258,8 @@
   },
   "por_estado": {
     "closed": {
-      "total": 509040159,
-      "count": 4567
+      "total": 509503159,
+      "count": 4570
     },
     "draft": {
       "total": 8906280,
@@ -300,36 +300,36 @@
       "unidades": 3357
     },
     "Cerveza Irish Red Ale - Mística": {
-      "total": 28827395,
-      "unidades": 1855
+      "total": 28859395,
+      "unidades": 1857
     },
     "Experiencia de cata de cerveza": {
       "total": 25931104,
       "unidades": 5
     },
     "Cerveza Golden Ale - Siempre Viva": {
-      "total": 25398397,
-      "unidades": 1653
+      "total": 25558397,
+      "unidades": 1663
     },
     "Cerveza por litro American India Pale Ale - Vagabundo": {
       "total": 22438610,
       "unidades": 1001
     },
     "Cerveza Stout - Sangre Negra": {
-      "total": 19566096,
-      "unidades": 1110
+      "total": 19584096,
+      "unidades": 1111
     },
     "Cerveza APA - Cienfuegos": {
-      "total": 19097298,
-      "unidades": 1092
+      "total": 19115298,
+      "unidades": 1093
     },
     "Cerveza en botella American Pale Ale - Cienfuegos": {
       "total": 13879962,
       "unidades": 1401
     },
     "Hidromiel - Bandada": {
-      "total": 13487000,
-      "unidades": 549
+      "total": 13572000,
+      "unidades": 553
     },
     "Cerveza por litro Golden Ale - Siempre Viva": {
       "total": 10631205,
@@ -372,20 +372,20 @@
       "unidades": 569
     },
     "Chope de vino": {
-      "total": 5102000,
-      "unidades": 257
+      "total": 5122000,
+      "unidades": 258
     },
     "Jarra Golden Ale": {
-      "total": 4909997,
-      "unidades": 87
+      "total": 4969997,
+      "unidades": 88
     },
     "Jarra APA": {
       "total": 4308000,
       "unidades": 69
     },
     "Papas y plátanos chips": {
-      "total": 4232973,
-      "unidades": 624
+      "total": 4246971,
+      "unidades": 626
     },
     "Cerveza Red IPA MM": {
       "total": 4022000,
@@ -412,8 +412,8 @@
       "unidades": 135
     },
     "Soda": {
-      "total": 2237000,
-      "unidades": 373
+      "total": 2243000,
+      "unidades": 374
     },
     "Cañita Hidromiel": {
       "total": 2229500,
@@ -468,8 +468,8 @@
       "unidades": 165
     },
     "Cañita de barril Golden Ale - Siempre Viva": {
-      "total": 1121981,
-      "unidades": 114
+      "total": 1131981,
+      "unidades": 115
     },
     "Locos por las polas - Invitadas": {
       "total": 1118000,
@@ -654,8 +654,8 @@
   },
   "por_cliente": {
     "Consumidor Final": {
-      "total": 292783697,
-      "count": 4154
+      "total": 293246697,
+      "count": 4157
     },
     "JUAN CARLOS ORREGO ZAPATA": {
       "total": 56254907,

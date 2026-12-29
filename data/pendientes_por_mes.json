@@ -1,15 +1,22 @@
 {
-  "generado": "2026-12-29 02:52:23",
+  "generado": "2026-12-29 10:32:35",
   "anio": "2026",
-  "total_abiertas": 190,
-  "total_anio": 170,
+  "total_abiertas": 191,
+  "total_anio": 171,
   "meses": [
     {
       "mes": "2026-12",
       "label": "Diciembre 2026",
-      "count": 41,
-      "monto": 16839987,
+      "count": 42,
+      "monto": 17228407,
       "facturas": [
+        {
+          "numero": "FE941",
+          "cliente": "CECILIA ALICIA BRAVO DE NOHAVA",
+          "fecha": "2026-12-28",
+          "total": 388420,
+          "balance": 388420
+        },
         {
           "numero": "FE940",
           "cliente": "JOHN CARLOS PINEDA AREVALO",

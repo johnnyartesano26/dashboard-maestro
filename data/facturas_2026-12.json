@@ -1,10 +1,52 @@
 {
   "fecha": "2026-12-29",
-  "total": 400,
-  "monto": 46800718,
+  "total": 406,
+  "monto": 48334138,
   "drafts": 0,
   "drafts_monto": 0,
   "facturas": [
+    {
+      "id": "6481",
+      "cliente": "Consumidor Final",
+      "total": 105000,
+      "status": "closed",
+      "fecha": "2026-12-29"
+    },
+    {
+      "id": "6480",
+      "cliente": "Consumidor Final",
+      "total": 60000,
+      "status": "closed",
+      "fecha": "2026-12-29"
+    },
+    {
+      "id": "6479",
+      "cliente": "Consumidor Final",
+      "total": 440000,
+      "status": "closed",
+      "fecha": "2026-12-29"
+    },
+    {
+      "id": "6478",
+      "cliente": "Consumidor Final",
+      "total": 440000,
+      "status": "void",
+      "fecha": "2026-12-29"
+    },
+    {
+      "id": "6477",
+      "cliente": "Consumidor Final",
+      "total": 100000,
+      "status": "closed",
+      "fecha": "2026-12-28"
+    },
+    {
+      "id": "6476",
+      "cliente": "CECILIA ALICIA BRAVO DE NOHAVA",
+      "total": 388420,
+      "status": "open",
+      "fecha": "2026-12-28"
+    },
     {
       "id": "6475",
       "cliente": "Consumidor Final",

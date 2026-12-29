@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-29 02:52:11",
+  "generado": "2026-12-29 10:32:22",
   "anio": 2026,
   "kpis": {
-    "total_anual": 613492692,
-    "num_facturas": 4775,
-    "ticket_promedio": 128480
+    "total_anual": 615026112,
+    "num_facturas": 4781,
+    "ticket_promedio": 128640
   },
   "por_mes": {
     "2026-01": {
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 46800718,
-      "count": 400
+      "total": 48334138,
+      "count": 406
     }
   },
   "por_mes_bar": {
@@ -102,8 +102,8 @@
       "count": 445
     },
     "2026-12": {
-      "total": 26460909,
-      "count": 351
+      "total": 27605909,
+      "count": 356
     }
   },
   "por_mes_externo": {
@@ -152,8 +152,8 @@
       "count": 51
     },
     "2026-12": {
-      "total": 20339809,
-      "count": 49
+      "total": 20728229,
+      "count": 50
     }
   },
   "por_mes_factura": {
@@ -202,8 +202,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 46187718,
-      "count": 400
+      "total": 47711138,
+      "count": 406
     }
   },
   "por_mes_domicilio": {
@@ -252,26 +252,26 @@
       "count": 43
     },
     "2026-12": {
-      "total": 613000,
-      "count": 46
+      "total": 623000,
+      "count": 47
     }
   },
   "por_estado": {
     "closed": {
-      "total": 509966159,
-      "count": 4577
+      "total": 510671159,
+      "count": 4581
     },
     "draft": {
       "total": 8906280,
       "count": 13
     },
     "open": {
-      "total": 93806154,
-      "count": 170
+      "total": 94194574,
+      "count": 171
     },
     "void": {
-      "total": 814099,
-      "count": 15
+      "total": 1254099,
+      "count": 16
     }
   },
   "por_producto": {
@@ -280,8 +280,8 @@
       "unidades": 2844
     },
     "Cerveza en botella American India Pale Ale - Vagabundo": {
-      "total": 51566867,
-      "unidades": 4623
+      "total": 51702527,
+      "unidades": 4635
     },
     "Cerveza American IPA - Vagabundo": {
       "total": 46840745,
@@ -292,36 +292,36 @@
       "unidades": 3741
     },
     "Cerveza en botella Stout - Sangre Negra": {
-      "total": 36158365,
-      "unidades": 3639
+      "total": 36279745,
+      "unidades": 3651
     },
     "Cerveza en botella Golden Ale - Siempre Viva": {
-      "total": 33058007,
-      "unidades": 3357
+      "total": 33179387,
+      "unidades": 3369
     },
     "Cerveza Irish Red Ale - Mística": {
-      "total": 28971395,
-      "unidades": 1864
+      "total": 29051395,
+      "unidades": 1869
     },
     "Experiencia de cata de cerveza": {
       "total": 25931104,
       "unidades": 5
     },
     "Cerveza Golden Ale - Siempre Viva": {
-      "total": 25558397,
-      "unidades": 1663
+      "total": 25574397,
+      "unidades": 1664
     },
     "Cerveza por litro American India Pale Ale - Vagabundo": {
       "total": 22438610,
       "unidades": 1001
     },
     "Cerveza Stout - Sangre Negra": {
-      "total": 19584096,
-      "unidades": 1111
+      "total": 19638096,
+      "unidades": 1114
     },
     "Cerveza APA - Cienfuegos": {
-      "total": 19133298,
-      "unidades": 1094
+      "total": 19169298,
+      "unidades": 1096
     },
     "Cerveza en botella American Pale Ale - Cienfuegos": {
       "total": 13879962,
@@ -352,8 +352,8 @@
       "unidades": 600
     },
     "Domicilio": {
-      "total": 6675701,
-      "unidades": 499
+      "total": 6685701,
+      "unidades": 500
     },
     "Jarra IPA": {
       "total": 6508000,
@@ -364,36 +364,36 @@
       "unidades": 663
     },
     "Jarra Irish Red Ale": {
-      "total": 5873993,
-      "unidades": 103
+      "total": 6053993,
+      "unidades": 106
     },
     "Soda saborizada": {
-      "total": 5684880,
-      "unidades": 569
+      "total": 5694880,
+      "unidades": 570
     },
     "Chope de vino": {
-      "total": 5122000,
-      "unidades": 258
+      "total": 5142000,
+      "unidades": 259
     },
     "Jarra Golden Ale": {
       "total": 4969997,
       "unidades": 88
     },
     "Jarra APA": {
-      "total": 4308000,
-      "unidades": 69
+      "total": 4580000,
+      "unidades": 73
     },
     "Papas y plátanos chips": {
-      "total": 4267968,
-      "unidades": 629
+      "total": 4295967,
+      "unidades": 633
     },
     "Cerveza Red IPA MM": {
       "total": 4022000,
       "unidades": 212
     },
     "Jarra Stout": {
-      "total": 3384600,
-      "unidades": 55
+      "total": 3792600,
+      "unidades": 61
     },
     "Cerveza por litro American Pale Ale - Cienfuegos": {
       "total": 2859650,
@@ -428,8 +428,8 @@
       "unidades": 24
     },
     "B Botella Irish Red Ale": {
-      "total": 2028999,
-      "unidades": 134
+      "total": 2044999,
+      "unidades": 135
     },
     "B Botella APA": {
       "total": 2027999,
@@ -654,8 +654,8 @@
   },
   "por_cliente": {
     "Consumidor Final": {
-      "total": 293709697,
-      "count": 4164
+      "total": 294854697,
+      "count": 4169
     },
     "JUAN CARLOS ORREGO ZAPATA": {
       "total": 56254907,
@@ -697,13 +697,13 @@
       "total": 7497000,
       "count": 1
     },
+    "CECILIA ALICIA BRAVO DE NOHAVA": {
+      "total": 6558342,
+      "count": 21
+    },
     "Martin La Vendimia Emilio Jaramillo Marín": {
       "total": 6362596,
       "count": 13
-    },
-    "CECILIA ALICIA BRAVO DE NOHAVA": {
-      "total": 6169922,
-      "count": 20
     },
     "MARTHA ELENA  (Punta Arena) PERDOMO JIMENEZ": {
       "total": 5607501,

@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-28 19:51:43",
+  "generado": "2026-12-29 02:52:11",
   "anio": 2026,
   "kpis": {
-    "total_anual": 613029692,
-    "num_facturas": 4768,
-    "ticket_promedio": 128572
+    "total_anual": 613492692,
+    "num_facturas": 4775,
+    "ticket_promedio": 128480
   },
   "por_mes": {
     "2026-01": {
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 46337718,
-      "count": 393
+      "total": 46800718,
+      "count": 400
     }
   },
   "por_mes_bar": {
@@ -102,8 +102,8 @@
       "count": 445
     },
     "2026-12": {
-      "total": 25997909,
-      "count": 344
+      "total": 26460909,
+      "count": 351
     }
   },
   "por_mes_externo": {
@@ -202,8 +202,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 45724718,
-      "count": 393
+      "total": 46187718,
+      "count": 400
     }
   },
   "por_mes_domicilio": {
@@ -258,8 +258,8 @@
   },
   "por_estado": {
     "closed": {
-      "total": 509503159,
-      "count": 4570
+      "total": 509966159,
+      "count": 4577
     },
     "draft": {
       "total": 8906280,
@@ -284,8 +284,8 @@
       "unidades": 4623
     },
     "Cerveza American IPA - Vagabundo": {
-      "total": 46650745,
-      "unidades": 2552
+      "total": 46840745,
+      "unidades": 2562
     },
     "Cerveza en botella Irish Red Ale - Mística": {
       "total": 36912824,
@@ -300,8 +300,8 @@
       "unidades": 3357
     },
     "Cerveza Irish Red Ale - Mística": {
-      "total": 28859395,
-      "unidades": 1857
+      "total": 28971395,
+      "unidades": 1864
     },
     "Experiencia de cata de cerveza": {
       "total": 25931104,
@@ -320,8 +320,8 @@
       "unidades": 1111
     },
     "Cerveza APA - Cienfuegos": {
-      "total": 19115298,
-      "unidades": 1093
+      "total": 19133298,
+      "unidades": 1094
     },
     "Cerveza en botella American Pale Ale - Cienfuegos": {
       "total": 13879962,
@@ -384,8 +384,8 @@
       "unidades": 69
     },
     "Papas y plátanos chips": {
-      "total": 4246971,
-      "unidades": 626
+      "total": 4267968,
+      "unidades": 629
     },
     "Cerveza Red IPA MM": {
       "total": 4022000,
@@ -400,8 +400,8 @@
       "unidades": 146
     },
     "B Botella IPA": {
-      "total": 2645999,
-      "unidades": 152
+      "total": 2721999,
+      "unidades": 156
     },
     "Nachos Pulled pork": {
       "total": 2338440,
@@ -536,12 +536,12 @@
       "unidades": 9
     },
     "Cañita de barril American Pale Ale - Cienfuegos": {
-      "total": 553992,
-      "unidades": 55
+      "total": 563992,
+      "unidades": 56
     },
     "Agua en botella": {
-      "total": 488500,
-      "unidades": 158
+      "total": 491500,
+      "unidades": 159
     },
     "Cañita cerveza invitada": {
       "total": 470000,
@@ -654,8 +654,8 @@
   },
   "por_cliente": {
     "Consumidor Final": {
-      "total": 293246697,
-      "count": 4157
+      "total": 293709697,
+      "count": 4164
     },
     "JUAN CARLOS ORREGO ZAPATA": {
       "total": 56254907,

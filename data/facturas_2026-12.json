@@ -1,10 +1,164 @@
 {
-  "fecha": "2026-12-29",
-  "total": 410,
-  "monto": 48481138,
+  "fecha": "2026-12-30",
+  "total": 432,
+  "monto": 49935638,
   "drafts": 0,
   "drafts_monto": 0,
   "facturas": [
+    {
+      "id": "6507",
+      "cliente": "Consumidor Final",
+      "total": 36000,
+      "status": "closed",
+      "fecha": "2026-12-29"
+    },
+    {
+      "id": "6506",
+      "cliente": "Consumidor Final",
+      "total": 49500,
+      "status": "closed",
+      "fecha": "2026-12-29"
+    },
+    {
+      "id": "6505",
+      "cliente": "Consumidor Final",
+      "total": 56000,
+      "status": "closed",
+      "fecha": "2026-12-29"
+    },
+    {
+      "id": "6504",
+      "cliente": "Consumidor Final",
+      "total": 6000,
+      "status": "closed",
+      "fecha": "2026-12-29"
+    },
+    {
+      "id": "6503",
+      "cliente": "Consumidor Final",
+      "total": 70000,
+      "status": "closed",
+      "fecha": "2026-12-29"
+    },
+    {
+      "id": "6502",
+      "cliente": "Consumidor Final",
+      "total": 24000,
+      "status": "closed",
+      "fecha": "2026-12-29"
+    },
+    {
+      "id": "6501",
+      "cliente": "Consumidor Final",
+      "total": 380000,
+      "status": "closed",
+      "fecha": "2026-12-29"
+    },
+    {
+      "id": "6500",
+      "cliente": "Consumidor Final",
+      "total": 44000,
+      "status": "closed",
+      "fecha": "2026-12-29"
+    },
+    {
+      "id": "6499",
+      "cliente": "Consumidor Final",
+      "total": 7000,
+      "status": "closed",
+      "fecha": "2026-12-29"
+    },
+    {
+      "id": "6498",
+      "cliente": "Consumidor Final",
+      "total": 24000,
+      "status": "closed",
+      "fecha": "2026-12-29"
+    },
+    {
+      "id": "6497",
+      "cliente": "Consumidor Final",
+      "total": 183000,
+      "status": "closed",
+      "fecha": "2026-12-29"
+    },
+    {
+      "id": "6496",
+      "cliente": "Consumidor Final",
+      "total": 148000,
+      "status": "closed",
+      "fecha": "2026-12-29"
+    },
+    {
+      "id": "6495",
+      "cliente": "Consumidor Final",
+      "total": 24000,
+      "status": "closed",
+      "fecha": "2026-12-29"
+    },
+    {
+      "id": "6494",
+      "cliente": "Consumidor Final",
+      "total": 20000,
+      "status": "closed",
+      "fecha": "2026-12-29"
+    },
+    {
+      "id": "6493",
+      "cliente": "Consumidor Final",
+      "total": 37000,
+      "status": "closed",
+      "fecha": "2026-12-29"
+    },
+    {
+      "id": "6492",
+      "cliente": "Consumidor Final",
+      "total": 35000,
+      "status": "closed",
+      "fecha": "2026-12-29"
+    },
+    {
+      "id": "6491",
+      "cliente": "Consumidor Final",
+      "total": 37000,
+      "status": "closed",
+      "fecha": "2026-12-29"
+    },
+    {
+      "id": "6490",
+      "cliente": "Consumidor Final",
+      "total": 35000,
+      "status": "closed",
+      "fecha": "2026-12-29"
+    },
+    {
+      "id": "6489",
+      "cliente": "Consumidor Final",
+      "total": 127000,
+      "status": "closed",
+      "fecha": "2026-12-29"
+    },
+    {
+      "id": "6488",
+      "cliente": "Consumidor Final",
+      "total": 78000,
+      "status": "closed",
+      "fecha": "2026-12-29"
+    },
+    {
+      "id": "6487",
+      "cliente": "Consumidor Final",
+      "total": 18000,
+      "status": "closed",
+      "fecha": "2026-12-29"
+    },
+    {
+      "id": "6486",
+      "cliente": "Consumidor Final",
+      "total": 16000,
+      "status": "closed",
+      "fecha": "2026-12-29"
+    },
     {
       "id": "6485",
       "cliente": "Consumidor Final",

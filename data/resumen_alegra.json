@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-29 18:20:09",
+  "generado": "2026-12-29 23:57:26",
   "anio": 2026,
   "kpis": {
-    "total_anual": 615026112,
-    "num_facturas": 4781,
-    "ticket_promedio": 128640
+    "total_anual": 615249593,
+    "num_facturas": 4786,
+    "ticket_promedio": 128552
   },
   "por_mes": {
     "2026-01": {
@@ -40,8 +40,8 @@
       "count": 433
     },
     "2026-09": {
-      "total": 58554047,
-      "count": 418
+      "total": 58630528,
+      "count": 419
     },
     "2026-10": {
       "total": 53730434,
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 48334138,
-      "count": 406
+      "total": 48481138,
+      "count": 410
     }
   },
   "por_mes_bar": {
@@ -90,8 +90,8 @@
       "count": 370
     },
     "2026-09": {
-      "total": 27028389,
-      "count": 357
+      "total": 27104870,
+      "count": 358
     },
     "2026-10": {
       "total": 23318044,
@@ -102,8 +102,8 @@
       "count": 445
     },
     "2026-12": {
-      "total": 27605909,
-      "count": 356
+      "total": 27752909,
+      "count": 360
     }
   },
   "por_mes_externo": {
@@ -190,8 +190,8 @@
       "count": 433
     },
     "2026-09": {
-      "total": 57994547,
-      "count": 418
+      "total": 58071028,
+      "count": 419
     },
     "2026-10": {
       "total": 52830934,
@@ -202,8 +202,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 47711138,
-      "count": 406
+      "total": 47858138,
+      "count": 410
     }
   },
   "por_mes_domicilio": {
@@ -258,8 +258,8 @@
   },
   "por_estado": {
     "closed": {
-      "total": 510671159,
-      "count": 4581
+      "total": 510894640,
+      "count": 4586
     },
     "draft": {
       "total": 8906280,
@@ -284,8 +284,8 @@
       "unidades": 4635
     },
     "Cerveza American IPA - Vagabundo": {
-      "total": 46840745,
-      "unidades": 2562
+      "total": 46878745,
+      "unidades": 2564
     },
     "Cerveza en botella Irish Red Ale - Mística": {
       "total": 36912824,
@@ -308,16 +308,16 @@
       "unidades": 5
     },
     "Cerveza Golden Ale - Siempre Viva": {
-      "total": 25574397,
-      "unidades": 1664
+      "total": 25606397,
+      "unidades": 1666
     },
     "Cerveza por litro American India Pale Ale - Vagabundo": {
       "total": 22438610,
       "unidades": 1001
     },
     "Cerveza Stout - Sangre Negra": {
-      "total": 19638096,
-      "unidades": 1114
+      "total": 19656096,
+      "unidades": 1115
     },
     "Cerveza APA - Cienfuegos": {
       "total": 19169298,
@@ -384,8 +384,8 @@
       "unidades": 73
     },
     "Papas y plátanos chips": {
-      "total": 4295967,
-      "unidades": 633
+      "total": 4302966,
+      "unidades": 634
     },
     "Cerveza Red IPA MM": {
       "total": 4022000,
@@ -400,8 +400,8 @@
       "unidades": 146
     },
     "B Botella IPA": {
-      "total": 2721999,
-      "unidades": 156
+      "total": 2745999,
+      "unidades": 158
     },
     "Nachos Pulled pork": {
       "total": 2338440,
@@ -428,12 +428,12 @@
       "unidades": 24
     },
     "B Botella Irish Red Ale": {
-      "total": 2044999,
-      "unidades": 135
+      "total": 2068999,
+      "unidades": 137
     },
     "B Botella APA": {
-      "total": 2027999,
-      "unidades": 121
+      "total": 2051999,
+      "unidades": 123
     },
     "Sampler x 4 cañitas": {
       "total": 1847500,
@@ -448,8 +448,8 @@
       "unidades": 33
     },
     "B Botella Stout": {
-      "total": 1670998,
-      "unidades": 103
+      "total": 1682998,
+      "unidades": 104
     },
     "Cañita de barril American India Pale Ale - Vagabundo": {
       "total": 1512997,
@@ -567,13 +567,13 @@
       "total": 300000,
       "unidades": 1
     },
+    "Invitada IPA Cima Sur": {
+      "total": 266000,
+      "unidades": 14
+    },
     "Cerveza esclavos IPA": {
       "total": 256500,
       "unidades": 27
-    },
-    "Invitada IPA Cima Sur": {
-      "total": 228000,
-      "unidades": 12
     },
     "Shot destilado": {
       "total": 201000,
@@ -654,8 +654,8 @@
   },
   "por_cliente": {
     "Consumidor Final": {
-      "total": 294854697,
-      "count": 4169
+      "total": 295078178,
+      "count": 4174
     },
     "JUAN CARLOS ORREGO ZAPATA": {
       "total": 56254907,

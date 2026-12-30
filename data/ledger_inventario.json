@@ -1,64 +1,9 @@
 {
   "version": "2.0",
-  "actualizado": "2026-12-24T06:29:53.072787",
+  "actualizado": "2026-12-30T17:40:34.461083",
   "movimientos": [
     {
       "id": "mov_0001",
-      "fecha": "2026-07-05 09:11:08",
-      "tipo": "ENTRADA",
-      "origen": "produccion",
-      "estilo": "STOUT",
-      "capa": "fermentador_litros",
-      "cantidad": 145.0,
-      "nota": "Fermentador STOUT: 230.0L → 375.0L",
-      "saldo_capa": 375.0
-    },
-    {
-      "id": "mov_0002",
-      "fecha": "2026-07-05 09:11:08",
-      "tipo": "ENTRADA",
-      "origen": "embarrilado",
-      "estilo": "STOUT",
-      "capa": "barril_litros",
-      "cantidad": 20.0,
-      "nota": "Barril STOUT: 10.0L → 30.0L",
-      "saldo_capa": 30.0
-    },
-    {
-      "id": "mov_0003",
-      "fecha": "2026-07-05 09:11:08",
-      "tipo": "ENTRADA",
-      "origen": "produccion",
-      "estilo": "APA",
-      "capa": "fermentador_litros",
-      "cantidad": 600.0,
-      "nota": "Fermentador APA: 350.0L → 950.0L",
-      "saldo_capa": 950.0
-    },
-    {
-      "id": "mov_0004",
-      "fecha": "2026-07-05 09:11:08",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "APA",
-      "capa": "barril_litros",
-      "cantidad": -20.0,
-      "nota": "Barril APA: 20.0L → 0.0L",
-      "saldo_capa": 0.0
-    },
-    {
-      "id": "mov_0005",
-      "fecha": "2026-07-05 09:11:08",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "HIDROMIEL",
-      "capa": "fermentador_litros",
-      "cantidad": -40.0,
-      "nota": "Fermentador HIDROMIEL: 170.0L → 130.0L",
-      "saldo_capa": 130.0
-    },
-    {
-      "id": "mov_0006",
       "fecha": "2026-07-05 09:11:08",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -69,7 +14,7 @@
       "saldo_capa": 300.0
     },
     {
-      "id": "mov_0007",
+      "id": "mov_0002",
       "fecha": "2026-07-05 09:11:08",
       "tipo": "ENTRADA",
       "origen": "embarrilado",
@@ -80,29 +25,18 @@
       "saldo_capa": 80.0
     },
     {
-      "id": "mov_0008",
+      "id": "mov_0003",
       "fecha": "2026-07-05 09:11:08",
       "tipo": "SALIDA",
       "origen": "transferencia",
-      "estilo": "IRISH RED ALE",
+      "estilo": "HIDROMIEL",
       "capa": "fermentador_litros",
-      "cantidad": -352.0,
-      "nota": "Fermentador IRISH RED ALE: 770.0L → 418.0L",
-      "saldo_capa": 418.0
+      "cantidad": -40.0,
+      "nota": "Fermentador HIDROMIEL: 170.0L → 130.0L",
+      "saldo_capa": 130.0
     },
     {
-      "id": "mov_0009",
-      "fecha": "2026-07-05 09:11:08",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "IRISH RED ALE",
-      "capa": "barril_litros",
-      "cantidad": -60.0,
-      "nota": "Barril IRISH RED ALE: 60.0L → 0.0L",
-      "saldo_capa": 0.0
-    },
-    {
-      "id": "mov_0010",
+      "id": "mov_0004",
       "fecha": "2026-07-05 09:11:08",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -113,7 +47,7 @@
       "saldo_capa": 650.0
     },
     {
-      "id": "mov_0011",
+      "id": "mov_0005",
       "fecha": "2026-07-05 09:11:08",
       "tipo": "SALIDA",
       "origen": "venta",
@@ -124,7 +58,7 @@
       "saldo_capa": 60.0
     },
     {
-      "id": "mov_0012",
+      "id": "mov_0006",
       "fecha": "2026-07-05 09:11:08",
       "tipo": "ENTRADA",
       "origen": "embotellado",
@@ -135,26 +69,92 @@
       "saldo_capa": 79.0
     },
     {
-      "id": "mov_0013",
-      "fecha": "2026-07-06 12:42:16",
+      "id": "mov_0007",
+      "fecha": "2026-07-05 09:11:08",
+      "tipo": "ENTRADA",
+      "origen": "produccion",
+      "estilo": "APA",
+      "capa": "fermentador_litros",
+      "cantidad": 600.0,
+      "nota": "Fermentador APA: 350.0L → 950.0L",
+      "saldo_capa": 950.0
+    },
+    {
+      "id": "mov_0008",
+      "fecha": "2026-07-05 09:11:08",
       "tipo": "SALIDA",
       "origen": "venta",
+      "estilo": "APA",
+      "capa": "barril_litros",
+      "cantidad": -20.0,
+      "nota": "Barril APA: 20.0L → 0.0L",
+      "saldo_capa": 0.0
+    },
+    {
+      "id": "mov_0009",
+      "fecha": "2026-07-05 09:11:08",
+      "tipo": "SALIDA",
+      "origen": "transferencia",
+      "estilo": "IRISH RED ALE",
+      "capa": "fermentador_litros",
+      "cantidad": -352.0,
+      "nota": "Fermentador IRISH RED ALE: 770.0L → 418.0L",
+      "saldo_capa": 418.0
+    },
+    {
+      "id": "mov_0010",
+      "fecha": "2026-07-05 09:11:08",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "IRISH RED ALE",
+      "capa": "barril_litros",
+      "cantidad": -60.0,
+      "nota": "Barril IRISH RED ALE: 60.0L → 0.0L",
+      "saldo_capa": 0.0
+    },
+    {
+      "id": "mov_0011",
+      "fecha": "2026-07-05 09:11:08",
+      "tipo": "ENTRADA",
+      "origen": "produccion",
+      "estilo": "STOUT",
+      "capa": "fermentador_litros",
+      "cantidad": 145.0,
+      "nota": "Fermentador STOUT: 230.0L → 375.0L",
+      "saldo_capa": 375.0
+    },
+    {
+      "id": "mov_0012",
+      "fecha": "2026-07-05 09:11:08",
+      "tipo": "ENTRADA",
+      "origen": "embarrilado",
       "estilo": "STOUT",
       "capa": "barril_litros",
-      "cantidad": -30.0,
-      "nota": "Barril STOUT: 30.0L → 0.0L",
-      "saldo_capa": 0.0
+      "cantidad": 20.0,
+      "nota": "Barril STOUT: 10.0L → 30.0L",
+      "saldo_capa": 30.0
+    },
+    {
+      "id": "mov_0013",
+      "fecha": "2026-07-06 12:42:16",
+      "tipo": "ENTRADA",
+      "origen": "produccion",
+      "estilo": "IPA",
+      "capa": "fermentador_litros",
+      "cantidad": 560.0,
+      "nota": "Fermentador IPA: 300.0L → 860.0L",
+      "saldo_capa": 860.0
     },
     {
       "id": "mov_0014",
       "fecha": "2026-07-06 12:42:16",
       "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "APA",
-      "capa": "fermentador_litros",
-      "cantidad": -680.0,
-      "nota": "Fermentador APA: 950.0L → 270.0L",
-      "saldo_capa": 270.0
+      "origen": "venta",
+      "estilo": "IPA",
+      "capa": "barril_litros",
+      "cantidad": -80.0,
+      "nota": "Barril IPA: 80.0L → 0.0L",
+      "saldo_capa": 0.0
     },
     {
       "id": "mov_0015",
@@ -170,39 +170,6 @@
     {
       "id": "mov_0016",
       "fecha": "2026-07-06 12:42:16",
-      "tipo": "ENTRADA",
-      "origen": "produccion",
-      "estilo": "IPA",
-      "capa": "fermentador_litros",
-      "cantidad": 560.0,
-      "nota": "Fermentador IPA: 300.0L → 860.0L",
-      "saldo_capa": 860.0
-    },
-    {
-      "id": "mov_0017",
-      "fecha": "2026-07-06 12:42:16",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "IPA",
-      "capa": "barril_litros",
-      "cantidad": -80.0,
-      "nota": "Barril IPA: 80.0L → 0.0L",
-      "saldo_capa": 0.0
-    },
-    {
-      "id": "mov_0018",
-      "fecha": "2026-07-06 12:42:16",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "IRISH RED ALE",
-      "capa": "fermentador_litros",
-      "cantidad": -80.0,
-      "nota": "Fermentador IRISH RED ALE: 418.0L → 338.0L",
-      "saldo_capa": 338.0
-    },
-    {
-      "id": "mov_0019",
-      "fecha": "2026-07-06 12:42:16",
       "tipo": "SALIDA",
       "origen": "transferencia",
       "estilo": "GOLDEN ALE",
@@ -212,7 +179,7 @@
       "saldo_capa": 630.0
     },
     {
-      "id": "mov_0020",
+      "id": "mov_0017",
       "fecha": "2026-07-06 12:42:16",
       "tipo": "SALIDA",
       "origen": "venta",
@@ -223,7 +190,7 @@
       "saldo_capa": 0.0
     },
     {
-      "id": "mov_0021",
+      "id": "mov_0018",
       "fecha": "2026-07-06 12:42:16",
       "tipo": "SALIDA",
       "origen": "venta",
@@ -234,62 +201,40 @@
       "saldo_capa": 50.0
     },
     {
+      "id": "mov_0019",
+      "fecha": "2026-07-06 12:42:16",
+      "tipo": "SALIDA",
+      "origen": "transferencia",
+      "estilo": "APA",
+      "capa": "fermentador_litros",
+      "cantidad": -680.0,
+      "nota": "Fermentador APA: 950.0L → 270.0L",
+      "saldo_capa": 270.0
+    },
+    {
+      "id": "mov_0020",
+      "fecha": "2026-07-06 12:42:16",
+      "tipo": "SALIDA",
+      "origen": "transferencia",
+      "estilo": "IRISH RED ALE",
+      "capa": "fermentador_litros",
+      "cantidad": -80.0,
+      "nota": "Fermentador IRISH RED ALE: 418.0L → 338.0L",
+      "saldo_capa": 338.0
+    },
+    {
+      "id": "mov_0021",
+      "fecha": "2026-07-06 12:42:16",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "STOUT",
+      "capa": "barril_litros",
+      "cantidad": -30.0,
+      "nota": "Barril STOUT: 30.0L → 0.0L",
+      "saldo_capa": 0.0
+    },
+    {
       "id": "mov_0022",
-      "fecha": "2026-07-14 16:43:21",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "STOUT",
-      "capa": "fermentador_litros",
-      "cantidad": -25.0,
-      "nota": "Fermentador STOUT: 375.0L → 350.0L",
-      "saldo_capa": 350.0
-    },
-    {
-      "id": "mov_0023",
-      "fecha": "2026-07-14 16:43:21",
-      "tipo": "ENTRADA",
-      "origen": "embarrilado",
-      "estilo": "STOUT",
-      "capa": "barril_litros",
-      "cantidad": 48.5,
-      "nota": "Barril STOUT: 0.0L → 48.5L",
-      "saldo_capa": 48.5
-    },
-    {
-      "id": "mov_0024",
-      "fecha": "2026-07-14 16:43:21",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "APA",
-      "capa": "fermentador_litros",
-      "cantidad": -20.0,
-      "nota": "Fermentador APA: 270.0L → 250.0L",
-      "saldo_capa": 250.0
-    },
-    {
-      "id": "mov_0025",
-      "fecha": "2026-07-14 16:43:21",
-      "tipo": "ENTRADA",
-      "origen": "embarrilado",
-      "estilo": "APA",
-      "capa": "barril_litros",
-      "cantidad": 18.6,
-      "nota": "Barril APA: 0.0L → 18.6L",
-      "saldo_capa": 18.6
-    },
-    {
-      "id": "mov_0026",
-      "fecha": "2026-07-14 16:43:21",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "HIDROMIEL",
-      "capa": "fermentador_litros",
-      "cantidad": -100.0,
-      "nota": "Fermentador HIDROMIEL: 100.0L → 0.0L",
-      "saldo_capa": 100.0
-    },
-    {
-      "id": "mov_0027",
       "fecha": "2026-07-14 16:43:21",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -300,7 +245,7 @@
       "saldo_capa": 760.0
     },
     {
-      "id": "mov_0028",
+      "id": "mov_0023",
       "fecha": "2026-07-14 16:43:21",
       "tipo": "ENTRADA",
       "origen": "embarrilado",
@@ -309,6 +254,61 @@
       "cantidad": 20.6,
       "nota": "Barril IPA: 0.0L → 20.6L",
       "saldo_capa": 20.6
+    },
+    {
+      "id": "mov_0024",
+      "fecha": "2026-07-14 16:43:21",
+      "tipo": "SALIDA",
+      "origen": "transferencia",
+      "estilo": "HIDROMIEL",
+      "capa": "fermentador_litros",
+      "cantidad": -100.0,
+      "nota": "Fermentador HIDROMIEL: 100.0L → 0.0L",
+      "saldo_capa": 100.0
+    },
+    {
+      "id": "mov_0025",
+      "fecha": "2026-07-14 16:43:21",
+      "tipo": "ENTRADA",
+      "origen": "embarrilado",
+      "estilo": "GOLDEN ALE",
+      "capa": "barril_litros",
+      "cantidad": 50.1,
+      "nota": "Barril GOLDEN ALE: 0.0L → 50.1L",
+      "saldo_capa": 50.1
+    },
+    {
+      "id": "mov_0026",
+      "fecha": "2026-07-14 16:43:21",
+      "tipo": "ENTRADA",
+      "origen": "embotellado",
+      "estilo": "GOLDEN ALE",
+      "capa": "botella_und",
+      "cantidad": 1.0,
+      "nota": "Botella GOLDEN ALE: 50.0 und → 51.0 und",
+      "saldo_capa": 51.0
+    },
+    {
+      "id": "mov_0027",
+      "fecha": "2026-07-14 16:43:21",
+      "tipo": "SALIDA",
+      "origen": "transferencia",
+      "estilo": "APA",
+      "capa": "fermentador_litros",
+      "cantidad": -20.0,
+      "nota": "Fermentador APA: 270.0L → 250.0L",
+      "saldo_capa": 250.0
+    },
+    {
+      "id": "mov_0028",
+      "fecha": "2026-07-14 16:43:21",
+      "tipo": "ENTRADA",
+      "origen": "embarrilado",
+      "estilo": "APA",
+      "capa": "barril_litros",
+      "cantidad": 18.6,
+      "nota": "Barril APA: 0.0L → 18.6L",
+      "saldo_capa": 18.6
     },
     {
       "id": "mov_0029",
@@ -335,49 +335,27 @@
     {
       "id": "mov_0031",
       "fecha": "2026-07-14 16:43:21",
-      "tipo": "ENTRADA",
-      "origen": "embarrilado",
-      "estilo": "GOLDEN ALE",
-      "capa": "barril_litros",
-      "cantidad": 50.1,
-      "nota": "Barril GOLDEN ALE: 0.0L → 50.1L",
-      "saldo_capa": 50.1
+      "tipo": "SALIDA",
+      "origen": "transferencia",
+      "estilo": "STOUT",
+      "capa": "fermentador_litros",
+      "cantidad": -25.0,
+      "nota": "Fermentador STOUT: 375.0L → 350.0L",
+      "saldo_capa": 350.0
     },
     {
       "id": "mov_0032",
       "fecha": "2026-07-14 16:43:21",
       "tipo": "ENTRADA",
-      "origen": "embotellado",
-      "estilo": "GOLDEN ALE",
-      "capa": "botella_und",
-      "cantidad": 1.0,
-      "nota": "Botella GOLDEN ALE: 50.0 und → 51.0 und",
-      "saldo_capa": 51.0
-    },
-    {
-      "id": "mov_0033",
-      "fecha": "2026-07-21 15:22:55",
-      "tipo": "ENTRADA",
-      "origen": "produccion",
-      "estilo": "STOUT",
-      "capa": "fermentador_litros",
-      "cantidad": 3.0,
-      "nota": "Fermentador STOUT: 350.0L → 353.0L",
-      "saldo_capa": 353.0
-    },
-    {
-      "id": "mov_0034",
-      "fecha": "2026-07-21 15:22:55",
-      "tipo": "ENTRADA",
       "origen": "embarrilado",
       "estilo": "STOUT",
       "capa": "barril_litros",
-      "cantidad": 26.5,
-      "nota": "Barril STOUT: 48.5L → 75.0L",
-      "saldo_capa": 75.0
+      "cantidad": 48.5,
+      "nota": "Barril STOUT: 0.0L → 48.5L",
+      "saldo_capa": 48.5
     },
     {
-      "id": "mov_0035",
+      "id": "mov_0033",
       "fecha": "2026-07-21 15:22:55",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -388,7 +366,7 @@
       "saldo_capa": 660.0
     },
     {
-      "id": "mov_0036",
+      "id": "mov_0034",
       "fecha": "2026-07-21 15:22:55",
       "tipo": "ENTRADA",
       "origen": "embarrilado",
@@ -397,6 +375,28 @@
       "cantidad": 47.4,
       "nota": "Barril IPA: 20.6L → 68.0L",
       "saldo_capa": 68.0
+    },
+    {
+      "id": "mov_0035",
+      "fecha": "2026-07-21 15:22:55",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "GOLDEN ALE",
+      "capa": "barril_litros",
+      "cantidad": -30.1,
+      "nota": "Barril GOLDEN ALE: 50.1L → 20.0L",
+      "saldo_capa": 20.0
+    },
+    {
+      "id": "mov_0036",
+      "fecha": "2026-07-21 15:22:55",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "GOLDEN ALE",
+      "capa": "botella_und",
+      "cantidad": -10.0,
+      "nota": "Botella GOLDEN ALE: 51.0 und → 41.0 und",
+      "saldo_capa": 41.0
     },
     {
       "id": "mov_0037",
@@ -434,35 +434,35 @@
     {
       "id": "mov_0040",
       "fecha": "2026-07-21 15:22:55",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "GOLDEN ALE",
-      "capa": "barril_litros",
-      "cantidad": -30.1,
-      "nota": "Barril GOLDEN ALE: 50.1L → 20.0L",
-      "saldo_capa": 20.0
+      "tipo": "ENTRADA",
+      "origen": "produccion",
+      "estilo": "STOUT",
+      "capa": "fermentador_litros",
+      "cantidad": 3.0,
+      "nota": "Fermentador STOUT: 350.0L → 353.0L",
+      "saldo_capa": 353.0
     },
     {
       "id": "mov_0041",
       "fecha": "2026-07-21 15:22:55",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "GOLDEN ALE",
-      "capa": "botella_und",
-      "cantidad": -10.0,
-      "nota": "Botella GOLDEN ALE: 51.0 und → 41.0 und",
-      "saldo_capa": 41.0
+      "tipo": "ENTRADA",
+      "origen": "embarrilado",
+      "estilo": "STOUT",
+      "capa": "barril_litros",
+      "cantidad": 26.5,
+      "nota": "Barril STOUT: 48.5L → 75.0L",
+      "saldo_capa": 75.0
     },
     {
       "id": "mov_0042",
       "fecha": "2026-07-22 12:05:27",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "STOUT",
-      "capa": "barril_litros",
-      "cantidad": -75.0,
-      "nota": "Barril STOUT: 75.0L → 0.0L",
-      "saldo_capa": 0.0
+      "tipo": "ENTRADA",
+      "origen": "embotellado",
+      "estilo": "IPA",
+      "capa": "botella_und",
+      "cantidad": 80.0,
+      "nota": "Botella IPA: 48.0 und → 128.0 und",
+      "saldo_capa": 128.0
     },
     {
       "id": "mov_0043",
@@ -478,49 +478,16 @@
     {
       "id": "mov_0044",
       "fecha": "2026-07-22 12:05:27",
-      "tipo": "ENTRADA",
-      "origen": "embotellado",
-      "estilo": "IPA",
-      "capa": "botella_und",
-      "cantidad": 80.0,
-      "nota": "Botella IPA: 48.0 und → 128.0 und",
-      "saldo_capa": 128.0
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "STOUT",
+      "capa": "barril_litros",
+      "cantidad": -75.0,
+      "nota": "Barril STOUT: 75.0L → 0.0L",
+      "saldo_capa": 0.0
     },
     {
       "id": "mov_0045",
-      "fecha": "2026-07-27 12:39:05",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "APA",
-      "capa": "barril_litros",
-      "cantidad": -37.0,
-      "nota": "Barril APA: 210.0L → 173.0L",
-      "saldo_capa": 173.0
-    },
-    {
-      "id": "mov_0046",
-      "fecha": "2026-07-27 12:39:05",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "IRISH RED ALE",
-      "capa": "fermentador_litros",
-      "cantidad": -80.0,
-      "nota": "Fermentador IRISH RED ALE: 680.0L → 600.0L",
-      "saldo_capa": 600.0
-    },
-    {
-      "id": "mov_0047",
-      "fecha": "2026-07-27 12:39:05",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "IRISH RED ALE",
-      "capa": "barril_litros",
-      "cantidad": -20.0,
-      "nota": "Barril IRISH RED ALE: 120.0L → 100.0L",
-      "saldo_capa": 100.0
-    },
-    {
-      "id": "mov_0048",
       "fecha": "2026-07-27 12:39:05",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -531,7 +498,7 @@
       "saldo_capa": 550.0
     },
     {
-      "id": "mov_0049",
+      "id": "mov_0046",
       "fecha": "2026-07-27 12:39:05",
       "tipo": "ENTRADA",
       "origen": "embarrilado",
@@ -542,7 +509,7 @@
       "saldo_capa": 30.0
     },
     {
-      "id": "mov_0050",
+      "id": "mov_0047",
       "fecha": "2026-07-27 12:39:05",
       "tipo": "ENTRADA",
       "origen": "embotellado",
@@ -553,7 +520,18 @@
       "saldo_capa": 118.0
     },
     {
-      "id": "mov_0051",
+      "id": "mov_0048",
+      "fecha": "2026-07-27 12:39:05",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "APA",
+      "capa": "barril_litros",
+      "cantidad": -37.0,
+      "nota": "Barril APA: 210.0L → 173.0L",
+      "saldo_capa": 173.0
+    },
+    {
+      "id": "mov_0049",
       "fecha": "2026-07-27 12:39:05",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -564,7 +542,7 @@
       "saldo_capa": 290.0
     },
     {
-      "id": "mov_0052",
+      "id": "mov_0050",
       "fecha": "2026-07-27 12:39:05",
       "tipo": "ENTRADA",
       "origen": "embarrilado",
@@ -575,40 +553,7 @@
       "saldo_capa": 25.0
     },
     {
-      "id": "mov_0053",
-      "fecha": "2026-07-27 12:39:05",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "HIDROMIEL",
-      "capa": "barril_litros",
-      "cantidad": -50.0,
-      "nota": "Barril HIDROMIEL: 75.0L → 25.0L",
-      "saldo_capa": 25.0
-    },
-    {
-      "id": "mov_0054",
-      "fecha": "2026-07-27 12:39:05",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "IPA",
-      "capa": "fermentador_litros",
-      "cantidad": -170.0,
-      "nota": "Fermentador IPA: 660.0L → 490.0L",
-      "saldo_capa": 490.0
-    },
-    {
-      "id": "mov_0055",
-      "fecha": "2026-07-27 12:39:05",
-      "tipo": "ENTRADA",
-      "origen": "embarrilado",
-      "estilo": "IPA",
-      "capa": "barril_litros",
-      "cantidad": 92.0,
-      "nota": "Barril IPA: 68.0L → 160.0L",
-      "saldo_capa": 160.0
-    },
-    {
-      "id": "mov_0056",
+      "id": "mov_0051",
       "fecha": "2026-07-27 12:39:05",
       "tipo": "ENTRADA",
       "origen": "produccion",
@@ -619,18 +564,62 @@
       "saldo_capa": 320.0
     },
     {
-      "id": "mov_0057",
-      "fecha": "2026-07-27 13:14:21",
+      "id": "mov_0052",
+      "fecha": "2026-07-27 12:39:05",
+      "tipo": "SALIDA",
+      "origen": "transferencia",
+      "estilo": "IPA",
+      "capa": "fermentador_litros",
+      "cantidad": -170.0,
+      "nota": "Fermentador IPA: 660.0L → 490.0L",
+      "saldo_capa": 490.0
+    },
+    {
+      "id": "mov_0053",
+      "fecha": "2026-07-27 12:39:05",
+      "tipo": "ENTRADA",
+      "origen": "embarrilado",
+      "estilo": "IPA",
+      "capa": "barril_litros",
+      "cantidad": 92.0,
+      "nota": "Barril IPA: 68.0L → 160.0L",
+      "saldo_capa": 160.0
+    },
+    {
+      "id": "mov_0054",
+      "fecha": "2026-07-27 12:39:05",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "HIDROMIEL",
+      "capa": "barril_litros",
+      "cantidad": -50.0,
+      "nota": "Barril HIDROMIEL: 75.0L → 25.0L",
+      "saldo_capa": 25.0
+    },
+    {
+      "id": "mov_0055",
+      "fecha": "2026-07-27 12:39:05",
+      "tipo": "SALIDA",
+      "origen": "transferencia",
+      "estilo": "IRISH RED ALE",
+      "capa": "fermentador_litros",
+      "cantidad": -80.0,
+      "nota": "Fermentador IRISH RED ALE: 680.0L → 600.0L",
+      "saldo_capa": 600.0
+    },
+    {
+      "id": "mov_0056",
+      "fecha": "2026-07-27 12:39:05",
       "tipo": "SALIDA",
       "origen": "venta",
       "estilo": "IRISH RED ALE",
       "capa": "barril_litros",
-      "cantidad": -57.1,
-      "nota": "Barril IRISH RED ALE: 100.0L → 42.9L",
-      "saldo_capa": 42.9
+      "cantidad": -20.0,
+      "nota": "Barril IRISH RED ALE: 120.0L → 100.0L",
+      "saldo_capa": 100.0
     },
     {
-      "id": "mov_0058",
+      "id": "mov_0057",
       "fecha": "2026-07-27 13:14:21",
       "tipo": "SALIDA",
       "origen": "venta",
@@ -641,7 +630,7 @@
       "saldo_capa": 120.0
     },
     {
-      "id": "mov_0059",
+      "id": "mov_0058",
       "fecha": "2026-07-27 13:14:21",
       "tipo": "SALIDA",
       "origen": "venta",
@@ -652,40 +641,18 @@
       "saldo_capa": 46.0
     },
     {
+      "id": "mov_0059",
+      "fecha": "2026-07-27 13:14:21",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "IRISH RED ALE",
+      "capa": "barril_litros",
+      "cantidad": -57.1,
+      "nota": "Barril IRISH RED ALE: 100.0L → 42.9L",
+      "saldo_capa": 42.9
+    },
+    {
       "id": "mov_0060",
-      "fecha": "2026-08-03 12:35:00",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "APA",
-      "capa": "barril_litros",
-      "cantidad": -66.5,
-      "nota": "Barril APA: 173.0L → 106.5L",
-      "saldo_capa": 106.5
-    },
-    {
-      "id": "mov_0061",
-      "fecha": "2026-08-03 12:35:00",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "IRISH RED ALE",
-      "capa": "fermentador_litros",
-      "cantidad": -189.7,
-      "nota": "Fermentador IRISH RED ALE: 600.0L → 410.4L",
-      "saldo_capa": 410.4
-    },
-    {
-      "id": "mov_0062",
-      "fecha": "2026-08-03 12:35:00",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "IRISH RED ALE",
-      "capa": "barril_litros",
-      "cantidad": -42.9,
-      "nota": "Barril IRISH RED ALE: 42.9L → 0.0L",
-      "saldo_capa": 0.0
-    },
-    {
-      "id": "mov_0063",
       "fecha": "2026-08-03 12:35:00",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -696,7 +663,7 @@
       "saldo_capa": 410.0
     },
     {
-      "id": "mov_0064",
+      "id": "mov_0061",
       "fecha": "2026-08-03 12:35:00",
       "tipo": "ENTRADA",
       "origen": "embarrilado",
@@ -707,7 +674,7 @@
       "saldo_capa": 34.0
     },
     {
-      "id": "mov_0065",
+      "id": "mov_0062",
       "fecha": "2026-08-03 12:35:00",
       "tipo": "ENTRADA",
       "origen": "embotellado",
@@ -718,7 +685,18 @@
       "saldo_capa": 155.0
     },
     {
-      "id": "mov_0066",
+      "id": "mov_0063",
+      "fecha": "2026-08-03 12:35:00",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "APA",
+      "capa": "barril_litros",
+      "cantidad": -66.5,
+      "nota": "Barril APA: 173.0L → 106.5L",
+      "saldo_capa": 106.5
+    },
+    {
+      "id": "mov_0064",
       "fecha": "2026-08-03 12:35:00",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -729,7 +707,7 @@
       "saldo_capa": 193.0
     },
     {
-      "id": "mov_0067",
+      "id": "mov_0065",
       "fecha": "2026-08-03 12:35:00",
       "tipo": "ENTRADA",
       "origen": "embarrilado",
@@ -738,6 +716,28 @@
       "cantidad": 18.0,
       "nota": "Barril STOUT: 25.0L → 43.0L",
       "saldo_capa": 43.0
+    },
+    {
+      "id": "mov_0066",
+      "fecha": "2026-08-03 12:35:00",
+      "tipo": "SALIDA",
+      "origen": "transferencia",
+      "estilo": "IPA",
+      "capa": "fermentador_litros",
+      "cantidad": -150.0,
+      "nota": "Fermentador IPA: 490.0L → 340.0L",
+      "saldo_capa": 340.0
+    },
+    {
+      "id": "mov_0067",
+      "fecha": "2026-08-03 12:35:00",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "IPA",
+      "capa": "barril_litros",
+      "cantidad": -93.0,
+      "nota": "Barril IPA: 120.0L → 27.0L",
+      "saldo_capa": 27.0
     },
     {
       "id": "mov_0068",
@@ -755,58 +755,25 @@
       "fecha": "2026-08-03 12:35:00",
       "tipo": "SALIDA",
       "origen": "transferencia",
-      "estilo": "IPA",
+      "estilo": "IRISH RED ALE",
       "capa": "fermentador_litros",
-      "cantidad": -150.0,
-      "nota": "Fermentador IPA: 490.0L → 340.0L",
-      "saldo_capa": 340.0
+      "cantidad": -189.7,
+      "nota": "Fermentador IRISH RED ALE: 600.0L → 410.4L",
+      "saldo_capa": 410.4
     },
     {
       "id": "mov_0070",
       "fecha": "2026-08-03 12:35:00",
       "tipo": "SALIDA",
       "origen": "venta",
-      "estilo": "IPA",
+      "estilo": "IRISH RED ALE",
       "capa": "barril_litros",
-      "cantidad": -93.0,
-      "nota": "Barril IPA: 120.0L → 27.0L",
-      "saldo_capa": 27.0
+      "cantidad": -42.9,
+      "nota": "Barril IRISH RED ALE: 42.9L → 0.0L",
+      "saldo_capa": 0.0
     },
     {
       "id": "mov_0071",
-      "fecha": "2026-08-10 14:15:24",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "APA",
-      "capa": "barril_litros",
-      "cantidad": -15.5,
-      "nota": "Barril APA: 106.5L → 91.0L",
-      "saldo_capa": 91.0
-    },
-    {
-      "id": "mov_0072",
-      "fecha": "2026-08-10 14:15:24",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "IRISH RED ALE",
-      "capa": "fermentador_litros",
-      "cantidad": -70.3,
-      "nota": "Fermentador IRISH RED ALE: 410.4L → 340.0L",
-      "saldo_capa": 340.0
-    },
-    {
-      "id": "mov_0073",
-      "fecha": "2026-08-10 14:15:24",
-      "tipo": "ENTRADA",
-      "origen": "embarrilado",
-      "estilo": "IRISH RED ALE",
-      "capa": "barril_litros",
-      "cantidad": 54.0,
-      "nota": "Barril IRISH RED ALE: 0.0L → 54.0L",
-      "saldo_capa": 54.0
-    },
-    {
-      "id": "mov_0074",
       "fecha": "2026-08-10 14:15:24",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -817,7 +784,7 @@
       "saldo_capa": 210.0
     },
     {
-      "id": "mov_0075",
+      "id": "mov_0072",
       "fecha": "2026-08-10 14:15:24",
       "tipo": "ENTRADA",
       "origen": "embarrilado",
@@ -828,7 +795,18 @@
       "saldo_capa": 35.0
     },
     {
-      "id": "mov_0076",
+      "id": "mov_0073",
+      "fecha": "2026-08-10 14:15:24",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "APA",
+      "capa": "barril_litros",
+      "cantidad": -15.5,
+      "nota": "Barril APA: 106.5L → 91.0L",
+      "saldo_capa": 91.0
+    },
+    {
+      "id": "mov_0074",
       "fecha": "2026-08-10 14:15:24",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -839,7 +817,7 @@
       "saldo_capa": 120.0
     },
     {
-      "id": "mov_0077",
+      "id": "mov_0075",
       "fecha": "2026-08-10 14:15:24",
       "tipo": "SALIDA",
       "origen": "venta",
@@ -850,51 +828,7 @@
       "saldo_capa": 7.0
     },
     {
-      "id": "mov_0078",
-      "fecha": "2026-08-10 14:15:24",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "HIDROMIEL",
-      "capa": "fermentador_litros",
-      "cantidad": -6.0,
-      "nota": "Fermentador HIDROMIEL: 316.0L → 310.0L",
-      "saldo_capa": 310.0
-    },
-    {
-      "id": "mov_0079",
-      "fecha": "2026-08-10 14:15:24",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "IPA",
-      "capa": "fermentador_litros",
-      "cantidad": -100.0,
-      "nota": "Fermentador IPA: 340.0L → 240.0L",
-      "saldo_capa": 240.0
-    },
-    {
-      "id": "mov_0080",
-      "fecha": "2026-08-10 14:15:24",
-      "tipo": "ENTRADA",
-      "origen": "embarrilado",
-      "estilo": "IPA",
-      "capa": "barril_litros",
-      "cantidad": 57.0,
-      "nota": "Barril IPA: 27.0L → 84.0L",
-      "saldo_capa": 84.0
-    },
-    {
-      "id": "mov_0081",
-      "fecha": "2026-08-10 14:15:24",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "IPA",
-      "capa": "botella_und",
-      "cantidad": -37.5,
-      "nota": "Botella IPA: 46.0 und → 8.4 und",
-      "saldo_capa": 8.45
-    },
-    {
-      "id": "mov_0082",
+      "id": "mov_0076",
       "fecha": "2026-08-10 14:15:24",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -905,40 +839,73 @@
       "saldo_capa": 240.0
     },
     {
-      "id": "mov_0083",
-      "fecha": "2026-08-18 15:29:29",
+      "id": "mov_0077",
+      "fecha": "2026-08-10 14:15:24",
       "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "APA",
-      "capa": "barril_litros",
-      "cantidad": -22.0,
-      "nota": "Barril APA: 91.0L → 69.0L",
-      "saldo_capa": 69.0
+      "origen": "transferencia",
+      "estilo": "IPA",
+      "capa": "fermentador_litros",
+      "cantidad": -100.0,
+      "nota": "Fermentador IPA: 340.0L → 240.0L",
+      "saldo_capa": 240.0
     },
     {
-      "id": "mov_0084",
-      "fecha": "2026-08-18 15:29:29",
+      "id": "mov_0078",
+      "fecha": "2026-08-10 14:15:24",
+      "tipo": "ENTRADA",
+      "origen": "embarrilado",
+      "estilo": "IPA",
+      "capa": "barril_litros",
+      "cantidad": 57.0,
+      "nota": "Barril IPA: 27.0L → 84.0L",
+      "saldo_capa": 84.0
+    },
+    {
+      "id": "mov_0079",
+      "fecha": "2026-08-10 14:15:24",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "IPA",
+      "capa": "botella_und",
+      "cantidad": -37.5,
+      "nota": "Botella IPA: 46.0 und → 8.4 und",
+      "saldo_capa": 8.45
+    },
+    {
+      "id": "mov_0080",
+      "fecha": "2026-08-10 14:15:24",
+      "tipo": "SALIDA",
+      "origen": "transferencia",
+      "estilo": "HIDROMIEL",
+      "capa": "fermentador_litros",
+      "cantidad": -6.0,
+      "nota": "Fermentador HIDROMIEL: 316.0L → 310.0L",
+      "saldo_capa": 310.0
+    },
+    {
+      "id": "mov_0081",
+      "fecha": "2026-08-10 14:15:24",
       "tipo": "SALIDA",
       "origen": "transferencia",
       "estilo": "IRISH RED ALE",
       "capa": "fermentador_litros",
-      "cantidad": -340.0,
-      "nota": "Fermentador IRISH RED ALE: 340.0L → 0.0L",
+      "cantidad": -70.3,
+      "nota": "Fermentador IRISH RED ALE: 410.4L → 340.0L",
       "saldo_capa": 340.0
     },
     {
-      "id": "mov_0085",
-      "fecha": "2026-08-18 15:29:29",
+      "id": "mov_0082",
+      "fecha": "2026-08-10 14:15:24",
       "tipo": "ENTRADA",
       "origen": "embarrilado",
       "estilo": "IRISH RED ALE",
       "capa": "barril_litros",
-      "cantidad": 335.0,
-      "nota": "Barril IRISH RED ALE: 54.0L → 389.0L",
-      "saldo_capa": 389.0
+      "cantidad": 54.0,
+      "nota": "Barril IRISH RED ALE: 0.0L → 54.0L",
+      "saldo_capa": 54.0
     },
     {
-      "id": "mov_0086",
+      "id": "mov_0083",
       "fecha": "2026-08-18 15:29:29",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -949,7 +916,7 @@
       "saldo_capa": 125.0
     },
     {
-      "id": "mov_0087",
+      "id": "mov_0084",
       "fecha": "2026-08-18 15:29:29",
       "tipo": "ENTRADA",
       "origen": "embarrilado",
@@ -960,7 +927,7 @@
       "saldo_capa": 175.0
     },
     {
-      "id": "mov_0088",
+      "id": "mov_0085",
       "fecha": "2026-08-18 15:29:29",
       "tipo": "SALIDA",
       "origen": "venta",
@@ -971,7 +938,18 @@
       "saldo_capa": 72.0
     },
     {
-      "id": "mov_0089",
+      "id": "mov_0086",
+      "fecha": "2026-08-18 15:29:29",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "APA",
+      "capa": "barril_litros",
+      "cantidad": -22.0,
+      "nota": "Barril APA: 91.0L → 69.0L",
+      "saldo_capa": 69.0
+    },
+    {
+      "id": "mov_0087",
       "fecha": "2026-08-18 15:29:29",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -982,7 +960,7 @@
       "saldo_capa": 23.0
     },
     {
-      "id": "mov_0090",
+      "id": "mov_0088",
       "fecha": "2026-08-18 15:29:29",
       "tipo": "ENTRADA",
       "origen": "embarrilado",
@@ -993,40 +971,7 @@
       "saldo_capa": 87.0
     },
     {
-      "id": "mov_0091",
-      "fecha": "2026-08-18 15:29:29",
-      "tipo": "ENTRADA",
-      "origen": "produccion",
-      "estilo": "HIDROMIEL",
-      "capa": "fermentador_litros",
-      "cantidad": 6.0,
-      "nota": "Fermentador HIDROMIEL: 310.0L → 316.0L",
-      "saldo_capa": 316.0
-    },
-    {
-      "id": "mov_0092",
-      "fecha": "2026-08-18 15:29:29",
-      "tipo": "ENTRADA",
-      "origen": "produccion",
-      "estilo": "IPA",
-      "capa": "fermentador_litros",
-      "cantidad": 594.0,
-      "nota": "Fermentador IPA: 240.0L → 834.0L",
-      "saldo_capa": 834.0
-    },
-    {
-      "id": "mov_0093",
-      "fecha": "2026-08-18 15:29:29",
-      "tipo": "ENTRADA",
-      "origen": "embarrilado",
-      "estilo": "IPA",
-      "capa": "barril_litros",
-      "cantidad": 94.0,
-      "nota": "Barril IPA: 84.0L → 178.0L",
-      "saldo_capa": 178.0
-    },
-    {
-      "id": "mov_0094",
+      "id": "mov_0089",
       "fecha": "2026-08-18 15:29:29",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -1037,40 +982,62 @@
       "saldo_capa": 134.0
     },
     {
-      "id": "mov_0095",
-      "fecha": "2026-08-24 11:56:06",
-      "tipo": "ENTRADA",
-      "origen": "embarrilado",
-      "estilo": "APA",
-      "capa": "barril_litros",
-      "cantidad": 8.0,
-      "nota": "Barril APA: 69.0L → 77.0L",
-      "saldo_capa": 77.0
-    },
-    {
-      "id": "mov_0096",
-      "fecha": "2026-08-24 11:56:06",
+      "id": "mov_0090",
+      "fecha": "2026-08-18 15:29:29",
       "tipo": "ENTRADA",
       "origen": "produccion",
+      "estilo": "IPA",
+      "capa": "fermentador_litros",
+      "cantidad": 594.0,
+      "nota": "Fermentador IPA: 240.0L → 834.0L",
+      "saldo_capa": 834.0
+    },
+    {
+      "id": "mov_0091",
+      "fecha": "2026-08-18 15:29:29",
+      "tipo": "ENTRADA",
+      "origen": "embarrilado",
+      "estilo": "IPA",
+      "capa": "barril_litros",
+      "cantidad": 94.0,
+      "nota": "Barril IPA: 84.0L → 178.0L",
+      "saldo_capa": 178.0
+    },
+    {
+      "id": "mov_0092",
+      "fecha": "2026-08-18 15:29:29",
+      "tipo": "ENTRADA",
+      "origen": "produccion",
+      "estilo": "HIDROMIEL",
+      "capa": "fermentador_litros",
+      "cantidad": 6.0,
+      "nota": "Fermentador HIDROMIEL: 310.0L → 316.0L",
+      "saldo_capa": 316.0
+    },
+    {
+      "id": "mov_0093",
+      "fecha": "2026-08-18 15:29:29",
+      "tipo": "SALIDA",
+      "origen": "transferencia",
       "estilo": "IRISH RED ALE",
       "capa": "fermentador_litros",
-      "cantidad": 730.0,
-      "nota": "Fermentador IRISH RED ALE: 0.0L → 730.0L",
-      "saldo_capa": 730.0
+      "cantidad": -340.0,
+      "nota": "Fermentador IRISH RED ALE: 340.0L → 0.0L",
+      "saldo_capa": 340.0
     },
     {
-      "id": "mov_0097",
-      "fecha": "2026-08-24 11:56:06",
-      "tipo": "SALIDA",
-      "origen": "venta",
+      "id": "mov_0094",
+      "fecha": "2026-08-18 15:29:29",
+      "tipo": "ENTRADA",
+      "origen": "embarrilado",
       "estilo": "IRISH RED ALE",
       "capa": "barril_litros",
-      "cantidad": -232.0,
-      "nota": "Barril IRISH RED ALE: 389.0L → 157.0L",
-      "saldo_capa": 157.0
+      "cantidad": 335.0,
+      "nota": "Barril IRISH RED ALE: 54.0L → 389.0L",
+      "saldo_capa": 389.0
     },
     {
-      "id": "mov_0098",
+      "id": "mov_0095",
       "fecha": "2026-08-24 11:56:06",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -1081,7 +1048,7 @@
       "saldo_capa": 125.0
     },
     {
-      "id": "mov_0099",
+      "id": "mov_0096",
       "fecha": "2026-08-24 11:56:06",
       "tipo": "SALIDA",
       "origen": "venta",
@@ -1092,7 +1059,18 @@
       "saldo_capa": 90.0
     },
     {
-      "id": "mov_0100",
+      "id": "mov_0097",
+      "fecha": "2026-08-24 11:56:06",
+      "tipo": "ENTRADA",
+      "origen": "embarrilado",
+      "estilo": "APA",
+      "capa": "barril_litros",
+      "cantidad": 8.0,
+      "nota": "Barril APA: 69.0L → 77.0L",
+      "saldo_capa": 77.0
+    },
+    {
+      "id": "mov_0098",
       "fecha": "2026-08-24 11:56:06",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -1103,7 +1081,7 @@
       "saldo_capa": 23.0
     },
     {
-      "id": "mov_0101",
+      "id": "mov_0099",
       "fecha": "2026-08-24 11:56:06",
       "tipo": "SALIDA",
       "origen": "venta",
@@ -1114,40 +1092,7 @@
       "saldo_capa": 55.0
     },
     {
-      "id": "mov_0102",
-      "fecha": "2026-08-24 11:56:06",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "IPA",
-      "capa": "fermentador_litros",
-      "cantidad": -234.0,
-      "nota": "Fermentador IPA: 834.0L → 600.0L",
-      "saldo_capa": 600.0
-    },
-    {
-      "id": "mov_0103",
-      "fecha": "2026-08-24 11:56:06",
-      "tipo": "ENTRADA",
-      "origen": "embarrilado",
-      "estilo": "IPA",
-      "capa": "barril_litros",
-      "cantidad": 21.0,
-      "nota": "Barril IPA: 178.0L → 199.0L",
-      "saldo_capa": 199.0
-    },
-    {
-      "id": "mov_0104",
-      "fecha": "2026-08-24 11:56:06",
-      "tipo": "ENTRADA",
-      "origen": "embotellado",
-      "estilo": "IPA",
-      "capa": "botella_und",
-      "cantidad": 56.5,
-      "nota": "Botella IPA: 8.4 und → 65.0 und",
-      "saldo_capa": 65.0
-    },
-    {
-      "id": "mov_0105",
+      "id": "mov_0100",
       "fecha": "2026-08-24 11:56:06",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -1158,40 +1103,62 @@
       "saldo_capa": 30.0
     },
     {
-      "id": "mov_0106",
-      "fecha": "2026-09-02 11:31:17",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "APA",
-      "capa": "barril_litros",
-      "cantidad": -61.0,
-      "nota": "Barril APA: 77.0L → 16.0L",
-      "saldo_capa": 16.0
-    },
-    {
-      "id": "mov_0107",
-      "fecha": "2026-09-02 11:31:17",
+      "id": "mov_0101",
+      "fecha": "2026-08-24 11:56:06",
       "tipo": "SALIDA",
       "origen": "transferencia",
-      "estilo": "IRISH RED ALE",
+      "estilo": "IPA",
       "capa": "fermentador_litros",
-      "cantidad": -55.0,
-      "nota": "Fermentador IRISH RED ALE: 730.0L → 675.0L",
-      "saldo_capa": 675.0
+      "cantidad": -234.0,
+      "nota": "Fermentador IPA: 834.0L → 600.0L",
+      "saldo_capa": 600.0
     },
     {
-      "id": "mov_0108",
-      "fecha": "2026-09-02 11:31:17",
+      "id": "mov_0102",
+      "fecha": "2026-08-24 11:56:06",
+      "tipo": "ENTRADA",
+      "origen": "embarrilado",
+      "estilo": "IPA",
+      "capa": "barril_litros",
+      "cantidad": 21.0,
+      "nota": "Barril IPA: 178.0L → 199.0L",
+      "saldo_capa": 199.0
+    },
+    {
+      "id": "mov_0103",
+      "fecha": "2026-08-24 11:56:06",
+      "tipo": "ENTRADA",
+      "origen": "embotellado",
+      "estilo": "IPA",
+      "capa": "botella_und",
+      "cantidad": 56.5,
+      "nota": "Botella IPA: 8.4 und → 65.0 und",
+      "saldo_capa": 65.0
+    },
+    {
+      "id": "mov_0104",
+      "fecha": "2026-08-24 11:56:06",
+      "tipo": "ENTRADA",
+      "origen": "produccion",
+      "estilo": "IRISH RED ALE",
+      "capa": "fermentador_litros",
+      "cantidad": 730.0,
+      "nota": "Fermentador IRISH RED ALE: 0.0L → 730.0L",
+      "saldo_capa": 730.0
+    },
+    {
+      "id": "mov_0105",
+      "fecha": "2026-08-24 11:56:06",
       "tipo": "SALIDA",
       "origen": "venta",
       "estilo": "IRISH RED ALE",
       "capa": "barril_litros",
-      "cantidad": -7.0,
-      "nota": "Barril IRISH RED ALE: 157.0L → 150.0L",
-      "saldo_capa": 150.0
+      "cantidad": -232.0,
+      "nota": "Barril IRISH RED ALE: 389.0L → 157.0L",
+      "saldo_capa": 157.0
     },
     {
-      "id": "mov_0109",
+      "id": "mov_0106",
       "fecha": "2026-09-02 11:31:17",
       "tipo": "ENTRADA",
       "origen": "produccion",
@@ -1202,7 +1169,7 @@
       "saldo_capa": 690.0
     },
     {
-      "id": "mov_0110",
+      "id": "mov_0107",
       "fecha": "2026-09-02 11:31:17",
       "tipo": "ENTRADA",
       "origen": "embotellado",
@@ -1213,7 +1180,18 @@
       "saldo_capa": 162.0
     },
     {
-      "id": "mov_0111",
+      "id": "mov_0108",
+      "fecha": "2026-09-02 11:31:17",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "APA",
+      "capa": "barril_litros",
+      "cantidad": -61.0,
+      "nota": "Barril APA: 77.0L → 16.0L",
+      "saldo_capa": 16.0
+    },
+    {
+      "id": "mov_0109",
       "fecha": "2026-09-02 11:31:17",
       "tipo": "ENTRADA",
       "origen": "produccion",
@@ -1224,7 +1202,7 @@
       "saldo_capa": 340.0
     },
     {
-      "id": "mov_0112",
+      "id": "mov_0110",
       "fecha": "2026-09-02 11:31:17",
       "tipo": "SALIDA",
       "origen": "venta",
@@ -1235,40 +1213,7 @@
       "saldo_capa": 36.0
     },
     {
-      "id": "mov_0113",
-      "fecha": "2026-09-02 11:31:17",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "HIDROMIEL",
-      "capa": "fermentador_litros",
-      "cantidad": -1.0,
-      "nota": "Fermentador HIDROMIEL: 316.0L → 315.0L",
-      "saldo_capa": 315.0
-    },
-    {
-      "id": "mov_0114",
-      "fecha": "2026-09-02 11:31:17",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "IPA",
-      "capa": "fermentador_litros",
-      "cantidad": -227.0,
-      "nota": "Fermentador IPA: 600.0L → 373.0L",
-      "saldo_capa": 373.0
-    },
-    {
-      "id": "mov_0115",
-      "fecha": "2026-09-02 11:31:17",
-      "tipo": "ENTRADA",
-      "origen": "embarrilado",
-      "estilo": "IPA",
-      "capa": "barril_litros",
-      "cantidad": 41.0,
-      "nota": "Barril IPA: 199.0L → 240.0L",
-      "saldo_capa": 240.0
-    },
-    {
-      "id": "mov_0116",
+      "id": "mov_0111",
       "fecha": "2026-09-02 11:31:17",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -1279,62 +1224,62 @@
       "saldo_capa": 30.0
     },
     {
-      "id": "mov_0117",
-      "fecha": "2026-09-07 12:06:44",
+      "id": "mov_0112",
+      "fecha": "2026-09-02 11:31:17",
       "tipo": "SALIDA",
       "origen": "transferencia",
-      "estilo": "STOUT",
+      "estilo": "IPA",
       "capa": "fermentador_litros",
-      "cantidad": -3.0,
-      "nota": "Fermentador STOUT: 340.0L → 337.0L",
-      "saldo_capa": 337.0
+      "cantidad": -227.0,
+      "nota": "Fermentador IPA: 600.0L → 373.0L",
+      "saldo_capa": 373.0
     },
     {
-      "id": "mov_0118",
-      "fecha": "2026-09-07 12:06:44",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "STOUT",
-      "capa": "barril_litros",
-      "cantidad": -18.0,
-      "nota": "Barril STOUT: 36.0L → 18.0L",
-      "saldo_capa": 18.0
-    },
-    {
-      "id": "mov_0119",
-      "fecha": "2026-09-07 12:06:44",
+      "id": "mov_0113",
+      "fecha": "2026-09-02 11:31:17",
       "tipo": "ENTRADA",
-      "origen": "produccion",
-      "estilo": "APA",
-      "capa": "fermentador_litros",
-      "cantidad": 320.0,
-      "nota": "Fermentador APA: 0.0L → 320.0L",
-      "saldo_capa": 320.0
-    },
-    {
-      "id": "mov_0120",
-      "fecha": "2026-09-07 12:06:44",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "APA",
+      "origen": "embarrilado",
+      "estilo": "IPA",
       "capa": "barril_litros",
-      "cantidad": -1.0,
-      "nota": "Barril APA: 16.0L → 15.0L",
-      "saldo_capa": 15.0
+      "cantidad": 41.0,
+      "nota": "Barril IPA: 199.0L → 240.0L",
+      "saldo_capa": 240.0
     },
     {
-      "id": "mov_0121",
-      "fecha": "2026-09-07 12:06:44",
-      "tipo": "ENTRADA",
-      "origen": "produccion",
+      "id": "mov_0114",
+      "fecha": "2026-09-02 11:31:17",
+      "tipo": "SALIDA",
+      "origen": "transferencia",
       "estilo": "HIDROMIEL",
       "capa": "fermentador_litros",
-      "cantidad": 1.0,
-      "nota": "Fermentador HIDROMIEL: 315.0L → 316.0L",
-      "saldo_capa": 316.0
+      "cantidad": -1.0,
+      "nota": "Fermentador HIDROMIEL: 316.0L → 315.0L",
+      "saldo_capa": 315.0
     },
     {
-      "id": "mov_0122",
+      "id": "mov_0115",
+      "fecha": "2026-09-02 11:31:17",
+      "tipo": "SALIDA",
+      "origen": "transferencia",
+      "estilo": "IRISH RED ALE",
+      "capa": "fermentador_litros",
+      "cantidad": -55.0,
+      "nota": "Fermentador IRISH RED ALE: 730.0L → 675.0L",
+      "saldo_capa": 675.0
+    },
+    {
+      "id": "mov_0116",
+      "fecha": "2026-09-02 11:31:17",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "IRISH RED ALE",
+      "capa": "barril_litros",
+      "cantidad": -7.0,
+      "nota": "Barril IRISH RED ALE: 157.0L → 150.0L",
+      "saldo_capa": 150.0
+    },
+    {
+      "id": "mov_0117",
       "fecha": "2026-09-07 12:06:44",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -1345,7 +1290,7 @@
       "saldo_capa": 350.0
     },
     {
-      "id": "mov_0123",
+      "id": "mov_0118",
       "fecha": "2026-09-07 12:06:44",
       "tipo": "SALIDA",
       "origen": "venta",
@@ -1356,29 +1301,18 @@
       "saldo_capa": 96.0
     },
     {
-      "id": "mov_0124",
+      "id": "mov_0119",
       "fecha": "2026-09-07 12:06:44",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "IRISH RED ALE",
+      "tipo": "ENTRADA",
+      "origen": "produccion",
+      "estilo": "HIDROMIEL",
       "capa": "fermentador_litros",
-      "cantidad": -20.0,
-      "nota": "Fermentador IRISH RED ALE: 675.0L → 655.0L",
-      "saldo_capa": 655.0
+      "cantidad": 1.0,
+      "nota": "Fermentador HIDROMIEL: 315.0L → 316.0L",
+      "saldo_capa": 316.0
     },
     {
-      "id": "mov_0125",
-      "fecha": "2026-09-07 12:06:44",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "IRISH RED ALE",
-      "capa": "barril_litros",
-      "cantidad": -30.0,
-      "nota": "Barril IRISH RED ALE: 150.0L → 120.0L",
-      "saldo_capa": 120.0
-    },
-    {
-      "id": "mov_0126",
+      "id": "mov_0120",
       "fecha": "2026-09-07 12:06:44",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -1389,7 +1323,7 @@
       "saldo_capa": 683.0
     },
     {
-      "id": "mov_0127",
+      "id": "mov_0121",
       "fecha": "2026-09-07 12:06:44",
       "tipo": "SALIDA",
       "origen": "venta",
@@ -1400,7 +1334,7 @@
       "saldo_capa": 28.0
     },
     {
-      "id": "mov_0128",
+      "id": "mov_0122",
       "fecha": "2026-09-07 12:06:44",
       "tipo": "SALIDA",
       "origen": "venta",
@@ -1411,29 +1345,73 @@
       "saldo_capa": 82.0
     },
     {
-      "id": "mov_0129",
-      "fecha": "2026-09-07 14:33:53",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "STOUT",
-      "capa": "barril_litros",
-      "cantidad": -5.0,
-      "nota": "Barril STOUT: 18.0L → 13.0L",
-      "saldo_capa": 13.0
+      "id": "mov_0123",
+      "fecha": "2026-09-07 12:06:44",
+      "tipo": "ENTRADA",
+      "origen": "produccion",
+      "estilo": "APA",
+      "capa": "fermentador_litros",
+      "cantidad": 320.0,
+      "nota": "Fermentador APA: 0.0L → 320.0L",
+      "saldo_capa": 320.0
     },
     {
-      "id": "mov_0130",
-      "fecha": "2026-09-07 14:33:53",
+      "id": "mov_0124",
+      "fecha": "2026-09-07 12:06:44",
       "tipo": "SALIDA",
       "origen": "venta",
       "estilo": "APA",
       "capa": "barril_litros",
-      "cantidad": -15.0,
-      "nota": "Barril APA: 15.0L → 0.0L",
-      "saldo_capa": 0.0
+      "cantidad": -1.0,
+      "nota": "Barril APA: 16.0L → 15.0L",
+      "saldo_capa": 15.0
     },
     {
-      "id": "mov_0131",
+      "id": "mov_0125",
+      "fecha": "2026-09-07 12:06:44",
+      "tipo": "SALIDA",
+      "origen": "transferencia",
+      "estilo": "IRISH RED ALE",
+      "capa": "fermentador_litros",
+      "cantidad": -20.0,
+      "nota": "Fermentador IRISH RED ALE: 675.0L → 655.0L",
+      "saldo_capa": 655.0
+    },
+    {
+      "id": "mov_0126",
+      "fecha": "2026-09-07 12:06:44",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "IRISH RED ALE",
+      "capa": "barril_litros",
+      "cantidad": -30.0,
+      "nota": "Barril IRISH RED ALE: 150.0L → 120.0L",
+      "saldo_capa": 120.0
+    },
+    {
+      "id": "mov_0127",
+      "fecha": "2026-09-07 12:06:44",
+      "tipo": "SALIDA",
+      "origen": "transferencia",
+      "estilo": "STOUT",
+      "capa": "fermentador_litros",
+      "cantidad": -3.0,
+      "nota": "Fermentador STOUT: 340.0L → 337.0L",
+      "saldo_capa": 337.0
+    },
+    {
+      "id": "mov_0128",
+      "fecha": "2026-09-07 12:06:44",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "STOUT",
+      "capa": "barril_litros",
+      "cantidad": -18.0,
+      "nota": "Barril STOUT: 36.0L → 18.0L",
+      "saldo_capa": 18.0
+    },
+    {
+      "id": "mov_0129",
       "fecha": "2026-09-07 14:33:53",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -1444,7 +1422,7 @@
       "saldo_capa": 330.0
     },
     {
-      "id": "mov_0132",
+      "id": "mov_0130",
       "fecha": "2026-09-07 14:33:53",
       "tipo": "ENTRADA",
       "origen": "embarrilado",
@@ -1453,6 +1431,28 @@
       "cantidad": 20.0,
       "nota": "Barril IPA: 96.0L → 116.0L",
       "saldo_capa": 116.0
+    },
+    {
+      "id": "mov_0131",
+      "fecha": "2026-09-07 14:33:53",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "APA",
+      "capa": "barril_litros",
+      "cantidad": -15.0,
+      "nota": "Barril APA: 15.0L → 0.0L",
+      "saldo_capa": 0.0
+    },
+    {
+      "id": "mov_0132",
+      "fecha": "2026-09-07 14:33:53",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "STOUT",
+      "capa": "barril_litros",
+      "cantidad": -5.0,
+      "nota": "Barril STOUT: 18.0L → 13.0L",
+      "saldo_capa": 13.0
     },
     {
       "id": "mov_0133",
@@ -1468,28 +1468,6 @@
     {
       "id": "mov_0134",
       "fecha": "2026-10-06 11:39:43",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "STOUT",
-      "capa": "fermentador_litros",
-      "cantidad": -25.0,
-      "nota": "Fermentador STOUT: 80.0L → 55.0L",
-      "saldo_capa": 55.0
-    },
-    {
-      "id": "mov_0135",
-      "fecha": "2026-10-06 11:39:43",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "APA",
-      "capa": "fermentador_litros",
-      "cantidad": -130.0,
-      "nota": "Fermentador APA: 320.0L → 190.0L",
-      "saldo_capa": 190.0
-    },
-    {
-      "id": "mov_0136",
-      "fecha": "2026-10-06 11:39:43",
       "tipo": "ENTRADA",
       "origen": "produccion",
       "estilo": "IPA",
@@ -1499,29 +1477,7 @@
       "saldo_capa": 580.0
     },
     {
-      "id": "mov_0137",
-      "fecha": "2026-10-06 11:39:43",
-      "tipo": "ENTRADA",
-      "origen": "produccion",
-      "estilo": "IRISH RED ALE",
-      "capa": "fermentador_litros",
-      "cantidad": 81.0,
-      "nota": "Fermentador IRISH RED ALE: 655.0L → 736.0L",
-      "saldo_capa": 736.0
-    },
-    {
-      "id": "mov_0138",
-      "fecha": "2026-10-06 11:39:43",
-      "tipo": "ENTRADA",
-      "origen": "embarrilado",
-      "estilo": "IRISH RED ALE",
-      "capa": "barril_litros",
-      "cantidad": 60.0,
-      "nota": "Barril IRISH RED ALE: 120.0L → 180.0L",
-      "saldo_capa": 180.0
-    },
-    {
-      "id": "mov_0139",
+      "id": "mov_0135",
       "fecha": "2026-10-06 11:39:43",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -1532,7 +1488,7 @@
       "saldo_capa": 343.0
     },
     {
-      "id": "mov_0140",
+      "id": "mov_0136",
       "fecha": "2026-10-06 11:39:43",
       "tipo": "SALIDA",
       "origen": "venta",
@@ -1543,51 +1499,51 @@
       "saldo_capa": 14.0
     },
     {
-      "id": "mov_0141",
-      "fecha": "2026-10-14 09:59:57",
-      "tipo": "ENTRADA",
-      "origen": "produccion",
-      "estilo": "STOUT",
-      "capa": "fermentador_litros",
-      "cantidad": 305.0,
-      "nota": "Fermentador STOUT: 55.0L → 360.0L",
-      "saldo_capa": 360.0
-    },
-    {
-      "id": "mov_0142",
-      "fecha": "2026-10-14 09:59:57",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "STOUT",
-      "capa": "barril_litros",
-      "cantidad": -13.0,
-      "nota": "Barril STOUT: 13.0L → 0.0L",
-      "saldo_capa": 0.0
-    },
-    {
-      "id": "mov_0143",
-      "fecha": "2026-10-14 09:59:57",
+      "id": "mov_0137",
+      "fecha": "2026-10-06 11:39:43",
       "tipo": "SALIDA",
       "origen": "transferencia",
       "estilo": "APA",
       "capa": "fermentador_litros",
-      "cantidad": -90.0,
-      "nota": "Fermentador APA: 190.0L → 100.0L",
-      "saldo_capa": 100.0
+      "cantidad": -130.0,
+      "nota": "Fermentador APA: 320.0L → 190.0L",
+      "saldo_capa": 190.0
     },
     {
-      "id": "mov_0144",
-      "fecha": "2026-10-14 09:59:57",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "HIDROMIEL",
+      "id": "mov_0138",
+      "fecha": "2026-10-06 11:39:43",
+      "tipo": "ENTRADA",
+      "origen": "produccion",
+      "estilo": "IRISH RED ALE",
+      "capa": "fermentador_litros",
+      "cantidad": 81.0,
+      "nota": "Fermentador IRISH RED ALE: 655.0L → 736.0L",
+      "saldo_capa": 736.0
+    },
+    {
+      "id": "mov_0139",
+      "fecha": "2026-10-06 11:39:43",
+      "tipo": "ENTRADA",
+      "origen": "embarrilado",
+      "estilo": "IRISH RED ALE",
       "capa": "barril_litros",
-      "cantidad": -25.0,
-      "nota": "Barril HIDROMIEL: 25.0L → 0.0L",
-      "saldo_capa": 0.0
+      "cantidad": 60.0,
+      "nota": "Barril IRISH RED ALE: 120.0L → 180.0L",
+      "saldo_capa": 180.0
     },
     {
-      "id": "mov_0145",
+      "id": "mov_0140",
+      "fecha": "2026-10-06 11:39:43",
+      "tipo": "SALIDA",
+      "origen": "transferencia",
+      "estilo": "STOUT",
+      "capa": "fermentador_litros",
+      "cantidad": -25.0,
+      "nota": "Fermentador STOUT: 80.0L → 55.0L",
+      "saldo_capa": 55.0
+    },
+    {
+      "id": "mov_0141",
       "fecha": "2026-10-14 09:59:57",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -1598,7 +1554,7 @@
       "saldo_capa": 250.0
     },
     {
-      "id": "mov_0146",
+      "id": "mov_0142",
       "fecha": "2026-10-14 09:59:57",
       "tipo": "SALIDA",
       "origen": "venta",
@@ -1609,29 +1565,18 @@
       "saldo_capa": 0.0
     },
     {
-      "id": "mov_0147",
-      "fecha": "2026-10-14 09:59:57",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "IRISH RED ALE",
-      "capa": "fermentador_litros",
-      "cantidad": -85.0,
-      "nota": "Fermentador IRISH RED ALE: 736.0L → 651.0L",
-      "saldo_capa": 651.0
-    },
-    {
-      "id": "mov_0148",
+      "id": "mov_0143",
       "fecha": "2026-10-14 09:59:57",
       "tipo": "SALIDA",
       "origen": "venta",
-      "estilo": "IRISH RED ALE",
+      "estilo": "HIDROMIEL",
       "capa": "barril_litros",
-      "cantidad": -180.0,
-      "nota": "Barril IRISH RED ALE: 180.0L → 0.0L",
+      "cantidad": -25.0,
+      "nota": "Barril HIDROMIEL: 25.0L → 0.0L",
       "saldo_capa": 0.0
     },
     {
-      "id": "mov_0149",
+      "id": "mov_0144",
       "fecha": "2026-10-14 09:59:57",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -1642,7 +1587,7 @@
       "saldo_capa": 233.0
     },
     {
-      "id": "mov_0150",
+      "id": "mov_0145",
       "fecha": "2026-10-14 09:59:57",
       "tipo": "SALIDA",
       "origen": "venta",
@@ -1653,7 +1598,7 @@
       "saldo_capa": 0.0
     },
     {
-      "id": "mov_0151",
+      "id": "mov_0146",
       "fecha": "2026-10-14 09:59:57",
       "tipo": "ENTRADA",
       "origen": "embotellado",
@@ -1664,51 +1609,62 @@
       "saldo_capa": 53.0
     },
     {
-      "id": "mov_0152",
-      "fecha": "2026-10-19 14:50:12",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "STOUT",
-      "capa": "fermentador_litros",
-      "cantidad": -10.0,
-      "nota": "Fermentador STOUT: 360.0L → 350.0L",
-      "saldo_capa": 350.0
-    },
-    {
-      "id": "mov_0153",
-      "fecha": "2026-10-19 14:50:12",
+      "id": "mov_0147",
+      "fecha": "2026-10-14 09:59:57",
       "tipo": "SALIDA",
       "origen": "transferencia",
       "estilo": "APA",
       "capa": "fermentador_litros",
-      "cantidad": -30.0,
-      "nota": "Fermentador APA: 100.0L → 70.0L",
-      "saldo_capa": 70.0
+      "cantidad": -90.0,
+      "nota": "Fermentador APA: 190.0L → 100.0L",
+      "saldo_capa": 100.0
     },
     {
-      "id": "mov_0154",
-      "fecha": "2026-10-19 14:50:12",
+      "id": "mov_0148",
+      "fecha": "2026-10-14 09:59:57",
       "tipo": "SALIDA",
       "origen": "transferencia",
-      "estilo": "HIDROMIEL",
+      "estilo": "IRISH RED ALE",
       "capa": "fermentador_litros",
-      "cantidad": -50.0,
-      "nota": "Fermentador HIDROMIEL: 316.0L → 266.0L",
-      "saldo_capa": 266.0
+      "cantidad": -85.0,
+      "nota": "Fermentador IRISH RED ALE: 736.0L → 651.0L",
+      "saldo_capa": 651.0
     },
     {
-      "id": "mov_0155",
-      "fecha": "2026-10-19 14:50:12",
-      "tipo": "ENTRADA",
-      "origen": "embarrilado",
-      "estilo": "HIDROMIEL",
+      "id": "mov_0149",
+      "fecha": "2026-10-14 09:59:57",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "IRISH RED ALE",
       "capa": "barril_litros",
-      "cantidad": 30.0,
-      "nota": "Barril HIDROMIEL: 0.0L → 30.0L",
-      "saldo_capa": 30.0
+      "cantidad": -180.0,
+      "nota": "Barril IRISH RED ALE: 180.0L → 0.0L",
+      "saldo_capa": 0.0
     },
     {
-      "id": "mov_0156",
+      "id": "mov_0150",
+      "fecha": "2026-10-14 09:59:57",
+      "tipo": "ENTRADA",
+      "origen": "produccion",
+      "estilo": "STOUT",
+      "capa": "fermentador_litros",
+      "cantidad": 305.0,
+      "nota": "Fermentador STOUT: 55.0L → 360.0L",
+      "saldo_capa": 360.0
+    },
+    {
+      "id": "mov_0151",
+      "fecha": "2026-10-14 09:59:57",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "STOUT",
+      "capa": "barril_litros",
+      "cantidad": -13.0,
+      "nota": "Barril STOUT: 13.0L → 0.0L",
+      "saldo_capa": 0.0
+    },
+    {
+      "id": "mov_0152",
       "fecha": "2026-10-19 14:50:12",
       "tipo": "ENTRADA",
       "origen": "produccion",
@@ -1719,7 +1675,7 @@
       "saldo_capa": 700.0
     },
     {
-      "id": "mov_0157",
+      "id": "mov_0153",
       "fecha": "2026-10-19 14:50:12",
       "tipo": "ENTRADA",
       "origen": "embarrilado",
@@ -1730,7 +1686,7 @@
       "saldo_capa": 140.0
     },
     {
-      "id": "mov_0158",
+      "id": "mov_0154",
       "fecha": "2026-10-19 14:50:12",
       "tipo": "SALIDA",
       "origen": "venta",
@@ -1741,29 +1697,29 @@
       "saldo_capa": 48.0
     },
     {
-      "id": "mov_0159",
+      "id": "mov_0155",
       "fecha": "2026-10-19 14:50:12",
       "tipo": "SALIDA",
       "origen": "transferencia",
-      "estilo": "IRISH RED ALE",
+      "estilo": "HIDROMIEL",
       "capa": "fermentador_litros",
-      "cantidad": -30.0,
-      "nota": "Fermentador IRISH RED ALE: 651.0L → 621.0L",
-      "saldo_capa": 621.0
+      "cantidad": -50.0,
+      "nota": "Fermentador HIDROMIEL: 316.0L → 266.0L",
+      "saldo_capa": 266.0
     },
     {
-      "id": "mov_0160",
+      "id": "mov_0156",
       "fecha": "2026-10-19 14:50:12",
       "tipo": "ENTRADA",
       "origen": "embarrilado",
-      "estilo": "IRISH RED ALE",
+      "estilo": "HIDROMIEL",
       "capa": "barril_litros",
-      "cantidad": 20.0,
-      "nota": "Barril IRISH RED ALE: 0.0L → 20.0L",
-      "saldo_capa": 20.0
+      "cantidad": 30.0,
+      "nota": "Barril HIDROMIEL: 0.0L → 30.0L",
+      "saldo_capa": 30.0
     },
     {
-      "id": "mov_0161",
+      "id": "mov_0157",
       "fecha": "2026-10-19 14:50:12",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -1774,7 +1730,7 @@
       "saldo_capa": 180.0
     },
     {
-      "id": "mov_0162",
+      "id": "mov_0158",
       "fecha": "2026-10-19 14:50:12",
       "tipo": "ENTRADA",
       "origen": "embarrilado",
@@ -1785,73 +1741,51 @@
       "saldo_capa": 20.0
     },
     {
+      "id": "mov_0159",
+      "fecha": "2026-10-19 14:50:12",
+      "tipo": "SALIDA",
+      "origen": "transferencia",
+      "estilo": "APA",
+      "capa": "fermentador_litros",
+      "cantidad": -30.0,
+      "nota": "Fermentador APA: 100.0L → 70.0L",
+      "saldo_capa": 70.0
+    },
+    {
+      "id": "mov_0160",
+      "fecha": "2026-10-19 14:50:12",
+      "tipo": "SALIDA",
+      "origen": "transferencia",
+      "estilo": "IRISH RED ALE",
+      "capa": "fermentador_litros",
+      "cantidad": -30.0,
+      "nota": "Fermentador IRISH RED ALE: 651.0L → 621.0L",
+      "saldo_capa": 621.0
+    },
+    {
+      "id": "mov_0161",
+      "fecha": "2026-10-19 14:50:12",
+      "tipo": "ENTRADA",
+      "origen": "embarrilado",
+      "estilo": "IRISH RED ALE",
+      "capa": "barril_litros",
+      "cantidad": 20.0,
+      "nota": "Barril IRISH RED ALE: 0.0L → 20.0L",
+      "saldo_capa": 20.0
+    },
+    {
+      "id": "mov_0162",
+      "fecha": "2026-10-19 14:50:12",
+      "tipo": "SALIDA",
+      "origen": "transferencia",
+      "estilo": "STOUT",
+      "capa": "fermentador_litros",
+      "cantidad": -10.0,
+      "nota": "Fermentador STOUT: 360.0L → 350.0L",
+      "saldo_capa": 350.0
+    },
+    {
       "id": "mov_0163",
-      "fecha": "2026-10-26 11:55:27",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "STOUT",
-      "capa": "fermentador_litros",
-      "cantidad": -90.0,
-      "nota": "Fermentador STOUT: 350.0L → 260.0L",
-      "saldo_capa": 260.0
-    },
-    {
-      "id": "mov_0164",
-      "fecha": "2026-10-26 11:55:27",
-      "tipo": "ENTRADA",
-      "origen": "embarrilado",
-      "estilo": "STOUT",
-      "capa": "barril_litros",
-      "cantidad": 25.0,
-      "nota": "Barril STOUT: 0.0L → 25.0L",
-      "saldo_capa": 25.0
-    },
-    {
-      "id": "mov_0165",
-      "fecha": "2026-10-26 11:55:27",
-      "tipo": "ENTRADA",
-      "origen": "produccion",
-      "estilo": "APA",
-      "capa": "fermentador_litros",
-      "cantidad": 250.0,
-      "nota": "Fermentador APA: 70.0L → 320.0L",
-      "saldo_capa": 320.0
-    },
-    {
-      "id": "mov_0166",
-      "fecha": "2026-10-26 11:55:27",
-      "tipo": "ENTRADA",
-      "origen": "embarrilado",
-      "estilo": "APA",
-      "capa": "barril_litros",
-      "cantidad": 120.0,
-      "nota": "Barril APA: 0.0L → 120.0L",
-      "saldo_capa": 120.0
-    },
-    {
-      "id": "mov_0167",
-      "fecha": "2026-10-26 11:55:27",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "HIDROMIEL",
-      "capa": "fermentador_litros",
-      "cantidad": -74.0,
-      "nota": "Fermentador HIDROMIEL: 266.0L → 192.0L",
-      "saldo_capa": 192.0
-    },
-    {
-      "id": "mov_0168",
-      "fecha": "2026-10-26 11:55:27",
-      "tipo": "ENTRADA",
-      "origen": "embarrilado",
-      "estilo": "HIDROMIEL",
-      "capa": "barril_litros",
-      "cantidad": 16.0,
-      "nota": "Barril HIDROMIEL: 30.0L → 46.0L",
-      "saldo_capa": 46.0
-    },
-    {
-      "id": "mov_0169",
       "fecha": "2026-10-26 11:55:27",
       "tipo": "SALIDA",
       "origen": "venta",
@@ -1862,7 +1796,7 @@
       "saldo_capa": 18.6
     },
     {
-      "id": "mov_0170",
+      "id": "mov_0164",
       "fecha": "2026-10-26 11:55:27",
       "tipo": "ENTRADA",
       "origen": "embotellado",
@@ -1871,6 +1805,72 @@
       "cantidad": 103.0,
       "nota": "Botella IPA: 48.0 und → 151.0 und",
       "saldo_capa": 151.0
+    },
+    {
+      "id": "mov_0165",
+      "fecha": "2026-10-26 11:55:27",
+      "tipo": "SALIDA",
+      "origen": "transferencia",
+      "estilo": "HIDROMIEL",
+      "capa": "fermentador_litros",
+      "cantidad": -74.0,
+      "nota": "Fermentador HIDROMIEL: 266.0L → 192.0L",
+      "saldo_capa": 192.0
+    },
+    {
+      "id": "mov_0166",
+      "fecha": "2026-10-26 11:55:27",
+      "tipo": "ENTRADA",
+      "origen": "embarrilado",
+      "estilo": "HIDROMIEL",
+      "capa": "barril_litros",
+      "cantidad": 16.0,
+      "nota": "Barril HIDROMIEL: 30.0L → 46.0L",
+      "saldo_capa": 46.0
+    },
+    {
+      "id": "mov_0167",
+      "fecha": "2026-10-26 11:55:27",
+      "tipo": "SALIDA",
+      "origen": "transferencia",
+      "estilo": "GOLDEN ALE",
+      "capa": "fermentador_litros",
+      "cantidad": -180.0,
+      "nota": "Fermentador GOLDEN ALE: 180.0L → 0.0L",
+      "saldo_capa": 180.0
+    },
+    {
+      "id": "mov_0168",
+      "fecha": "2026-10-26 11:55:27",
+      "tipo": "ENTRADA",
+      "origen": "embarrilado",
+      "estilo": "GOLDEN ALE",
+      "capa": "barril_litros",
+      "cantidad": 164.0,
+      "nota": "Barril GOLDEN ALE: 20.0L → 184.0L",
+      "saldo_capa": 184.0
+    },
+    {
+      "id": "mov_0169",
+      "fecha": "2026-10-26 11:55:27",
+      "tipo": "ENTRADA",
+      "origen": "produccion",
+      "estilo": "APA",
+      "capa": "fermentador_litros",
+      "cantidad": 250.0,
+      "nota": "Fermentador APA: 70.0L → 320.0L",
+      "saldo_capa": 320.0
+    },
+    {
+      "id": "mov_0170",
+      "fecha": "2026-10-26 11:55:27",
+      "tipo": "ENTRADA",
+      "origen": "embarrilado",
+      "estilo": "APA",
+      "capa": "barril_litros",
+      "cantidad": 120.0,
+      "nota": "Barril APA: 0.0L → 120.0L",
+      "saldo_capa": 120.0
     },
     {
       "id": "mov_0171",
@@ -1899,69 +1899,25 @@
       "fecha": "2026-10-26 11:55:27",
       "tipo": "SALIDA",
       "origen": "transferencia",
-      "estilo": "GOLDEN ALE",
+      "estilo": "STOUT",
       "capa": "fermentador_litros",
-      "cantidad": -180.0,
-      "nota": "Fermentador GOLDEN ALE: 180.0L → 0.0L",
-      "saldo_capa": 180.0
+      "cantidad": -90.0,
+      "nota": "Fermentador STOUT: 350.0L → 260.0L",
+      "saldo_capa": 260.0
     },
     {
       "id": "mov_0174",
       "fecha": "2026-10-26 11:55:27",
       "tipo": "ENTRADA",
       "origen": "embarrilado",
-      "estilo": "GOLDEN ALE",
+      "estilo": "STOUT",
       "capa": "barril_litros",
-      "cantidad": 164.0,
-      "nota": "Barril GOLDEN ALE: 20.0L → 184.0L",
-      "saldo_capa": 184.0
+      "cantidad": 25.0,
+      "nota": "Barril STOUT: 0.0L → 25.0L",
+      "saldo_capa": 25.0
     },
     {
       "id": "mov_0175",
-      "fecha": "2026-11-03 14:25:33",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "STOUT",
-      "capa": "fermentador_litros",
-      "cantidad": -65.0,
-      "nota": "Fermentador STOUT: 260.0L → 195.0L",
-      "saldo_capa": 195.0
-    },
-    {
-      "id": "mov_0176",
-      "fecha": "2026-11-03 14:25:33",
-      "tipo": "ENTRADA",
-      "origen": "embarrilado",
-      "estilo": "STOUT",
-      "capa": "barril_litros",
-      "cantidad": 51.0,
-      "nota": "Barril STOUT: 25.0L → 76.0L",
-      "saldo_capa": 76.0
-    },
-    {
-      "id": "mov_0177",
-      "fecha": "2026-11-03 14:25:33",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "APA",
-      "capa": "barril_litros",
-      "cantidad": -90.0,
-      "nota": "Barril APA: 120.0L → 30.0L",
-      "saldo_capa": 30.0
-    },
-    {
-      "id": "mov_0178",
-      "fecha": "2026-11-03 14:25:33",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "HIDROMIEL",
-      "capa": "fermentador_litros",
-      "cantidad": -40.0,
-      "nota": "Fermentador HIDROMIEL: 192.0L → 152.0L",
-      "saldo_capa": 152.0
-    },
-    {
-      "id": "mov_0179",
       "fecha": "2026-11-03 14:25:33",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -1972,7 +1928,7 @@
       "saldo_capa": 449.0
     },
     {
-      "id": "mov_0180",
+      "id": "mov_0176",
       "fecha": "2026-11-03 14:25:33",
       "tipo": "ENTRADA",
       "origen": "embarrilado",
@@ -1981,6 +1937,50 @@
       "cantidad": 39.4,
       "nota": "Barril IPA: 18.6L → 58.0L",
       "saldo_capa": 58.0
+    },
+    {
+      "id": "mov_0177",
+      "fecha": "2026-11-03 14:25:33",
+      "tipo": "SALIDA",
+      "origen": "transferencia",
+      "estilo": "HIDROMIEL",
+      "capa": "fermentador_litros",
+      "cantidad": -40.0,
+      "nota": "Fermentador HIDROMIEL: 192.0L → 152.0L",
+      "saldo_capa": 152.0
+    },
+    {
+      "id": "mov_0178",
+      "fecha": "2026-11-03 14:25:33",
+      "tipo": "ENTRADA",
+      "origen": "produccion",
+      "estilo": "GOLDEN ALE",
+      "capa": "fermentador_litros",
+      "cantidad": 740.0,
+      "nota": "Fermentador GOLDEN ALE: 0.0L → 740.0L",
+      "saldo_capa": 740.0
+    },
+    {
+      "id": "mov_0179",
+      "fecha": "2026-11-03 14:25:33",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "GOLDEN ALE",
+      "capa": "barril_litros",
+      "cantidad": -127.0,
+      "nota": "Barril GOLDEN ALE: 184.0L → 57.0L",
+      "saldo_capa": 57.0
+    },
+    {
+      "id": "mov_0180",
+      "fecha": "2026-11-03 14:25:33",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "APA",
+      "capa": "barril_litros",
+      "cantidad": -90.0,
+      "nota": "Barril APA: 120.0L → 30.0L",
+      "saldo_capa": 30.0
     },
     {
       "id": "mov_0181",
@@ -2018,49 +2018,27 @@
     {
       "id": "mov_0184",
       "fecha": "2026-11-03 14:25:33",
-      "tipo": "ENTRADA",
-      "origen": "produccion",
-      "estilo": "GOLDEN ALE",
+      "tipo": "SALIDA",
+      "origen": "transferencia",
+      "estilo": "STOUT",
       "capa": "fermentador_litros",
-      "cantidad": 740.0,
-      "nota": "Fermentador GOLDEN ALE: 0.0L → 740.0L",
-      "saldo_capa": 740.0
+      "cantidad": -65.0,
+      "nota": "Fermentador STOUT: 260.0L → 195.0L",
+      "saldo_capa": 195.0
     },
     {
       "id": "mov_0185",
       "fecha": "2026-11-03 14:25:33",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "GOLDEN ALE",
+      "tipo": "ENTRADA",
+      "origen": "embarrilado",
+      "estilo": "STOUT",
       "capa": "barril_litros",
-      "cantidad": -127.0,
-      "nota": "Barril GOLDEN ALE: 184.0L → 57.0L",
-      "saldo_capa": 57.0
+      "cantidad": 51.0,
+      "nota": "Barril STOUT: 25.0L → 76.0L",
+      "saldo_capa": 76.0
     },
     {
       "id": "mov_0186",
-      "fecha": "2026-11-23 14:01:36",
-      "tipo": "ENTRADA",
-      "origen": "produccion",
-      "estilo": "IRISH RED ALE",
-      "capa": "fermentador_litros",
-      "cantidad": 321.0,
-      "nota": "Fermentador IRISH RED ALE: 419.0L → 740.0L",
-      "saldo_capa": 740.0
-    },
-    {
-      "id": "mov_0187",
-      "fecha": "2026-11-23 14:01:36",
-      "tipo": "ENTRADA",
-      "origen": "embarrilado",
-      "estilo": "IRISH RED ALE",
-      "capa": "barril_litros",
-      "cantidad": 142.0,
-      "nota": "Barril IRISH RED ALE: 58.0L → 200.0L",
-      "saldo_capa": 200.0
-    },
-    {
-      "id": "mov_0188",
       "fecha": "2026-11-23 14:01:36",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -2071,7 +2049,7 @@
       "saldo_capa": 500.0
     },
     {
-      "id": "mov_0189",
+      "id": "mov_0187",
       "fecha": "2026-11-23 14:01:36",
       "tipo": "SALIDA",
       "origen": "venta",
@@ -2082,7 +2060,7 @@
       "saldo_capa": 0.0
     },
     {
-      "id": "mov_0190",
+      "id": "mov_0188",
       "fecha": "2026-11-23 14:01:36",
       "tipo": "ENTRADA",
       "origen": "embotellado",
@@ -2091,6 +2069,28 @@
       "cantidad": 5.0,
       "nota": "Botella GOLDEN ALE: 53.0 und → 58.0 und",
       "saldo_capa": 58.0
+    },
+    {
+      "id": "mov_0189",
+      "fecha": "2026-11-23 14:01:36",
+      "tipo": "SALIDA",
+      "origen": "transferencia",
+      "estilo": "APA",
+      "capa": "fermentador_litros",
+      "cantidad": -90.0,
+      "nota": "Fermentador APA: 320.0L → 230.0L",
+      "saldo_capa": 230.0
+    },
+    {
+      "id": "mov_0190",
+      "fecha": "2026-11-23 14:01:36",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "APA",
+      "capa": "barril_litros",
+      "cantidad": -30.0,
+      "nota": "Barril APA: 30.0L → 0.0L",
+      "saldo_capa": 0.0
     },
     {
       "id": "mov_0191",
@@ -2117,28 +2117,6 @@
     {
       "id": "mov_0193",
       "fecha": "2026-11-23 14:01:36",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "HIDROMIEL",
-      "capa": "fermentador_litros",
-      "cantidad": -152.0,
-      "nota": "Fermentador HIDROMIEL: 152.0L → 0.0L",
-      "saldo_capa": 152.0
-    },
-    {
-      "id": "mov_0194",
-      "fecha": "2026-11-23 14:01:36",
-      "tipo": "ENTRADA",
-      "origen": "embarrilado",
-      "estilo": "HIDROMIEL",
-      "capa": "barril_litros",
-      "cantidad": 4.0,
-      "nota": "Barril HIDROMIEL: 46.0L → 50.0L",
-      "saldo_capa": 50.0
-    },
-    {
-      "id": "mov_0195",
-      "fecha": "2026-11-23 14:01:36",
       "tipo": "ENTRADA",
       "origen": "produccion",
       "estilo": "IPA",
@@ -2148,7 +2126,7 @@
       "saldo_capa": 635.0
     },
     {
-      "id": "mov_0196",
+      "id": "mov_0194",
       "fecha": "2026-11-23 14:01:36",
       "tipo": "SALIDA",
       "origen": "venta",
@@ -2159,51 +2137,51 @@
       "saldo_capa": 0.0
     },
     {
-      "id": "mov_0197",
+      "id": "mov_0195",
       "fecha": "2026-11-23 14:01:36",
       "tipo": "SALIDA",
       "origen": "transferencia",
-      "estilo": "APA",
+      "estilo": "HIDROMIEL",
       "capa": "fermentador_litros",
-      "cantidad": -90.0,
-      "nota": "Fermentador APA: 320.0L → 230.0L",
-      "saldo_capa": 230.0
+      "cantidad": -152.0,
+      "nota": "Fermentador HIDROMIEL: 152.0L → 0.0L",
+      "saldo_capa": 152.0
+    },
+    {
+      "id": "mov_0196",
+      "fecha": "2026-11-23 14:01:36",
+      "tipo": "ENTRADA",
+      "origen": "embarrilado",
+      "estilo": "HIDROMIEL",
+      "capa": "barril_litros",
+      "cantidad": 4.0,
+      "nota": "Barril HIDROMIEL: 46.0L → 50.0L",
+      "saldo_capa": 50.0
+    },
+    {
+      "id": "mov_0197",
+      "fecha": "2026-11-23 14:01:36",
+      "tipo": "ENTRADA",
+      "origen": "produccion",
+      "estilo": "IRISH RED ALE",
+      "capa": "fermentador_litros",
+      "cantidad": 321.0,
+      "nota": "Fermentador IRISH RED ALE: 419.0L → 740.0L",
+      "saldo_capa": 740.0
     },
     {
       "id": "mov_0198",
       "fecha": "2026-11-23 14:01:36",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "APA",
+      "tipo": "ENTRADA",
+      "origen": "embarrilado",
+      "estilo": "IRISH RED ALE",
       "capa": "barril_litros",
-      "cantidad": -30.0,
-      "nota": "Barril APA: 30.0L → 0.0L",
-      "saldo_capa": 0.0
+      "cantidad": 142.0,
+      "nota": "Barril IRISH RED ALE: 58.0L → 200.0L",
+      "saldo_capa": 200.0
     },
     {
       "id": "mov_0199",
-      "fecha": "2026-12-02 14:17:02",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "IRISH RED ALE",
-      "capa": "fermentador_litros",
-      "cantidad": -60.0,
-      "nota": "Fermentador IRISH RED ALE: 740.0L → 680.0L",
-      "saldo_capa": 680.0
-    },
-    {
-      "id": "mov_0200",
-      "fecha": "2026-12-02 14:17:02",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "IRISH RED ALE",
-      "capa": "barril_litros",
-      "cantidad": -141.5,
-      "nota": "Barril IRISH RED ALE: 200.0L → 58.5L",
-      "saldo_capa": 58.5
-    },
-    {
-      "id": "mov_0201",
       "fecha": "2026-12-02 14:17:02",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -2214,7 +2192,7 @@
       "saldo_capa": 210.0
     },
     {
-      "id": "mov_0202",
+      "id": "mov_0200",
       "fecha": "2026-12-02 14:17:02",
       "tipo": "ENTRADA",
       "origen": "embarrilado",
@@ -2225,7 +2203,7 @@
       "saldo_capa": 87.1
     },
     {
-      "id": "mov_0203",
+      "id": "mov_0201",
       "fecha": "2026-12-02 14:17:02",
       "tipo": "ENTRADA",
       "origen": "embotellado",
@@ -2234,6 +2212,28 @@
       "cantidad": 44.0,
       "nota": "Botella GOLDEN ALE: 58.0 und → 102.0 und",
       "saldo_capa": 102.0
+    },
+    {
+      "id": "mov_0202",
+      "fecha": "2026-12-02 14:17:02",
+      "tipo": "SALIDA",
+      "origen": "transferencia",
+      "estilo": "APA",
+      "capa": "fermentador_litros",
+      "cantidad": -40.0,
+      "nota": "Fermentador APA: 230.0L → 190.0L",
+      "saldo_capa": 190.0
+    },
+    {
+      "id": "mov_0203",
+      "fecha": "2026-12-02 14:17:02",
+      "tipo": "ENTRADA",
+      "origen": "embarrilado",
+      "estilo": "APA",
+      "capa": "barril_litros",
+      "cantidad": 14.8,
+      "nota": "Barril APA: 0.0L → 14.8L",
+      "saldo_capa": 14.8
     },
     {
       "id": "mov_0204",
@@ -2249,28 +2249,6 @@
     {
       "id": "mov_0205",
       "fecha": "2026-12-02 14:17:02",
-      "tipo": "ENTRADA",
-      "origen": "produccion",
-      "estilo": "HIDROMIEL",
-      "capa": "fermentador_litros",
-      "cantidad": 450.0,
-      "nota": "Fermentador HIDROMIEL: 0.0L → 450.0L",
-      "saldo_capa": 450.0
-    },
-    {
-      "id": "mov_0206",
-      "fecha": "2026-12-02 14:17:02",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "HIDROMIEL",
-      "capa": "barril_litros",
-      "cantidad": -44.0,
-      "nota": "Barril HIDROMIEL: 50.0L → 6.0L",
-      "saldo_capa": 6.0
-    },
-    {
-      "id": "mov_0207",
-      "fecha": "2026-12-02 14:17:02",
       "tipo": "SALIDA",
       "origen": "transferencia",
       "estilo": "IPA",
@@ -2280,7 +2258,7 @@
       "saldo_capa": 245.0
     },
     {
-      "id": "mov_0208",
+      "id": "mov_0206",
       "fecha": "2026-12-02 14:17:02",
       "tipo": "ENTRADA",
       "origen": "embarrilado",
@@ -2291,51 +2269,51 @@
       "saldo_capa": 124.2
     },
     {
+      "id": "mov_0207",
+      "fecha": "2026-12-02 14:17:02",
+      "tipo": "ENTRADA",
+      "origen": "produccion",
+      "estilo": "HIDROMIEL",
+      "capa": "fermentador_litros",
+      "cantidad": 450.0,
+      "nota": "Fermentador HIDROMIEL: 0.0L → 450.0L",
+      "saldo_capa": 450.0
+    },
+    {
+      "id": "mov_0208",
+      "fecha": "2026-12-02 14:17:02",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "HIDROMIEL",
+      "capa": "barril_litros",
+      "cantidad": -44.0,
+      "nota": "Barril HIDROMIEL: 50.0L → 6.0L",
+      "saldo_capa": 6.0
+    },
+    {
       "id": "mov_0209",
       "fecha": "2026-12-02 14:17:02",
       "tipo": "SALIDA",
       "origen": "transferencia",
-      "estilo": "APA",
+      "estilo": "IRISH RED ALE",
       "capa": "fermentador_litros",
-      "cantidad": -40.0,
-      "nota": "Fermentador APA: 230.0L → 190.0L",
-      "saldo_capa": 190.0
+      "cantidad": -60.0,
+      "nota": "Fermentador IRISH RED ALE: 740.0L → 680.0L",
+      "saldo_capa": 680.0
     },
     {
       "id": "mov_0210",
       "fecha": "2026-12-02 14:17:02",
-      "tipo": "ENTRADA",
-      "origen": "embarrilado",
-      "estilo": "APA",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "IRISH RED ALE",
       "capa": "barril_litros",
-      "cantidad": 14.8,
-      "nota": "Barril APA: 0.0L → 14.8L",
-      "saldo_capa": 14.8
+      "cantidad": -141.5,
+      "nota": "Barril IRISH RED ALE: 200.0L → 58.5L",
+      "saldo_capa": 58.5
     },
     {
       "id": "mov_0211",
-      "fecha": "2026-12-07 08:11:12",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "IRISH RED ALE",
-      "capa": "fermentador_litros",
-      "cantidad": -180.0,
-      "nota": "Fermentador IRISH RED ALE: 680.0L → 500.0L",
-      "saldo_capa": 500.0
-    },
-    {
-      "id": "mov_0212",
-      "fecha": "2026-12-07 08:11:12",
-      "tipo": "ENTRADA",
-      "origen": "embarrilado",
-      "estilo": "IRISH RED ALE",
-      "capa": "barril_litros",
-      "cantidad": 75.5,
-      "nota": "Barril IRISH RED ALE: 58.5L → 134.0L",
-      "saldo_capa": 134.0
-    },
-    {
-      "id": "mov_0213",
       "fecha": "2026-12-07 08:11:12",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -2346,7 +2324,7 @@
       "saldo_capa": 150.0
     },
     {
-      "id": "mov_0214",
+      "id": "mov_0212",
       "fecha": "2026-12-07 08:11:12",
       "tipo": "SALIDA",
       "origen": "venta",
@@ -2357,7 +2335,7 @@
       "saldo_capa": 69.0
     },
     {
-      "id": "mov_0215",
+      "id": "mov_0213",
       "fecha": "2026-12-07 08:11:12",
       "tipo": "ENTRADA",
       "origen": "embotellado",
@@ -2366,6 +2344,28 @@
       "cantidad": 16.0,
       "nota": "Botella GOLDEN ALE: 102.0 und → 118.0 und",
       "saldo_capa": 118.0
+    },
+    {
+      "id": "mov_0214",
+      "fecha": "2026-12-07 08:11:12",
+      "tipo": "SALIDA",
+      "origen": "transferencia",
+      "estilo": "APA",
+      "capa": "fermentador_litros",
+      "cantidad": -60.0,
+      "nota": "Fermentador APA: 190.0L → 130.0L",
+      "saldo_capa": 130.0
+    },
+    {
+      "id": "mov_0215",
+      "fecha": "2026-12-07 08:11:12",
+      "tipo": "ENTRADA",
+      "origen": "embarrilado",
+      "estilo": "APA",
+      "capa": "barril_litros",
+      "cantidad": 23.2,
+      "nota": "Barril APA: 14.8L → 38.0L",
+      "saldo_capa": 38.0
     },
     {
       "id": "mov_0216",
@@ -2381,17 +2381,6 @@
     {
       "id": "mov_0217",
       "fecha": "2026-12-07 08:11:12",
-      "tipo": "ENTRADA",
-      "origen": "produccion",
-      "estilo": "HIDROMIEL",
-      "capa": "fermentador_litros",
-      "cantidad": 64.0,
-      "nota": "Fermentador HIDROMIEL: 450.0L → 514.0L",
-      "saldo_capa": 514.0
-    },
-    {
-      "id": "mov_0218",
-      "fecha": "2026-12-07 08:11:12",
       "tipo": "SALIDA",
       "origen": "transferencia",
       "estilo": "IPA",
@@ -2401,7 +2390,7 @@
       "saldo_capa": 155.0
     },
     {
-      "id": "mov_0219",
+      "id": "mov_0218",
       "fecha": "2026-12-07 08:11:12",
       "tipo": "SALIDA",
       "origen": "venta",
@@ -2412,51 +2401,40 @@
       "saldo_capa": 86.0
     },
     {
+      "id": "mov_0219",
+      "fecha": "2026-12-07 08:11:12",
+      "tipo": "ENTRADA",
+      "origen": "produccion",
+      "estilo": "HIDROMIEL",
+      "capa": "fermentador_litros",
+      "cantidad": 64.0,
+      "nota": "Fermentador HIDROMIEL: 450.0L → 514.0L",
+      "saldo_capa": 514.0
+    },
+    {
       "id": "mov_0220",
       "fecha": "2026-12-07 08:11:12",
       "tipo": "SALIDA",
       "origen": "transferencia",
-      "estilo": "APA",
+      "estilo": "IRISH RED ALE",
       "capa": "fermentador_litros",
-      "cantidad": -60.0,
-      "nota": "Fermentador APA: 190.0L → 130.0L",
-      "saldo_capa": 130.0
+      "cantidad": -180.0,
+      "nota": "Fermentador IRISH RED ALE: 680.0L → 500.0L",
+      "saldo_capa": 500.0
     },
     {
       "id": "mov_0221",
       "fecha": "2026-12-07 08:11:12",
       "tipo": "ENTRADA",
       "origen": "embarrilado",
-      "estilo": "APA",
+      "estilo": "IRISH RED ALE",
       "capa": "barril_litros",
-      "cantidad": 23.2,
-      "nota": "Barril APA: 14.8L → 38.0L",
-      "saldo_capa": 38.0
+      "cantidad": 75.5,
+      "nota": "Barril IRISH RED ALE: 58.5L → 134.0L",
+      "saldo_capa": 134.0
     },
     {
       "id": "mov_0222",
-      "fecha": "2026-12-07 11:07:52",
-      "tipo": "SALIDA",
-      "origen": "transferencia",
-      "estilo": "IRISH RED ALE",
-      "capa": "fermentador_litros",
-      "cantidad": -30.0,
-      "nota": "Fermentador IRISH RED ALE: 500.0L → 470.0L",
-      "saldo_capa": 470.0
-    },
-    {
-      "id": "mov_0223",
-      "fecha": "2026-12-07 11:07:52",
-      "tipo": "ENTRADA",
-      "origen": "embarrilado",
-      "estilo": "IRISH RED ALE",
-      "capa": "barril_litros",
-      "cantidad": 28.0,
-      "nota": "Barril IRISH RED ALE: 134.0L → 162.0L",
-      "saldo_capa": 162.0
-    },
-    {
-      "id": "mov_0224",
       "fecha": "2026-12-07 11:07:52",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -2467,29 +2445,29 @@
       "saldo_capa": 500.0
     },
     {
-      "id": "mov_0225",
-      "fecha": "2026-12-14 13:42:37",
+      "id": "mov_0223",
+      "fecha": "2026-12-07 11:07:52",
       "tipo": "SALIDA",
       "origen": "transferencia",
       "estilo": "IRISH RED ALE",
       "capa": "fermentador_litros",
-      "cantidad": -110.0,
-      "nota": "Fermentador IRISH RED ALE: 470.0L → 360.0L",
-      "saldo_capa": 360.0
+      "cantidad": -30.0,
+      "nota": "Fermentador IRISH RED ALE: 500.0L → 470.0L",
+      "saldo_capa": 470.0
     },
     {
-      "id": "mov_0226",
-      "fecha": "2026-12-14 13:42:37",
-      "tipo": "SALIDA",
-      "origen": "venta",
+      "id": "mov_0224",
+      "fecha": "2026-12-07 11:07:52",
+      "tipo": "ENTRADA",
+      "origen": "embarrilado",
       "estilo": "IRISH RED ALE",
       "capa": "barril_litros",
-      "cantidad": -76.0,
-      "nota": "Barril IRISH RED ALE: 162.0L → 86.0L",
-      "saldo_capa": 86.0
+      "cantidad": 28.0,
+      "nota": "Barril IRISH RED ALE: 134.0L → 162.0L",
+      "saldo_capa": 162.0
     },
     {
-      "id": "mov_0227",
+      "id": "mov_0225",
       "fecha": "2026-12-14 13:42:37",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -2500,7 +2478,7 @@
       "saldo_capa": 150.0
     },
     {
-      "id": "mov_0228",
+      "id": "mov_0226",
       "fecha": "2026-12-14 13:42:37",
       "tipo": "ENTRADA",
       "origen": "embarrilado",
@@ -2511,51 +2489,7 @@
       "saldo_capa": 158.0
     },
     {
-      "id": "mov_0229",
-      "fecha": "2026-12-14 13:42:37",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "HIDROMIEL",
-      "capa": "barril_litros",
-      "cantidad": -6.0,
-      "nota": "Barril HIDROMIEL: 6.0L → 0.0L",
-      "saldo_capa": 0.0
-    },
-    {
-      "id": "mov_0230",
-      "fecha": "2026-12-14 13:42:37",
-      "tipo": "ENTRADA",
-      "origen": "produccion",
-      "estilo": "IPA",
-      "capa": "fermentador_litros",
-      "cantidad": 445.0,
-      "nota": "Fermentador IPA: 155.0L → 600.0L",
-      "saldo_capa": 600.0
-    },
-    {
-      "id": "mov_0231",
-      "fecha": "2026-12-14 13:42:37",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "IPA",
-      "capa": "barril_litros",
-      "cantidad": -28.0,
-      "nota": "Barril IPA: 86.0L → 58.0L",
-      "saldo_capa": 58.0
-    },
-    {
-      "id": "mov_0232",
-      "fecha": "2026-12-14 13:42:37",
-      "tipo": "SALIDA",
-      "origen": "venta",
-      "estilo": "IPA",
-      "capa": "botella_und",
-      "cantidad": -19.0,
-      "nota": "Botella IPA: 151.0 und → 132.0 und",
-      "saldo_capa": 132.0
-    },
-    {
-      "id": "mov_0233",
+      "id": "mov_0227",
       "fecha": "2026-12-14 13:42:37",
       "tipo": "SALIDA",
       "origen": "transferencia",
@@ -2566,7 +2500,7 @@
       "saldo_capa": 60.0
     },
     {
-      "id": "mov_0234",
+      "id": "mov_0228",
       "fecha": "2026-12-14 13:42:37",
       "tipo": "SALIDA",
       "origen": "venta",
@@ -2577,29 +2511,73 @@
       "saldo_capa": 18.0
     },
     {
-      "id": "mov_0235",
-      "fecha": "2026-12-21 14:08:19",
+      "id": "mov_0229",
+      "fecha": "2026-12-14 13:42:37",
+      "tipo": "ENTRADA",
+      "origen": "produccion",
+      "estilo": "IPA",
+      "capa": "fermentador_litros",
+      "cantidad": 445.0,
+      "nota": "Fermentador IPA: 155.0L → 600.0L",
+      "saldo_capa": 600.0
+    },
+    {
+      "id": "mov_0230",
+      "fecha": "2026-12-14 13:42:37",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "IPA",
+      "capa": "barril_litros",
+      "cantidad": -28.0,
+      "nota": "Barril IPA: 86.0L → 58.0L",
+      "saldo_capa": 58.0
+    },
+    {
+      "id": "mov_0231",
+      "fecha": "2026-12-14 13:42:37",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "IPA",
+      "capa": "botella_und",
+      "cantidad": -19.0,
+      "nota": "Botella IPA: 151.0 und → 132.0 und",
+      "saldo_capa": 132.0
+    },
+    {
+      "id": "mov_0232",
+      "fecha": "2026-12-14 13:42:37",
+      "tipo": "SALIDA",
+      "origen": "venta",
+      "estilo": "HIDROMIEL",
+      "capa": "barril_litros",
+      "cantidad": -6.0,
+      "nota": "Barril HIDROMIEL: 6.0L → 0.0L",
+      "saldo_capa": 0.0
+    },
+    {
+      "id": "mov_0233",
+      "fecha": "2026-12-14 13:42:37",
       "tipo": "SALIDA",
       "origen": "transferencia",
       "estilo": "IRISH RED ALE",
       "capa": "fermentador_litros",
-      "cantidad": -360.0,
-      "nota": "Fermentador IRISH RED ALE: 360.0L → 0.0L",
+      "cantidad": -110.0,
+      "nota": "Fermentador IRISH RED ALE: 470.0L → 360.0L",
       "saldo_capa": 360.0
     },
     {
-      "id": "mov_0236",
-      "fecha": "2026-12-21 14:08:19",
-      "tipo": "ENTRADA",
-      "origen": "embarrilado",
+      "id": "mov_0234",
+      "fecha": "2026-12-14 13:42:37",
+      "tipo": "SALIDA",
+      "origen": "venta",
       "estilo": "IRISH RED ALE",
       "capa": "barril_litros",
-      "cantidad": 180.0,
-      "nota": "Barril IRISH RED ALE: 86.0L → 266.0L",
-      "saldo_capa": 266.0
+      "cantidad": -76.0,
+      "nota": "Barril IRISH RED ALE: 162.0L → 86.0L",
+      "saldo_capa": 86.0
     },
     {
-      "id": "mov_0237",
+      "id": "mov_0235",
       "fecha": "2026-12-21 14:08:19",
       "tipo": "ENTRADA",
       "origen": "produccion",
@@ -2610,7 +2588,7 @@
       "saldo_capa": 740.0
     },
     {
-      "id": "mov_0238",
+      "id": "mov_0236",
       "fecha": "2026-12-21 14:08:19",
       "tipo": "SALIDA",
       "origen": "venta",
@@ -2619,6 +2597,28 @@
       "cantidad": -103.0,
       "nota": "Barril GOLDEN ALE: 158.0L → 55.0L",
       "saldo_capa": 55.0
+    },
+    {
+      "id": "mov_0237",
+      "fecha": "2026-12-21 14:08:19",
+      "tipo": "ENTRADA",
+      "origen": "produccion",
+      "estilo": "APA",
+      "capa": "fermentador_litros",
+      "cantidad": 260.0,
+      "nota": "Fermentador APA: 60.0L → 320.0L",
+      "saldo_capa": 320.0
+    },
+    {
+      "id": "mov_0238",
+      "fecha": "2026-12-21 14:08:19",
+      "tipo": "ENTRADA",
+      "origen": "embarrilado",
+      "estilo": "APA",
+      "capa": "barril_litros",
+      "cantidad": 55.0,
+      "nota": "Barril APA: 18.0L → 73.0L",
+      "saldo_capa": 73.0
     },
     {
       "id": "mov_0239",
@@ -2678,24 +2678,24 @@
     {
       "id": "mov_0244",
       "fecha": "2026-12-21 14:08:19",
-      "tipo": "ENTRADA",
-      "origen": "produccion",
-      "estilo": "APA",
+      "tipo": "SALIDA",
+      "origen": "transferencia",
+      "estilo": "IRISH RED ALE",
       "capa": "fermentador_litros",
-      "cantidad": 260.0,
-      "nota": "Fermentador APA: 60.0L → 320.0L",
-      "saldo_capa": 320.0
+      "cantidad": -360.0,
+      "nota": "Fermentador IRISH RED ALE: 360.0L → 0.0L",
+      "saldo_capa": 360.0
     },
     {
       "id": "mov_0245",
       "fecha": "2026-12-21 14:08:19",
       "tipo": "ENTRADA",
       "origen": "embarrilado",
-      "estilo": "APA",
+      "estilo": "IRISH RED ALE",
       "capa": "barril_litros",
-      "cantidad": 55.0,
-      "nota": "Barril APA: 18.0L → 73.0L",
-      "saldo_capa": 73.0
+      "cantidad": 180.0,
+      "nota": "Barril IRISH RED ALE: 86.0L → 266.0L",
+      "saldo_capa": 266.0
     }
   ],
   "fermentadores": {
@@ -2958,13 +2958,6 @@
     {
       "tipo": "DESBALANCE_MASAS",
       "urgencia": "alta",
-      "estilo": "STOUT",
-      "fecha": "2026-07-14 16:43:21",
-      "mensaje": "STOUT: entraron 48.5L a barril + 0.0L a botella = 48.5L, pero aguas arriba solo salieron 25.0L (faltante 23.5L). Revisar registro."
-    },
-    {
-      "tipo": "DESBALANCE_MASAS",
-      "urgencia": "alta",
       "estilo": "GOLDEN ALE",
       "fecha": "2026-07-14 16:43:21",
       "mensaje": "GOLDEN ALE: entraron 50.1L a barril + 0.3L a botella = 50.4L, pero aguas arriba solo salieron 0.0L (faltante 50.4L). Revisar registro."
@@ -2972,9 +2965,9 @@
     {
       "tipo": "DESBALANCE_MASAS",
       "urgencia": "alta",
-      "estilo": "HIDROMIEL",
-      "fecha": "2026-07-22 12:05:27",
-      "mensaje": "HIDROMIEL: entraron 75.0L a barril + 0.0L a botella = 75.0L, pero aguas arriba solo salieron 0.0L (faltante 75.0L). Revisar registro."
+      "estilo": "STOUT",
+      "fecha": "2026-07-14 16:43:21",
+      "mensaje": "STOUT: entraron 48.5L a barril + 0.0L a botella = 48.5L, pero aguas arriba solo salieron 25.0L (faltante 23.5L). Revisar registro."
     },
     {
       "tipo": "DESBALANCE_MASAS",
@@ -2982,6 +2975,13 @@
       "estilo": "IPA",
       "fecha": "2026-07-22 12:05:27",
       "mensaje": "IPA: entraron 0.0L a barril + 26.4L a botella = 26.4L, pero aguas arriba solo salieron 0.0L (faltante 26.4L). Revisar registro."
+    },
+    {
+      "tipo": "DESBALANCE_MASAS",
+      "urgencia": "alta",
+      "estilo": "HIDROMIEL",
+      "fecha": "2026-07-22 12:05:27",
+      "mensaje": "HIDROMIEL: entraron 75.0L a barril + 0.0L a botella = 75.0L, pero aguas arriba solo salieron 0.0L (faltante 75.0L). Revisar registro."
     },
     {
       "tipo": "DESBALANCE_MASAS",

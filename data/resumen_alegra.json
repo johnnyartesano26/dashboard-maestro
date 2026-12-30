@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-30 05:03:15",
+  "generado": "2026-12-30 12:42:18",
   "anio": 2026,
   "kpis": {
-    "total_anual": 616627612,
-    "num_facturas": 4807,
-    "ticket_promedio": 128277
+    "total_anual": 619040482,
+    "num_facturas": 4816,
+    "ticket_promedio": 128538
   },
   "por_mes": {
     "2026-01": {
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 49935638,
-      "count": 432
+      "total": 52348508,
+      "count": 441
     }
   },
   "por_mes_bar": {
@@ -102,8 +102,8 @@
       "count": 445
     },
     "2026-12": {
-      "total": 29207409,
-      "count": 382
+      "total": 29582409,
+      "count": 388
     }
   },
   "por_mes_externo": {
@@ -152,8 +152,8 @@
       "count": 51
     },
     "2026-12": {
-      "total": 20728229,
-      "count": 50
+      "total": 22766099,
+      "count": 53
     }
   },
   "por_mes_factura": {
@@ -202,8 +202,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 49312638,
-      "count": 432
+      "total": 51678508,
+      "count": 441
     }
   },
   "por_mes_domicilio": {
@@ -252,22 +252,22 @@
       "count": 43
     },
     "2026-12": {
-      "total": 623000,
-      "count": 47
+      "total": 670000,
+      "count": 50
     }
   },
   "por_estado": {
     "closed": {
-      "total": 512272659,
-      "count": 4607
+      "total": 513019634,
+      "count": 4614
     },
     "draft": {
       "total": 8906280,
       "count": 13
     },
     "open": {
-      "total": 94194574,
-      "count": 171
+      "total": 95860469,
+      "count": 173
     },
     "void": {
       "total": 1254099,
@@ -280,24 +280,24 @@
       "unidades": 2844
     },
     "Cerveza en botella American India Pale Ale - Vagabundo": {
-      "total": 51702527,
-      "unidades": 4635
+      "total": 52358217,
+      "unidades": 4693
     },
     "Cerveza American IPA - Vagabundo": {
-      "total": 47030745,
-      "unidades": 2572
+      "total": 47182745,
+      "unidades": 2580
     },
     "Cerveza en botella Irish Red Ale - Mística": {
-      "total": 36912824,
-      "unidades": 3741
+      "total": 36993744,
+      "unidades": 3749
     },
     "Cerveza en botella Stout - Sangre Negra": {
-      "total": 36279745,
-      "unidades": 3651
+      "total": 36441585,
+      "unidades": 3667
     },
     "Cerveza en botella Golden Ale - Siempre Viva": {
-      "total": 33179387,
-      "unidades": 3369
+      "total": 34231347,
+      "unidades": 3473
     },
     "Cerveza Irish Red Ale - Mística": {
       "total": 29115395,
@@ -308,36 +308,36 @@
       "unidades": 5
     },
     "Cerveza Golden Ale - Siempre Viva": {
-      "total": 25798397,
-      "unidades": 1678
+      "total": 25814397,
+      "unidades": 1679
     },
     "Cerveza por litro American India Pale Ale - Vagabundo": {
       "total": 22438610,
       "unidades": 1001
     },
     "Cerveza Stout - Sangre Negra": {
-      "total": 19692096,
-      "unidades": 1117
+      "total": 19710096,
+      "unidades": 1118
     },
     "Cerveza APA - Cienfuegos": {
       "total": 19205298,
       "unidades": 1098
     },
     "Cerveza en botella American Pale Ale - Cienfuegos": {
-      "total": 13879962,
-      "unidades": 1401
+      "total": 13920422,
+      "unidades": 1405
     },
     "Hidromiel - Bandada": {
-      "total": 13597000,
-      "unidades": 554
+      "total": 13647000,
+      "unidades": 556
     },
     "Cerveza por litro Golden Ale - Siempre Viva": {
       "total": 10631205,
       "unidades": 501
     },
     "Cerveza industrial": {
-      "total": 9273500,
-      "unidades": 1338
+      "total": 9308500,
+      "unidades": 1343
     },
     "Hamburguesa": {
       "total": 9150948,
@@ -352,8 +352,8 @@
       "unidades": 600
     },
     "Domicilio": {
-      "total": 6685701,
-      "unidades": 500
+      "total": 6732701,
+      "unidades": 503
     },
     "Jarra IPA": {
       "total": 6508000,
@@ -384,8 +384,8 @@
       "unidades": 88
     },
     "Papas y plátanos chips": {
-      "total": 4372960,
-      "unidades": 644
+      "total": 4393958,
+      "unidades": 647
     },
     "Cerveza Red IPA MM": {
       "total": 4022000,
@@ -484,8 +484,8 @@
       "unidades": 32
     },
     "Kombucha": {
-      "total": 1075900,
-      "unidades": 77
+      "total": 1089900,
+      "unidades": 78
     },
     "Coca cola 400 mL": {
       "total": 1037500,
@@ -507,13 +507,13 @@
       "total": 971996,
       "unidades": 118
     },
+    "Finster": {
+      "total": 962179,
+      "unidades": 121
+    },
     "Limonadas: Coco, lyche, cereza, hierbabuena": {
       "total": 958799,
       "unidades": 80
-    },
-    "Finster": {
-      "total": 922180,
-      "unidades": 117
     },
     "Jarra Red IPA MM": {
       "total": 720000,
@@ -654,8 +654,8 @@
   },
   "por_cliente": {
     "Consumidor Final": {
-      "total": 296456197,
-      "count": 4195
+      "total": 296831197,
+      "count": 4201
     },
     "JUAN CARLOS ORREGO ZAPATA": {
       "total": 56254907,
@@ -678,8 +678,8 @@
       "count": 44
     },
     "Leonardo Gaitan Zuluaga": {
-      "total": 10713726,
-      "count": 28
+      "total": 11460676,
+      "count": 30
     },
     "JUAN ESTEBAN GOMEZ MORENO": {
       "total": 9952480,
@@ -705,13 +705,13 @@
       "total": 6362596,
       "count": 13
     },
+    "SELMA MED S.A.S": {
+      "total": 6297520,
+      "count": 6
+    },
     "MARTHA ELENA  (Punta Arena) PERDOMO JIMENEZ": {
       "total": 5607501,
       "count": 16
-    },
-    "SELMA MED S.A.S": {
-      "total": 5006600,
-      "count": 5
     },
     "INVERSIONES PULSO S.A.S": {
       "total": 4485097,

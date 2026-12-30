@@ -1,10 +1,73 @@
 {
   "fecha": "2026-12-30",
-  "total": 432,
-  "monto": 49935638,
+  "total": 441,
+  "monto": 52348508,
   "drafts": 0,
   "drafts_monto": 0,
   "facturas": [
+    {
+      "id": "6516",
+      "cliente": "SELMA MED S.A.S",
+      "total": 1290920,
+      "status": "open",
+      "fecha": "2026-12-30"
+    },
+    {
+      "id": "6515",
+      "cliente": "Leonardo Gaitan Zuluaga",
+      "total": 374975,
+      "status": "open",
+      "fecha": "2026-12-30"
+    },
+    {
+      "id": "6514",
+      "cliente": "Leonardo Gaitan Zuluaga",
+      "total": 371975,
+      "status": "closed",
+      "fecha": "2026-12-30"
+    },
+    {
+      "id": "6513",
+      "cliente": "Consumidor Final",
+      "total": 38000,
+      "status": "closed",
+      "fecha": "2026-12-30"
+    },
+    {
+      "id": "6512",
+      "cliente": "Consumidor Final",
+      "total": 40000,
+      "status": "closed",
+      "fecha": "2026-12-30"
+    },
+    {
+      "id": "6511",
+      "cliente": "Consumidor Final",
+      "total": 220000,
+      "status": "closed",
+      "fecha": "2026-12-30"
+    },
+    {
+      "id": "6510",
+      "cliente": "Consumidor Final",
+      "total": 38000,
+      "status": "closed",
+      "fecha": "2026-12-30"
+    },
+    {
+      "id": "6509",
+      "cliente": "Consumidor Final",
+      "total": 7000,
+      "status": "closed",
+      "fecha": "2026-12-30"
+    },
+    {
+      "id": "6508",
+      "cliente": "Consumidor Final",
+      "total": 32000,
+      "status": "closed",
+      "fecha": "2026-12-30"
+    },
     {
       "id": "6507",
       "cliente": "Consumidor Final",

@@ -1,15 +1,22 @@
 {
-  "generado": "2026-12-30 12:42:29",
+  "generado": "2026-12-30 20:09:08",
   "anio": "2026",
-  "total_abiertas": 193,
-  "total_anio": 173,
+  "total_abiertas": 194,
+  "total_anio": 174,
   "meses": [
     {
       "mes": "2026-12",
       "label": "Diciembre 2026",
-      "count": 44,
-      "monto": 18894302,
+      "count": 45,
+      "monto": 19156202,
       "facturas": [
+        {
+          "numero": "FE945",
+          "cliente": "PINEA S.A.S",
+          "fecha": "2026-12-30",
+          "total": 261900,
+          "balance": 261900
+        },
         {
           "numero": "FE944",
           "cliente": "SELMA MED S.A.S",

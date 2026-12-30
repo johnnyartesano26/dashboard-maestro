@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-30 12:42:18",
+  "generado": "2026-12-30 20:08:56",
   "anio": 2026,
   "kpis": {
-    "total_anual": 619040482,
-    "num_facturas": 4816,
-    "ticket_promedio": 128538
+    "total_anual": 619302382,
+    "num_facturas": 4817,
+    "ticket_promedio": 128566
   },
   "por_mes": {
     "2026-01": {
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 52348508,
-      "count": 441
+      "total": 52610408,
+      "count": 442
     }
   },
   "por_mes_bar": {
@@ -152,8 +152,8 @@
       "count": 51
     },
     "2026-12": {
-      "total": 22766099,
-      "count": 53
+      "total": 23027999,
+      "count": 54
     }
   },
   "por_mes_factura": {
@@ -202,8 +202,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 51678508,
-      "count": 441
+      "total": 51928408,
+      "count": 442
     }
   },
   "por_mes_domicilio": {
@@ -252,8 +252,8 @@
       "count": 43
     },
     "2026-12": {
-      "total": 670000,
-      "count": 50
+      "total": 682000,
+      "count": 51
     }
   },
   "por_estado": {
@@ -266,8 +266,8 @@
       "count": 13
     },
     "open": {
-      "total": 95860469,
-      "count": 173
+      "total": 96122369,
+      "count": 174
     },
     "void": {
       "total": 1254099,
@@ -280,24 +280,24 @@
       "unidades": 2844
     },
     "Cerveza en botella American India Pale Ale - Vagabundo": {
-      "total": 52358217,
-      "unidades": 4693
+      "total": 52426047,
+      "unidades": 4699
     },
     "Cerveza American IPA - Vagabundo": {
       "total": 47182745,
       "unidades": 2580
     },
     "Cerveza en botella Irish Red Ale - Mística": {
-      "total": 36993744,
-      "unidades": 3749
+      "total": 37024089,
+      "unidades": 3752
     },
     "Cerveza en botella Stout - Sangre Negra": {
-      "total": 36441585,
-      "unidades": 3667
+      "total": 36502275,
+      "unidades": 3673
     },
     "Cerveza en botella Golden Ale - Siempre Viva": {
-      "total": 34231347,
-      "unidades": 3473
+      "total": 34261692,
+      "unidades": 3476
     },
     "Cerveza Irish Red Ale - Mística": {
       "total": 29115395,
@@ -324,8 +324,8 @@
       "unidades": 1098
     },
     "Cerveza en botella American Pale Ale - Cienfuegos": {
-      "total": 13920422,
-      "unidades": 1405
+      "total": 13981112,
+      "unidades": 1411
     },
     "Hidromiel - Bandada": {
       "total": 13647000,
@@ -352,8 +352,8 @@
       "unidades": 600
     },
     "Domicilio": {
-      "total": 6732701,
-      "unidades": 503
+      "total": 6744701,
+      "unidades": 504
     },
     "Jarra IPA": {
       "total": 6508000,
@@ -674,8 +674,8 @@
       "count": 34
     },
     "PINEA S.A.S": {
-      "total": 14003475,
-      "count": 44
+      "total": 14265375,
+      "count": 45
     },
     "Leonardo Gaitan Zuluaga": {
       "total": 11460676,

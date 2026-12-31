@@ -720,7 +720,23 @@ function copiarSync() {
         <!-- Escenarios y slider se llenan en renderAnalisis() -->
       </div>
       <div id="analisisTablaProyeccion" style="overflow-x:auto"></div>
+      <div id="analisisTablaCapacidad" style="overflow-x:auto;margin-top:14px"></div>
       <canvas id="chartAnalisisProyeccion" style="margin-top:14px"></canvas>
+    </div>
+
+    <div class="card full">
+      <h2>🏭 Capacidad Instalada y Sostenibilidad del Crecimiento</h2>
+      <p style="color:var(--mm-dim);font-size:.82em;margin-bottom:12px">
+        Capacidad de fermentación 2026: <b>5,000 L</b> → 2027 con ampliación: <b>6,800 L</b> (+1,800 L, de los cuales ~1,600 L ocupados). Ocupación base 2026: ~2,250 L (45%), escalada con el crecimiento de ingresos.
+      </p>
+      <div style="display:flex;gap:20px;align-items:stretch;flex-wrap:wrap">
+        <div style="flex:1;min-width:320px">
+          <canvas id="chartAnalisisCapacidad" style="max-height:300px"></canvas>
+        </div>
+        <div id="analisisFermentador" style="flex:0 0 130px;display:flex;align-items:center;justify-content:center"></div>
+      </div>
+      <div id="analisisCapacidadTexto" style="margin-top:14px;color:var(--mm-text);font-size:.9em;line-height:1.55"></div>
+      <div id="analisisCapacidadAlarmas" style="margin-top:10px;display:flex;flex-direction:column;gap:6px;font-size:.85em"></div>
     </div>
   </div>
 
@@ -1218,6 +1234,22 @@ function renderAlegraCliente() {
 let analisisCharts = {};
 let analisisTasa = 0.15; // tasa base de crecimiento (15%)
 
+// ── Capacidad instalada de fermentación (litros) ──
+const CAPACIDAD_2026_L = 5000;   // 7 fermentadores
+const CAPACIDAD_2027_L = 6800;   // ampliación 2027: +1,800 L
+const OCUPACION_BASE_L = 2250;   // fallback: 45% de 5,000 L (si no hay data de planta)
+let analisisOcupacionBaseL = OCUPACION_BASE_L; // se actualiza en renderAnalisis con data real de planta
+
+function capacidadInstalada(anio) { return anio <= 2026 ? CAPACIDAD_2026_L : CAPACIDAD_2027_L; }
+function ocupacionProyectadaL(anio) { return analisisOcupacionBaseL * Math.pow(1 + analisisTasa, anio - 2026); }
+function anioSaturacion(umbral) {
+  // Primer año (>=2027) en que la ocupación proyectada alcanza umbral × capacidad.
+  for (let a = 2027; a <= 2045; a++) {
+    if (ocupacionProyectadaL(a) >= capacidadInstalada(a) * umbral) return a;
+  }
+  return null;
+}
+
 async function initAnalisis() {
   // Asegura que los JSON estén cargados (ya se cargan en paralelo, pero por si acaso)
   if (!resumenAlegra) {
@@ -1261,6 +1293,8 @@ function renderAnalisis() {
     ocupacionCap = plantaData.fermentadores.reduce((s, x) => s + (x.capacidad || 0), 0);
     if (ocupacionCap > 0) ocupacion = Math.round(ocupacionLitros / ocupacionCap * 100);
   }
+  // Base de litros para la proyección de capacidad: real de planta si existe, si no el fallback (2,250 L).
+  if (ocupacionLitros > 0) analisisOcupacionBaseL = ocupacionLitros;
 
   const dependencia = facturado ? (totalConsumidorFinal / facturado) * 100 : 0; // ~48.5%
 
@@ -1295,6 +1329,8 @@ function renderAnalisis() {
   // ── Proyección (controles una sola vez + tabla/gráfica) ──
   renderAnalisisControles();
   renderAnalisisProyeccion(facturado, ingresos);
+  // ── Capacidad instalada y sostenibilidad ──
+  renderAnalisisCapacidad();
 }
 
 function renderAnalisisControles() {
@@ -1470,18 +1506,129 @@ function renderAnalisisProyeccion(facturado, ingresos) {
       plugins: { legend: { labels: { color: '#8c7b6b' } } }
     }
   });
+
+  // Tabla anual con capacidad requerida y ocupación
+  renderAnalisisTablaCapacidad(facturado, ingresos);
+}
+
+function renderAnalisisTablaCapacidad(facturado, ingresos) {
+  const tbl = document.getElementById('analisisTablaCapacidad');
+  if (!tbl) return;
+  const years = [2027, 2028, 2029, 2030];
+  const rows = years.map(y => {
+    const ocup = Math.round(ocupacionProyectadaL(y));
+    const cap = capacidadInstalada(y);
+    const pct = Math.round(ocup / cap * 100);
+    const fac = Math.round(facturado * Math.pow(1 + analisisTasa, y - 2026));
+    const ing = Math.round(ingresos * Math.pow(1 + analisisTasa, y - 2026));
+    return '<tr><td>' + y + '</td><td>$' + (fac / 1e6).toFixed(1) + 'M</td><td>$' + (ing / 1e6).toFixed(1) + 'M</td>' +
+      '<td>' + ocup.toLocaleString('es-CO') + ' L</td><td>' + pct + '%</td></tr>';
+  }).join('');
+  tbl.innerHTML =
+    '<p style="color:var(--mm-dim);font-size:.8em;margin:4px 0">Proyección anual a la tasa seleccionada (' + Math.round(analisisTasa * 100) + '%):</p>' +
+    '<table style="width:100%;border-collapse:collapse;font-size:.85em">' +
+    '<thead><tr style="color:var(--mm-gold);text-align:left">' +
+    '<th>Año</th><th>Facturación</th><th>Ingresos</th><th>Capacidad requerida (L)</th><th>Ocupación %</th>' +
+    '</tr></thead><tbody>' + rows + '</tbody></table>';
+}
+
+function renderAnalisisCapacidad() {
+  const ctx = document.getElementById('chartAnalisisCapacidad');
+  const base = analisisOcupacionBaseL;
+  const sat100 = anioSaturacion(1.0);
+  const maxAnio = sat100 ? sat100 + 2 : 2032;
+  const years = [];
+  for (let a = 2026; a <= maxAnio; a++) years.push(a);
+
+  const capData = years.map(a => capacidadInstalada(a));
+  const ocupData = years.map(a => a === 2026 ? Math.round(base) : Math.round(ocupacionProyectadaL(a)));
+  const umb90 = years.map(a => Math.round(capacidadInstalada(a) * 0.9));
+  const real2026 = years.map(a => a === 2026 ? Math.round(base) : null);
+
+  if (ctx && typeof Chart !== 'undefined') {
+    if (analisisCharts.capacidad) analisisCharts.capacidad.destroy();
+    analisisCharts.capacidad = new Chart(ctx, {
+      type: 'line',
+      data: {
+        labels: years.map(String),
+        datasets: [
+          { type: 'line', label: 'Capacidad máxima', data: capData, borderColor: '#c9685e', backgroundColor: 'rgba(201,104,94,.08)', stepped: 'before', fill: true, pointRadius: 2 },
+          { type: 'bar', label: 'Ocupación real 2026', data: real2026, backgroundColor: '#e8a84c', borderRadius: 3 },
+          { type: 'line', label: 'Ocupación proyectada', data: ocupData, borderColor: '#39d2c0', backgroundColor: 'rgba(57,210,192,.15)', fill: true, tension: 0.25, pointRadius: 3 },
+          { type: 'line', label: 'Umbral 90%', data: umb90, borderColor: '#c62828', borderDash: [6, 4], pointRadius: 0, fill: false }
+        ]
+      },
+      options: {
+        responsive: true, maintainAspectRatio: false,
+        scales: { y: { title: { display: true, text: 'Litros' }, ticks: { callback: v => v.toLocaleString('es-CO') + ' L' } } },
+        plugins: { legend: { labels: { color: '#8c7b6b' } } }
+      }
+    });
+  }
+
+  // Fermentador visual (SVG) con nivel de llenado 2026
+  const ferm = document.getElementById('analisisFermentador');
+  if (ferm) {
+    const pct2026 = Math.min(100, Math.round(base / CAPACIDAD_2026_L * 100));
+    ferm.innerHTML = renderFermentadorSVG(pct2026, '2026 · ' + pct2026 + '%');
+  }
+
+  // Texto dinámico + alarmas
+  const sat75 = anioSaturacion(0.75);
+  const sat85 = anioSaturacion(0.85);
+  const sat90 = anioSaturacion(0.90);
+  const tasaPct = Math.round(analisisTasa * 100);
+
+  const txt = document.getElementById('analisisCapacidadTexto');
+  if (txt) {
+    let msg = 'Con una tasa de crecimiento del <b>' + tasaPct + '%</b> anual y la ampliación a <b>' + CAPACIDAD_2027_L.toLocaleString('es-CO') + ' L</b> en 2027, ';
+    if (sat90) {
+      msg += 'la capacidad instalada soportaría el crecimiento hasta <b>' + sat90 + '</b> (90% de saturación) antes de requerir nueva inversión en fermentadores.';
+    } else {
+      msg += 'la ocupación proyectada no alcanza el 90% de la capacidad en el horizonte analizado.';
+    }
+    txt.innerHTML = msg;
+  }
+
+  const alarms = document.getElementById('analisisCapacidadAlarmas');
+  if (alarms) {
+    const items = [];
+    if (sat75) items.push('<div style="color:#e0a030">⚠️ La ocupación proyectada superará el <b>75%</b> en <b>' + sat75 + '</b>. Recomendación: planificar ampliación de capacidad o subcontratación.</div>');
+    if (sat90) items.push('<div style="color:#c62828">🚨 La ocupación proyectada superará el <b>90%</b> en <b>' + sat90 + '</b>. Recomendación: invertir en nuevos fermentadores o aumentar precios/optimizar mix de productos.</div>');
+    if (sat85) items.push('<div style="color:#39d2c0">🏗️ Recomendación: planificar compra/instalación de nuevos fermentadores o equipos de producción para <b>' + sat85 + '</b>.</div>');
+    // Capacidad ociosa si los próximos 2 años están por debajo del 60%
+    const oc27 = ocupacionProyectadaL(2027), oc28 = ocupacionProyectadaL(2028);
+    if (oc27 < capacidadInstalada(2027) * 0.6 && oc28 < capacidadInstalada(2028) * 0.6) {
+      items.push('<div style="color:#7a9e7a">💡 Capacidad ociosa disponible: evaluar aumentar la explotación de la capacidad instalada (más producción/ventas) antes de invertir en nuevos equipos.</div>');
+    }
+    alarms.innerHTML = items.join('');
+  }
+}
+
+function renderFermentadorSVG(pct, label) {
+  const h = 140, w = 90, bodyH = 110, bodyY = 15;
+  const fillH = Math.round(bodyH * pct / 100);
+  const fillY = bodyY + (bodyH - fillH);
+  return '<svg width="' + w + '" height="' + h + '" viewBox="0 0 ' + w + ' ' + h + '" role="img" aria-label="Fermentador ' + pct + '%">' +
+    '<rect x="15" y="' + bodyY + '" width="60" height="' + bodyH + '" rx="8" fill="none" stroke="#8c7b6b" stroke-width="2"/>' +
+    '<rect x="17" y="' + fillY + '" width="56" height="' + fillH + '" rx="6" fill="#39d2c0" opacity="0.75"/>' +
+    '<rect x="35" y="5" width="20" height="12" rx="3" fill="#8c7b6b"/>' +
+    '<text x="45" y="' + (bodyY + bodyH / 2 + 4) + '" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">' + pct + '%</text>' +
+    '<text x="45" y="' + (h - 4) + '" text-anchor="middle" fill="#8c7b6b" font-size="10">' + label + '</text>' +
+    '</svg>';
 }
 
 function setAnalisisTasa(t) {
   analisisTasa = Math.min(0.5, Math.max(0, t));
   const lbl = document.getElementById('analisisTasaLbl');
   if (lbl) lbl.textContent = Math.round(analisisTasa * 100) + '%';
-  // Re-render solo la proyección
+  // Re-render proyección financiera + capacidad
   const fac = resumenAlegra && resumenAlegra.kpis;
   if (!fac) return;
   const facturado = fac.total_anual || 0;
   const recibos = resumenRecibos && resumenRecibos.kpis ? (resumenRecibos.kpis.total_recibos || 0) : 0;
   renderAnalisisProyeccion(facturado, facturado + recibos);
+  renderAnalisisCapacidad();
 }
 
 // ═══════════════════════════════════════════════════

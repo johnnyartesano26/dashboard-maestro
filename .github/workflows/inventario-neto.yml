@@ -38,6 +38,12 @@ jobs:
           echo "horas=$HORAS" >> "$GITHUB_OUTPUT"
           echo "Ledger antigüedad (último commit): $HORAS horas"
 
+      - name: Actualizar repo antes de generar (working tree limpio)
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main
+
       - name: Generar inventario_neto.json
         env:
           GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
@@ -58,6 +64,5 @@ jobs:
             echo "Sin cambios en inventario_neto.json."
           else
             git commit -m "Auto: inventario neto $(date -u +'%Y-%m-%d %H:%M') UTC"
-            git pull --rebase origin main
             git push
           fi

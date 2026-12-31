@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-31 11:54:02",
+  "generado": "2026-12-31 22:34:40",
   "anio": 2026,
   "kpis": {
-    "total_anual": 613108490,
-    "num_facturas": 4812,
-    "ticket_promedio": 127412
+    "total_anual": 613172490,
+    "num_facturas": 4813,
+    "ticket_promedio": 127399
   },
   "por_mes": {
     "2026-01": {
@@ -52,8 +52,8 @@
       "count": 495
     },
     "2026-12": {
-      "total": 56136895,
-      "count": 465
+      "total": 56200895,
+      "count": 466
     }
   },
   "por_mes_bar": {
@@ -102,8 +102,8 @@
       "count": 444
     },
     "2026-12": {
-      "total": 30972409,
-      "count": 408
+      "total": 31036409,
+      "count": 409
     }
   },
   "por_mes_externo": {
@@ -202,8 +202,8 @@
       "count": 495
     },
     "2026-12": {
-      "total": 55404895,
-      "count": 465
+      "total": 55468895,
+      "count": 466
     }
   },
   "por_mes_domicilio": {
@@ -258,8 +258,8 @@
   },
   "por_estado": {
     "closed": {
-      "total": 514849634,
-      "count": 4635
+      "total": 514913634,
+      "count": 4636
     },
     "draft": {
       "total": 8906280,
@@ -304,8 +304,8 @@
       "unidades": 1885
     },
     "Cerveza Golden Ale - Siempre Viva": {
-      "total": 26070397,
-      "unidades": 1695
+      "total": 26086397,
+      "unidades": 1696
     },
     "Experiencia de cata de cerveza": {
       "total": 25931104,
@@ -415,13 +415,13 @@
       "total": 2271040,
       "unidades": 135
     },
+    "B Botella Golden Ale": {
+      "total": 2259999,
+      "unidades": 146
+    },
     "Cañita Hidromiel": {
       "total": 2229500,
       "unidades": 151
-    },
-    "B Botella Golden Ale": {
-      "total": 2211999,
-      "unidades": 143
     },
     "Jarra Hidromiel": {
       "total": 2189000,
@@ -654,8 +654,8 @@
   },
   "por_cliente": {
     "Consumidor Final": {
-      "total": 297407098,
-      "count": 4206
+      "total": 297471098,
+      "count": 4207
     },
     "JUAN CARLOS ORREGO ZAPATA": {
       "total": 55988099,

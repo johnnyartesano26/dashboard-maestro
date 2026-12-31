@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-31 16:44:28",
+  "generado": "2026-12-31 11:54:02",
   "anio": 2026,
   "kpis": {
-    "total_anual": 623268869,
-    "num_facturas": 4841,
-    "ticket_promedio": 128748
+    "total_anual": 613108490,
+    "num_facturas": 4812,
+    "ticket_promedio": 127412
   },
   "por_mes": {
     "2026-01": {
@@ -12,48 +12,48 @@
       "count": 378
     },
     "2026-02": {
-      "total": 39770027,
-      "count": 400
+      "total": 39604927,
+      "count": 398
     },
     "2026-03": {
-      "total": 59129316,
-      "count": 415
+      "total": 57951175,
+      "count": 412
     },
     "2026-04": {
-      "total": 44418093,
-      "count": 385
+      "total": 44183594,
+      "count": 380
     },
     "2026-05": {
-      "total": 51296275,
-      "count": 364
+      "total": 51107545,
+      "count": 358
     },
     "2026-06": {
-      "total": 51403562,
-      "count": 337
+      "total": 45370070,
+      "count": 332
     },
     "2026-07": {
-      "total": 44506381,
-      "count": 347
+      "total": 42751499,
+      "count": 345
     },
     "2026-08": {
-      "total": 53454543,
-      "count": 433
+      "total": 53341123,
+      "count": 430
     },
     "2026-09": {
       "total": 58554047,
       "count": 418
     },
     "2026-10": {
-      "total": 53730434,
-      "count": 402
+      "total": 53720319,
+      "count": 401
     },
     "2026-11": {
-      "total": 66476809,
-      "count": 496
+      "total": 66434809,
+      "count": 495
     },
     "2026-12": {
-      "total": 56576895,
-      "count": 466
+      "total": 56136895,
+      "count": 465
     }
   },
   "por_mes_bar": {
@@ -62,32 +62,32 @@
       "count": 332
     },
     "2026-02": {
-      "total": 25385656,
-      "count": 371
+      "total": 25220556,
+      "count": 369
     },
     "2026-03": {
-      "total": 22853742,
-      "count": 356
+      "total": 22810742,
+      "count": 354
     },
     "2026-04": {
-      "total": 24287333,
-      "count": 358
+      "total": 24073334,
+      "count": 354
     },
     "2026-05": {
-      "total": 22845845,
-      "count": 322
+      "total": 22732845,
+      "count": 319
     },
     "2026-06": {
-      "total": 20301636,
-      "count": 283
+      "total": 20156636,
+      "count": 282
     },
     "2026-07": {
       "total": 22663778,
       "count": 291
     },
     "2026-08": {
-      "total": 27278107,
-      "count": 370
+      "total": 27186107,
+      "count": 368
     },
     "2026-09": {
       "total": 27028389,
@@ -98,12 +98,12 @@
       "count": 328
     },
     "2026-11": {
-      "total": 29519687,
-      "count": 445
+      "total": 29477687,
+      "count": 444
     },
     "2026-12": {
-      "total": 31412409,
-      "count": 409
+      "total": 30972409,
+      "count": 408
     }
   },
   "por_mes_externo": {
@@ -116,36 +116,36 @@
       "count": 29
     },
     "2026-03": {
-      "total": 36275574,
-      "count": 59
+      "total": 35140433,
+      "count": 58
     },
     "2026-04": {
-      "total": 20130760,
-      "count": 27
+      "total": 20110260,
+      "count": 26
     },
     "2026-05": {
-      "total": 28450430,
-      "count": 42
+      "total": 28374700,
+      "count": 39
     },
     "2026-06": {
-      "total": 31101926,
-      "count": 54
+      "total": 25213434,
+      "count": 50
     },
     "2026-07": {
-      "total": 21842603,
-      "count": 56
+      "total": 20087721,
+      "count": 54
     },
     "2026-08": {
-      "total": 26176436,
-      "count": 63
+      "total": 26155016,
+      "count": 62
     },
     "2026-09": {
       "total": 31525658,
       "count": 61
     },
     "2026-10": {
-      "total": 30412390,
-      "count": 74
+      "total": 30402275,
+      "count": 73
     },
     "2026-11": {
       "total": 36957122,
@@ -162,48 +162,48 @@
       "count": 378
     },
     "2026-02": {
-      "total": 39443027,
-      "count": 400
+      "total": 39277927,
+      "count": 398
     },
     "2026-03": {
-      "total": 58373316,
-      "count": 415
+      "total": 57195175,
+      "count": 412
     },
     "2026-04": {
-      "total": 44132093,
-      "count": 385
+      "total": 43897594,
+      "count": 380
     },
     "2026-05": {
-      "total": 50822275,
-      "count": 364
+      "total": 50633545,
+      "count": 358
     },
     "2026-06": {
-      "total": 50849562,
-      "count": 337
+      "total": 44816070,
+      "count": 332
     },
     "2026-07": {
-      "total": 43931381,
-      "count": 347
+      "total": 42176499,
+      "count": 345
     },
     "2026-08": {
-      "total": 52874543,
-      "count": 433
+      "total": 52761123,
+      "count": 430
     },
     "2026-09": {
       "total": 57994547,
       "count": 418
     },
     "2026-10": {
-      "total": 52830934,
-      "count": 402
+      "total": 52820819,
+      "count": 401
     },
     "2026-11": {
-      "total": 65888309,
-      "count": 496
+      "total": 65846309,
+      "count": 495
     },
     "2026-12": {
-      "total": 55844895,
-      "count": 466
+      "total": 55404895,
+      "count": 465
     }
   },
   "por_mes_domicilio": {
@@ -654,16 +654,16 @@
   },
   "por_cliente": {
     "Consumidor Final": {
-      "total": 298661197,
-      "count": 4222
+      "total": 297407098,
+      "count": 4206
     },
     "JUAN CARLOS ORREGO ZAPATA": {
-      "total": 57531964,
-      "count": 54
+      "total": 55988099,
+      "count": 52
     },
     "INVERSIONES LATINERIA S.A.S": {
-      "total": 35650673,
-      "count": 11
+      "total": 30564434,
+      "count": 10
     },
     "Caja de Compensación Familiar de Antioquia - Comfama": {
       "total": 25801104,
@@ -701,21 +701,21 @@
       "total": 6558342,
       "count": 21
     },
-    "Martin La Vendimia Emilio Jaramillo Marín": {
-      "total": 6362596,
-      "count": 13
-    },
     "SELMA MED S.A.S": {
       "total": 6297520,
       "count": 6
+    },
+    "Martin La Vendimia Emilio Jaramillo Marín": {
+      "total": 5850796,
+      "count": 12
     },
     "MARTHA ELENA  (Punta Arena) PERDOMO JIMENEZ": {
       "total": 5607501,
       "count": 16
     },
     "INVERSIONES PULSO S.A.S": {
-      "total": 4485097,
-      "count": 6
+      "total": 3349956,
+      "count": 5
     },
     "Manuel Felipe  Hernandez Gallego": {
       "total": 3090636,
@@ -905,10 +905,6 @@
       "total": 758280,
       "count": 2
     },
-    "Cindy Lorena (Lorepa) Alzate Arbeláez": {
-      "total": 755650,
-      "count": 3
-    },
     "PROYECTO CAFE SAS": {
       "total": 752280,
       "count": 2
@@ -919,10 +915,6 @@
     },
     "BEDOYA CASTRILLON WBEIMAR": {
       "total": 726098,
-      "count": 3
-    },
-    "CASA CULTURAL LA TRILLA": {
-      "total": 723511,
       "count": 3
     },
     "BOHORQUEZ ARREDONDO CRISTIAN DANILO": {
@@ -981,12 +973,20 @@
       "total": 509520,
       "count": 2
     },
+    "Cindy Lorena (Lorepa) Alzate Arbeláez": {
+      "total": 506940,
+      "count": 2
+    },
     "Buena Birra Social Club S.A.S": {
       "total": 499800,
       "count": 1
     },
     "Hugo Albeiro Caro Morales": {
       "total": 497660,
+      "count": 2
+    },
+    "CASA CULTURAL LA TRILLA": {
+      "total": 470751,
       "count": 2
     },
     "Dataware Sistemas": {
@@ -1089,24 +1089,16 @@
       "total": 90920,
       "count": 1
     },
-    "Johnny Anderle Guerrero Bucheli": {
-      "total": 82380,
-      "count": 3
-    },
-    "A.I.C.": {
-      "total": 75730,
-      "count": 3
-    },
     "Sotelcom": {
       "total": 73204,
       "count": 1
     },
-    "MAURICIO ESTEBAN MUÑOZ GARCIA": {
-      "total": 40460,
+    "Johnny Anderle Guerrero Bucheli": {
+      "total": 51765,
       "count": 1
     },
-    "ADHESIVOS GRAFICOS SAS": {
-      "total": 21420,
+    "MAURICIO ESTEBAN MUÑOZ GARCIA": {
+      "total": 40460,
       "count": 1
     }
   }

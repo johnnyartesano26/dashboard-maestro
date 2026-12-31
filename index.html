@@ -309,6 +309,7 @@
       <div><strong style="color: var(--mm-green); font-size: 1.3em;" id="heroAvance">--</strong><br><span style="color: var(--mm-dim)">Avance Meta</span></div>
       <div><strong style="color: var(--mm-green); font-size: 1.3em;" id="heroPeriodo">--</strong><br><span style="color: var(--mm-dim)">Período Actual</span></div>
     </div>
+    <div id="metaProyeccionBadge" style="margin-top:12px;font-size:.78em;color:var(--mm-green)"></div>
   </div>
 
   <div class="summary-section" id="summaryCards">
@@ -645,6 +646,8 @@ function copiarSync() {
     <div class="kpi"><div class="val green" id="aTotal">—</div><div class="lab">Total facturado</div></div>
     <div class="kpi"><div class="val cyan" id="aFacturas">—</div><div class="lab">Facturas</div></div>
     <div class="kpi"><div class="val blue" id="aTicket">—</div><div class="lab">Ticket promedio</div></div>
+    <div class="kpi"><div class="val cyan" id="aRecibos">—</div><div class="lab">Recibos de caja</div></div>
+    <div class="kpi"><div class="val green" id="aIngresosTotales">—</div><div class="lab">Ingresos totales</div></div>
     <div class="kpi"><div class="val yellow" id="aMeta">—</div><div class="lab" id="aMetaLab">Meta anual</div></div>
     <div class="kpi"><div class="val green" id="aAvance">—</div><div class="lab" id="aAvanceLab">Avance</div></div>
   </div>
@@ -652,6 +655,10 @@ function copiarSync() {
     <div class="card full">
       <h2>📈 Facturación mensual <span id="aMesRange" style="font-size:.7em;color:var(--mm-dim);font-weight:400"></span></h2>
       <canvas id="chartAlegraMes"></canvas>
+    </div>
+    <div class="card full">
+      <h2>🧾 Recibos de caja <span style="font-size:.7em;color:var(--mm-dim);font-weight:400">(ingresos de contado sin factura)</span></h2>
+      <canvas id="chartAlegraRecibos"></canvas>
     </div>
     <div class="card">
       <h2>🍺 Ventas por producto</h2>
@@ -933,6 +940,7 @@ function switchTab(name) {
 // ═══════════════════════════════════════════════════
 let alegraCharts = {};
 let resumenAlegra = null;
+let resumenRecibos = null;
 
 // Cifras principales del Resumen General, tomadas de Alegra (al día) con
 // fallback al consolidado de Google Sheets (clientes_mensuales.json).
@@ -950,10 +958,53 @@ function resumenPrincipal() {
   };
 }
 
+// ─────────────────────────────────────────────────────
+// META ANUAL — dos fuentes, en este orden:
+//   1) Explícita en catalogo.json (metas_anuales[anio]).
+//   2) Derivada por crecimiento (Opción 1 recomendada):
+//        Meta(anio) = Total Facturado(anio_base) * (1 + tasa)
+//      Se aplica al año inmediatamente posterior al base.
+//      La tasa vive en config_crecimiento.tasa_2027 (NO en el HTML).
+// ─────────────────────────────────────────────────────
+function facturadoAnioBase() {
+  const cfg = catalogoData && catalogoData.config_crecimiento;
+  if (!cfg) return null;
+  const base = Number(cfg.anio_base);
+  // Fuente preferida: total anual real de Alegra si corresponde al año base
+  if (resumenAlegra && Number(resumenAlegra.anio) === base && resumenAlegra.kpis && resumenAlegra.kpis.total_anual) {
+    return resumenAlegra.kpis.total_anual;
+  }
+  // Fallback: valor de cierre fijado en config para cuando el resumen
+  // de Alegra ya apunte al año siguiente (se actualiza una vez al año)
+  return (cfg.facturado_cierre != null) ? Number(cfg.facturado_cierre) : null;
+}
+
 function metaAnual(anio) {
   const m = catalogoData && catalogoData.metas_anuales;
   const v = m ? m[String(anio)] : null;
-  return (v === null || v === undefined) ? null : Number(v);
+  const explicita = (v === null || v === undefined || v === '') ? null : Number(v);
+  if (explicita && explicita > 0) return explicita;
+
+  const cfg = catalogoData && catalogoData.config_crecimiento;
+  if (cfg && cfg.tasa_2027 != null && Number(anio) === Number(cfg.anio_base) + 1) {
+    const base = facturadoAnioBase();
+    if (base) return Math.round(base * (1 + Number(cfg.tasa_2027)));
+  }
+  return null;
+}
+
+// Badge de proyección: "Meta 2027 proyectada: $X (crecimiento Y%)"
+function renderMetaProyeccion() {
+  const el = document.getElementById('metaProyeccionBadge');
+  if (!el) return;
+  const cfg = catalogoData && catalogoData.config_crecimiento;
+  const anioActual = (resumenAlegra && resumenAlegra.anio) || new Date().getFullYear();
+  const anioProy = Number(anioActual) + 1;
+  if (!cfg || cfg.tasa_2027 == null) { el.textContent = ''; return; }
+  const metaProy = metaAnual(anioProy);
+  if (!metaProy) { el.textContent = ''; return; }
+  const tasaPct = (Number(cfg.tasa_2027) * 100).toFixed(0);
+  el.textContent = 'Meta ' + anioProy + ' proyectada: $' + (metaProy / 1e6).toFixed(1) + 'M (crecimiento ' + tasaPct + '%)';
 }
 
 async function initAlegra() {
@@ -964,18 +1015,30 @@ async function initAlegra() {
       resumenAlegra = await r.json();
     } catch (e) { console.warn('resumen_alegra.json:', e); resumenAlegra = null; }
   }
+  if (!resumenRecibos) {
+    try {
+      const r = await fetch('data/resumen_recibos.json');
+      if (!r.ok) throw new Error(r.status);
+      resumenRecibos = await r.json();
+    } catch (e) { console.warn('resumen_recibos.json:', e); resumenRecibos = null; }
+  }
   renderAlegraKPIs();
   renderAlegraMensual();
+  renderAlegraRecibos();
   renderAlegraProducto();
   renderAlegraCliente();
 }
 
 function renderAlegraKPIs() {
   const k = resumenAlegra && resumenAlegra.kpis;
+  const kr = resumenRecibos && resumenRecibos.kpis;
   const set = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
   set('aTotal', k ? '$' + (k.total_anual / 1e6).toFixed(1) + 'M' : '—');
   set('aFacturas', k ? k.num_facturas.toLocaleString('es-CO') : '—');
   set('aTicket', k ? '$' + k.ticket_promedio.toLocaleString('es-CO') : '—');
+  set('aRecibos', kr ? '$' + (kr.total_recibos / 1e6).toFixed(1) + 'M' : '—');
+  const totalIngresos = (k ? k.total_anual : 0) + (kr ? kr.total_recibos : 0);
+  set('aIngresosTotales', (k || kr) ? '$' + (totalIngresos / 1e6).toFixed(1) + 'M' : '—');
   const anio = resumenAlegra && resumenAlegra.anio;
   const meta = metaAnual(anio);
   if (meta) {
@@ -1027,6 +1090,26 @@ function renderAlegraMensual() {
         y1: { position: 'right', ticks: { callback: v => '$' + (v / 1e6).toFixed(1) + 'M' }, grid: { display: false } }
       },
       plugins: { legend: { display: true, labels: { color: '#8c7b6b' } } }
+    }
+  });
+}
+
+function renderAlegraRecibos() {
+  const ctx = document.getElementById('chartAlegraRecibos');
+  if (!ctx || typeof Chart === 'undefined') return;
+  if (alegraCharts.recibos) alegraCharts.recibos.destroy();
+  const meses = resumenRecibos ? Object.keys(resumenRecibos.por_mes || {}) : [];
+  const labels = meses.map(k => MESES_CORTO[parseInt(k.slice(5), 10) - 1]);
+  const data = meses.map(k => resumenRecibos.por_mes[k].total);
+  alegraCharts.recibos = new Chart(ctx, {
+    type: 'bar',
+    data: { labels, datasets: [{ label: 'Recibos de caja', data, backgroundColor: '#39d2c0', borderRadius: 4 }] },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      scales: {
+        y: { position: 'left', ticks: { callback: v => '$' + (v / 1e6).toFixed(1) + 'M' } }
+      },
+      plugins: { legend: { display: false } }
     }
   });
 }
@@ -1176,6 +1259,9 @@ window.onload = async function() {
       .catch(() => null),
     fetch('data/resumen_alegra.json')
       .then(r => r.ok ? r.json() : Promise.reject('HTTP '+r.status))
+      .catch(() => null),
+    fetch('data/resumen_recibos.json')
+      .then(r => r.ok ? r.json() : Promise.reject('HTTP '+r.status))
       .catch(() => null)
   ]);
 
@@ -1257,6 +1343,9 @@ window.onload = async function() {
   // 4.6 Procesar resumen Alegra (para metas anuales y % avance)
   if (results[5] && results[5].status === 'fulfilled' && results[5].value) {
     resumenAlegra = results[5].value;
+  }
+  if (results[6] && results[6].status === 'fulfilled' && results[6].value) {
+    resumenRecibos = results[6].value;
   }
 
   // 4.5b Actualizar etiquetas dinámicas (título, rangos de meses)
@@ -1658,6 +1747,7 @@ function updateHeroBanner() {
       aEl.textContent = '--';
     }
   }
+  renderMetaProyeccion();
 }
 
 // ═══════════════════════════════════════════════════

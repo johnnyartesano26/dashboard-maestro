@@ -3,7 +3,12 @@
   "actualizado": "2026-12-31",
   "metas_anuales": {
     "2026": 527000000,
-    "2027": 1600000000
+    "2027": null
+  },
+  "config_crecimiento": {
+    "anio_base": 2026,
+    "tasa_2027": 0.15,
+    "facturado_cierre": null
   },
   "periodos": [
     {

@@ -278,6 +278,7 @@
     <button class="tab-btn" data-tab="inventario" onclick="switchTab('inventario')">🍺 Inventario</button>
     <button class="tab-btn" data-tab="ventas" onclick="switchTab('ventas')">💰 Ventas</button>
     <button class="tab-btn" data-tab="alegra" onclick="switchTab('alegra')">📈 Gráficas Alegra</button>
+    <button class="tab-btn" data-tab="analisis" onclick="switchTab('analisis')">📊 Análisis y Proyección</button>
     <button class="tab-btn" data-tab="clientes" onclick="switchTab('clientes')">👥 Análisis de Clientes</button>
     <button class="tab-btn" data-tab="notascredito" onclick="switchTab('notascredito')">📝 Notas Crédito</button>
   </div>
@@ -674,6 +675,60 @@ function copiarSync() {
   </p>
 </div>
 
+<!-- ═══════════════ TAB: ANÁLISIS Y PROYECCIÓN ═══════════════ -->
+<div class="tab-content" id="tab-analisis">
+  <div class="kpi-row" id="kpiAnalisis">
+    <!-- Se llena dinámicamente en renderAnalisis() -->
+  </div>
+
+  <div class="grid">
+    <div class="card full">
+      <h2>📈 Estacionalidad — Facturación vs Recibos de caja <span style="font-size:.7em;color:var(--mm-dim);font-weight:400">mensual 2026</span></h2>
+      <canvas id="chartAnalisisEstacionalidad"></canvas>
+      <p style="color:var(--mm-dim);font-size:.82em;margin-top:10px" id="analisisEstacionalidadNota">
+        Noviembre es el pico de facturación electrónica; Abril y Diciembre son los picos de contado. Agosto-Septiembre muestran caída en ambos canales, sugiriendo oportunidad de campaña.
+      </p>
+    </div>
+
+    <div class="card full">
+      <h2>🧱 Ingresos totales por mes <span style="font-size:.7em;color:var(--mm-dim);font-weight:400">facturación + recibos</span></h2>
+      <canvas id="chartAnalisisIngresosMes"></canvas>
+    </div>
+
+    <div class="card">
+      <h2>🍺 Top 5 productos</h2>
+      <canvas id="chartAnalisisProductos"></canvas>
+    </div>
+
+    <div class="card">
+      <h2>🧾 Concentración de facturación</h2>
+      <canvas id="chartAnalisisConcentracion"></canvas>
+      <p style="color:var(--mm-dim);font-size:.82em;margin-top:10px" id="analisisDependencia"></p>
+    </div>
+
+    <div class="card full">
+      <h2>👥 Top 10 clientes B2B <span style="font-size:.7em;color:var(--mm-dim);font-weight:400">(sin Consumidor Final)</span></h2>
+      <canvas id="chartAnalisisClientes"></canvas>
+    </div>
+
+    <div class="card full">
+      <h2>🔮 Proyección 2027–2029</h2>
+      <p style="color:var(--mm-dim);font-size:.82em;margin-bottom:10px">
+        Basada en facturación real 2026 ($613.1M, solo <code>closed</code>+<code>open</code>) y en ingresos totales ($807.0M = facturación + recibos de caja). Tasa compuesta anual.
+      </p>
+      <div id="analisisEscenarios" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px">
+        <!-- Escenarios y slider se llenan en renderAnalisis() -->
+      </div>
+      <div id="analisisTablaProyeccion" style="overflow-x:auto"></div>
+      <canvas id="chartAnalisisProyeccion" style="margin-top:14px"></canvas>
+    </div>
+  </div>
+
+  <p style="color:var(--mm-dim);font-size:.78em;margin-top:14px;text-align:center">
+    Análisis consolidado a partir de resumen_alegra.json y resumen_recibos.json · Meta 2026 pendiente de actualizar a $764.3M cuando se integre el histórico 2025.
+  </p>
+</div>
+
 <!-- ═══════════════ TAB: ANALISIS DE CLIENTES ═══════════════ -->
 <div class="tab-content" id="tab-clientes">
   <iframe src="agenda-clientes.html" style="width:100%;height:calc(100vh - 150px);border:none;border-radius:8px" title="Análisis de Clientes"></iframe>
@@ -824,7 +879,7 @@ let allData = [];
 let filtered = [];
 let factCharts = {};
 let overviewCharts = {};
-let TAB_STATE = { facturacion: false, inventario: false, resumen: true, ventas: false, alegra: false, clientes: false, notascredito: false, conciliacion: false };
+let TAB_STATE = { facturacion: false, inventario: false, resumen: true, ventas: false, alegra: false, analisis: false, clientes: false, notascredito: false, conciliacion: false };
 const NC_BRIDGE = 'http://localhost:5001';
 let totalFacturasConsolidado = 0;
 let totalClientesConsolidado = 0;
@@ -921,6 +976,10 @@ function switchTab(name) {
     TAB_STATE.alegra = true;
     initAlegra();
   }
+  if (name === 'analisis' && !TAB_STATE.analisis) {
+    TAB_STATE.analisis = true;
+    initAnalisis();
+  }
   if (name === 'clientes' && !TAB_STATE.clientes) {
     TAB_STATE.clientes = true;
   }
@@ -965,6 +1024,9 @@ function resumenPrincipal() {
 //        Meta(anio) = Total Facturado(anio_base) * (1 + tasa)
 //      Se aplica al año inmediatamente posterior al base.
 //      La tasa vive en config_crecimiento.tasa_2027 (NO en el HTML).
+// NOTA: metas_anuales.2026 se deja en $527M por ahora (no en $764.3M) hasta
+// integrar el histórico 2025. La base de proyección 2027 usa el facturado real
+// auditable de Alegra (kpis.total_anual, closed+open), NO facturado_cierre.
 // ─────────────────────────────────────────────────────
 function facturadoAnioBase() {
   const cfg = catalogoData && catalogoData.config_crecimiento;
@@ -1148,6 +1210,278 @@ function renderAlegraCliente() {
       plugins: { legend: { display: false } }
     }
   });
+}
+
+// ═══════════════════════════════════════════════════
+// ANÁLISIS Y PROYECCIÓN (consolida Alegra + recibos + planta)
+// ═══════════════════════════════════════════════════
+let analisisCharts = {};
+let analisisTasa = 0.15; // tasa base de crecimiento (15%)
+
+async function initAnalisis() {
+  // Asegura que los JSON estén cargados (ya se cargan en paralelo, pero por si acaso)
+  if (!resumenAlegra) {
+    try {
+      const r = await fetch('data/resumen_alegra.json');
+      if (r.ok) resumenAlegra = await r.json();
+    } catch (e) { console.warn('resumen_alegra.json:', e); }
+  }
+  if (!resumenRecibos) {
+    try {
+      const r = await fetch('data/resumen_recibos.json');
+      if (r.ok) resumenRecibos = await r.json();
+    } catch (e) { console.warn('resumen_recibos.json:', e); }
+  }
+  renderAnalisis();
+}
+
+function renderAnalisis() {
+  const fac = resumenAlegra && resumenAlegra.kpis;
+  const rec = resumenRecibos && resumenRecibos.kpis;
+  if (!fac) return; // sin datos de facturación no hay nada que analizar
+
+  const facturado = fac.total_anual || 0;                       // $613.1M (closed+open)
+  const recibos = rec ? (rec.total_recibos || 0) : 0;           // $193.9M
+  const ingresos = facturado + recibos;                         // $807.0M
+  const numFacturas = fac.num_facturas || 0;                    // 4812
+  const numRecibos = rec ? (rec.num_recibos || 0) : 0;          // 740
+
+  const porCliente = resumenAlegra.por_cliente || {};
+  const clientesB2B = Object.entries(porCliente).filter(([n]) => n !== 'Consumidor Final');
+  const clientesActivos = clientesB2B.length;                   // 111
+  const totalConsumidorFinal = (porCliente['Consumidor Final'] || {}).total || 0;
+
+  const ticketFactura = numFacturas ? Math.round(facturado / numFacturas) : 0;
+  const ticketRecibo = numRecibos ? Math.round(recibos / numRecibos) : 0;
+
+  // Ocupación de fermentadores desde la data de planta (madremonte-dashboard)
+  let ocupacion = null, ocupacionLitros = 0, ocupacionCap = 0;
+  if (plantaData && plantaData.fermentadores && plantaData.fermentadores.length) {
+    ocupacionLitros = plantaData.fermentadores.reduce((s, x) => s + (x.litros || 0), 0);
+    ocupacionCap = plantaData.fermentadores.reduce((s, x) => s + (x.capacidad || 0), 0);
+    if (ocupacionCap > 0) ocupacion = Math.round(ocupacionLitros / ocupacionCap * 100);
+  }
+
+  const dependencia = facturado ? (totalConsumidorFinal / facturado) * 100 : 0; // ~48.5%
+
+  // ── KPIs ──
+  const kpiRow = document.getElementById('kpiAnalisis');
+  if (kpiRow) {
+    const kpis = [
+      ['Facturación electrónica 2026', '$' + (facturado / 1e6).toFixed(1) + 'M', 'green'],
+      ['Recibos de caja 2026', '$' + (recibos / 1e6).toFixed(1) + 'M', 'cyan'],
+      ['Ingresos totales 2026', '$' + (ingresos / 1e6).toFixed(1) + 'M', 'gold'],
+      ['Clientes activos', clientesActivos, 'blue'],
+      ['Ticket prom. factura', '$' + ticketFactura.toLocaleString('es-CO'), 'yellow'],
+      ['Ticket prom. recibo', '$' + ticketRecibo.toLocaleString('es-CO'), 'cyan'],
+      ['Ocupación fermentadores', ocupacion !== null ? ocupacion + '%' : '—', 'green'],
+      ['Dependencia Cons. Final', dependencia.toFixed(1) + '%', 'yellow'],
+    ];
+    kpiRow.innerHTML = kpis.map(([lab, val, col]) =>
+      '<div class="kpi"><div class="val ' + col + '">' + val + '</div><div class="lab">' + lab + '</div></div>'
+    ).join('');
+  }
+
+  // ── Estacionalidad (líneas: facturación vs recibos) ──
+  renderAnalisisEstacionalidad();
+  // ── Ingresos por mes (barras apiladas) ──
+  renderAnalisisIngresosMes();
+  // ── Top productos ──
+  renderAnalisisProductos();
+  // ── Concentración (dona) ──
+  renderAnalisisConcentracion(totalConsumidorFinal, facturado, dependencia);
+  // ── Top clientes B2B ──
+  renderAnalisisClientes(clientesB2B);
+  // ── Proyección (controles una sola vez + tabla/gráfica) ──
+  renderAnalisisControles();
+  renderAnalisisProyeccion(facturado, ingresos);
+}
+
+function renderAnalisisControles() {
+  const cont = document.getElementById('analisisEscenarios');
+  if (!cont) return;
+  const esc = [['Conservador', 0.08], ['Base', 0.15], ['Optimista', 0.20]];
+  cont.innerHTML = esc.map(([n, t]) =>
+    '<button class="tab-btn" style="font-size:.82em;padding:6px 14px" onclick="setAnalisisTasa(' + t + ')">' + n + ' (' + Math.round(t * 100) + '%)</button>'
+  ).join('') +
+    '<label style="color:var(--mm-dim);font-size:.82em;margin-left:6px">Tasa: <b id="analisisTasaLbl">' + Math.round(analisisTasa * 100) + '%</b></label>' +
+    '<input type="range" min="0" max="50" step="1" value="' + Math.round(analisisTasa * 100) + '" style="flex:1;min-width:160px" oninput="setAnalisisTasa(this.value/100)">';
+}
+
+const MESES_CORTO_FULL = ['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+function analisisMesesKeys() {
+  // Unión ordenada de los meses de facturación y recibos (YYYY-MM)
+  const s = new Set();
+  if (resumenAlegra && resumenAlegra.por_mes) Object.keys(resumenAlegra.por_mes).forEach(k => s.add(k));
+  if (resumenRecibos && resumenRecibos.por_mes) Object.keys(resumenRecibos.por_mes).forEach(k => s.add(k));
+  return [...s].sort();
+}
+
+function renderAnalisisEstacionalidad() {
+  const ctx = document.getElementById('chartAnalisisEstacionalidad');
+  if (!ctx || typeof Chart === 'undefined') return;
+  if (analisisCharts.estacionalidad) analisisCharts.estacionalidad.destroy();
+  const meses = analisisMesesKeys();
+  const labels = meses.map(k => MESES_CORTO_FULL[parseInt(k.slice(5), 10) - 1]);
+  const facData = meses.map(k => resumenAlegra && resumenAlegra.por_mes[k] ? resumenAlegra.por_mes[k].total : 0);
+  const recData = meses.map(k => resumenRecibos && resumenRecibos.por_mes[k] ? resumenRecibos.por_mes[k].total : 0);
+  analisisCharts.estacionalidad = new Chart(ctx, {
+    type: 'line',
+    data: {
+      labels,
+      datasets: [
+        { label: 'Facturación', data: facData, borderColor: '#c88a3d', backgroundColor: '#c88a3d', tension: 0.3, pointRadius: 3 },
+        { label: 'Recibos de caja', data: recData, borderColor: '#39d2c0', backgroundColor: '#39d2c0', tension: 0.3, pointRadius: 3 }
+      ]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      scales: { y: { ticks: { callback: v => '$' + (v / 1e6).toFixed(1) + 'M' } } },
+      plugins: { legend: { labels: { color: '#8c7b6b' } } }
+    }
+  });
+}
+
+function renderAnalisisIngresosMes() {
+  const ctx = document.getElementById('chartAnalisisIngresosMes');
+  if (!ctx || typeof Chart === 'undefined') return;
+  if (analisisCharts.ingresosMes) analisisCharts.ingresosMes.destroy();
+  const meses = analisisMesesKeys();
+  const labels = meses.map(k => MESES_CORTO_FULL[parseInt(k.slice(5), 10) - 1]);
+  const facData = meses.map(k => resumenAlegra && resumenAlegra.por_mes[k] ? resumenAlegra.por_mes[k].total : 0);
+  const recData = meses.map(k => resumenRecibos && resumenRecibos.por_mes[k] ? resumenRecibos.por_mes[k].total : 0);
+  analisisCharts.ingresosMes = new Chart(ctx, {
+    type: 'bar',
+    data: {
+      labels,
+      datasets: [
+        { label: 'Facturación', data: facData, backgroundColor: '#c88a3d', borderRadius: 3 },
+        { label: 'Recibos de caja', data: recData, backgroundColor: '#39d2c0', borderRadius: 3 }
+      ]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      scales: { x: { stacked: true }, y: { stacked: true, ticks: { callback: v => '$' + (v / 1e6).toFixed(1) + 'M' } } },
+      plugins: { legend: { labels: { color: '#8c7b6b' } } }
+    }
+  });
+}
+
+function renderAnalisisProductos() {
+  const ctx = document.getElementById('chartAnalisisProductos');
+  if (!ctx || typeof Chart === 'undefined') return;
+  if (analisisCharts.productos) analisisCharts.productos.destroy();
+  const prod = Object.entries(resumenAlegra && resumenAlegra.por_producto ? resumenAlegra.por_producto : {})
+    .sort((a, b) => b[1].total - a[1].total).slice(0, 5);
+  const labels = prod.map(p => p[0].length > 26 ? p[0].slice(0, 26) + '…' : p[0]);
+  const data = prod.map(p => p[1].total);
+  analisisCharts.productos = new Chart(ctx, {
+    type: 'bar',
+    data: { labels, datasets: [{ label: 'Ventas $', data, backgroundColor: '#7a9e7a', borderRadius: 4 }] },
+    options: {
+      indexAxis: 'y', responsive: true, maintainAspectRatio: false,
+      scales: { x: { ticks: { callback: v => '$' + (v / 1e6).toFixed(1) + 'M' } } },
+      plugins: { legend: { display: false } }
+    }
+  });
+}
+
+function renderAnalisisConcentracion(totalCF, facturado, dependencia) {
+  const ctx = document.getElementById('chartAnalisisConcentracion');
+  if (ctx && typeof Chart !== 'undefined') {
+    if (analisisCharts.concentracion) analisisCharts.concentracion.destroy();
+    const b2b = facturado - totalCF;
+    analisisCharts.concentracion = new Chart(ctx, {
+      type: 'doughnut',
+      data: {
+        labels: ['Consumidor Final', 'B2B / corporativos'],
+        datasets: [{ data: [totalCF, b2b], backgroundColor: ['#c88a3d', '#39d2c0'], borderWidth: 0 }]
+      },
+      options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: { legend: { position: 'bottom', labels: { color: '#8c7b6b' } } }
+      }
+    });
+  }
+  const el = document.getElementById('analisisDependencia');
+  if (el) {
+    const riesgo = dependencia > 60;
+    el.innerHTML = 'Dependencia de Consumidor Final: <b>' + dependencia.toFixed(1) + '%</b>' +
+      (riesgo
+        ? '<br><span style="color:#c62828">⚠️ Riesgo de concentración; considerar estrategia de fidelización B2B.</span>'
+        : '<br><span style="color:#7a9e7a">Concentración dentro de rango aceptable (&lt;60%).</span>');
+  }
+}
+
+function renderAnalisisClientes(clientesB2B) {
+  const ctx = document.getElementById('chartAnalisisClientes');
+  if (!ctx || typeof Chart === 'undefined') return;
+  if (analisisCharts.clientes) analisisCharts.clientes.destroy();
+  const top = clientesB2B.slice(0, 10);
+  const labels = top.map(c => c[0].length > 24 ? c[0].slice(0, 24) + '…' : c[0]);
+  const data = top.map(c => c[1].total);
+  analisisCharts.clientes = new Chart(ctx, {
+    type: 'bar',
+    data: { labels, datasets: [{ label: 'Facturado $', data, backgroundColor: '#e8a84c', borderRadius: 4 }] },
+    options: {
+      indexAxis: 'y', responsive: true, maintainAspectRatio: false,
+      scales: { x: { ticks: { callback: v => '$' + (v / 1e6).toFixed(1) + 'M' } } },
+      plugins: { legend: { display: false } }
+    }
+  });
+}
+
+function renderAnalisisProyeccion(facturado, ingresos) {
+  // Tabla de escenarios para 2027
+  const tbl = document.getElementById('analisisTablaProyeccion');
+  if (tbl) {
+    const rows = [[0.08, 'Conservador'], [0.15, 'Base'], [0.20, 'Optimista']].map(([t, n]) => {
+      const f27 = facturado * (1 + t);
+      const i27 = ingresos * (1 + t);
+      return '<tr><td>' + n + '</td><td>' + Math.round(t * 100) + '%</td>' +
+        '<td>$' + (f27 / 1e6).toFixed(1) + 'M</td><td>$' + (i27 / 1e6).toFixed(1) + 'M</td></tr>';
+    }).join('');
+    tbl.innerHTML =
+      '<table style="width:100%;border-collapse:collapse;font-size:.85em">' +
+      '<thead><tr style="color:var(--mm-gold);text-align:left">' +
+      '<th>Escenario</th><th>Tasa</th><th>Meta 2027 (Facturación)</th><th>Meta 2027 (Ingresos totales)</th>' +
+      '</tr></thead><tbody>' + rows + '</tbody></table>';
+  }
+
+  // Gráfica de proyección 2027-2029 (tasa compuesta según slider)
+  const ctx = document.getElementById('chartAnalisisProyeccion');
+  if (!ctx || typeof Chart === 'undefined') return;
+  if (analisisCharts.proyeccion) analisisCharts.proyeccion.destroy();
+  const years = [2027, 2028, 2029];
+  const facProj = years.map(y => Math.round(facturado * Math.pow(1 + analisisTasa, y - 2026)));
+  const ingProj = years.map(y => Math.round(ingresos * Math.pow(1 + analisisTasa, y - 2026)));
+  analisisCharts.proyeccion = new Chart(ctx, {
+    type: 'line',
+    data: {
+      labels: years.map(String),
+      datasets: [
+        { label: 'Facturación proyectada', data: facProj, borderColor: '#c88a3d', backgroundColor: '#c88a3d', tension: 0.3, pointRadius: 4 },
+        { label: 'Ingresos totales proyectados', data: ingProj, borderColor: '#39d2c0', backgroundColor: '#39d2c0', tension: 0.3, pointRadius: 4 }
+      ]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      scales: { y: { ticks: { callback: v => '$' + (v / 1e6).toFixed(1) + 'M' } } },
+      plugins: { legend: { labels: { color: '#8c7b6b' } } }
+    }
+  });
+}
+
+function setAnalisisTasa(t) {
+  analisisTasa = Math.min(0.5, Math.max(0, t));
+  const lbl = document.getElementById('analisisTasaLbl');
+  if (lbl) lbl.textContent = Math.round(analisisTasa * 100) + '%';
+  // Re-render solo la proyección
+  const fac = resumenAlegra && resumenAlegra.kpis;
+  if (!fac) return;
+  const facturado = fac.total_anual || 0;
+  const recibos = resumenRecibos && resumenRecibos.kpis ? (resumenRecibos.kpis.total_recibos || 0) : 0;
+  renderAnalisisProyeccion(facturado, facturado + recibos);
 }
 
 // ═══════════════════════════════════════════════════

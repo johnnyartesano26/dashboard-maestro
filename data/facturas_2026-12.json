@@ -1,10 +1,143 @@
 {
   "fecha": "2026-12-31",
-  "total": 447,
-  "monto": 54619135,
+  "total": 466,
+  "monto": 56576895,
   "drafts": 0,
   "drafts_monto": 0,
   "facturas": [
+    {
+      "id": "6541",
+      "cliente": "Consumidor Final",
+      "total": 83000,
+      "status": "closed",
+      "fecha": "2026-12-31"
+    },
+    {
+      "id": "6540",
+      "cliente": "Consumidor Final",
+      "total": 288000,
+      "status": "closed",
+      "fecha": "2026-12-31"
+    },
+    {
+      "id": "6539",
+      "cliente": "Consumidor Final",
+      "total": 158000,
+      "status": "closed",
+      "fecha": "2026-12-31"
+    },
+    {
+      "id": "6538",
+      "cliente": "Consumidor Final",
+      "total": 65000,
+      "status": "closed",
+      "fecha": "2026-12-31"
+    },
+    {
+      "id": "6537",
+      "cliente": "Consumidor Final",
+      "total": 19000,
+      "status": "closed",
+      "fecha": "2026-12-31"
+    },
+    {
+      "id": "6536",
+      "cliente": "Consumidor Final",
+      "total": 36000,
+      "status": "closed",
+      "fecha": "2026-12-31"
+    },
+    {
+      "id": "6535",
+      "cliente": "Consumidor Final",
+      "total": 123000,
+      "status": "closed",
+      "fecha": "2026-12-31"
+    },
+    {
+      "id": "6534",
+      "cliente": "Consumidor Final",
+      "total": 73000,
+      "status": "closed",
+      "fecha": "2026-12-30"
+    },
+    {
+      "id": "6533",
+      "cliente": "Consumidor Final",
+      "total": 118000,
+      "status": "closed",
+      "fecha": "2026-12-30"
+    },
+    {
+      "id": "6532",
+      "cliente": "Consumidor Final",
+      "total": 40000,
+      "status": "closed",
+      "fecha": "2026-12-30"
+    },
+    {
+      "id": "6531",
+      "cliente": "Consumidor Final",
+      "total": 93000,
+      "status": "closed",
+      "fecha": "2026-12-30"
+    },
+    {
+      "id": "6530",
+      "cliente": "Consumidor Final",
+      "total": 77000,
+      "status": "closed",
+      "fecha": "2026-12-30"
+    },
+    {
+      "id": "6529",
+      "cliente": "Consumidor Final",
+      "total": 74000,
+      "status": "closed",
+      "fecha": "2026-12-30"
+    },
+    {
+      "id": "6528",
+      "cliente": "Consumidor Final",
+      "total": 70000,
+      "status": "closed",
+      "fecha": "2026-12-30"
+    },
+    {
+      "id": "6527",
+      "cliente": "Consumidor Final",
+      "total": 18000,
+      "status": "closed",
+      "fecha": "2026-12-30"
+    },
+    {
+      "id": "6526",
+      "cliente": "Consumidor Final",
+      "total": 214000,
+      "status": "closed",
+      "fecha": "2026-12-30"
+    },
+    {
+      "id": "6525",
+      "cliente": "Consumidor Final",
+      "total": 35000,
+      "status": "closed",
+      "fecha": "2026-12-30"
+    },
+    {
+      "id": "6524",
+      "cliente": "Consumidor Final",
+      "total": 116000,
+      "status": "closed",
+      "fecha": "2026-12-30"
+    },
+    {
+      "id": "6523",
+      "cliente": "GRUPO BACCHUS S.A.S",
+      "total": 257760,
+      "status": "open",
+      "fecha": "2026-12-30"
+    },
     {
       "id": "6522",
       "cliente": "Consumidor Final",

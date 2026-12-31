@@ -1,15 +1,15 @@
 {
-  "generado": "2026-12-31 01:19:35",
+  "generado": "2026-12-31 08:25:51",
   "anio": 2026,
   "kpis": {
-    "total_anual": 621506989,
-    "num_facturas": 4823,
-    "ticket_promedio": 128863
+    "total_anual": 623268869,
+    "num_facturas": 4841,
+    "ticket_promedio": 128748
   },
   "por_mes": {
     "2026-01": {
-      "total": 44148367,
-      "count": 379
+      "total": 43952487,
+      "count": 378
     },
     "2026-02": {
       "total": 39770027,
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 54619135,
-      "count": 447
+      "total": 56576895,
+      "count": 466
     }
   },
   "por_mes_bar": {
@@ -102,14 +102,14 @@
       "count": 445
     },
     "2026-12": {
-      "total": 29712409,
-      "count": 391
+      "total": 31412409,
+      "count": 409
     }
   },
   "por_mes_externo": {
     "2026-01": {
-      "total": 22381796,
-      "count": 47
+      "total": 22185916,
+      "count": 46
     },
     "2026-02": {
       "total": 14384371,
@@ -152,14 +152,14 @@
       "count": 51
     },
     "2026-12": {
-      "total": 24906726,
-      "count": 56
+      "total": 25164486,
+      "count": 57
     }
   },
   "por_mes_factura": {
     "2026-01": {
-      "total": 43658166,
-      "count": 379
+      "total": 43477286,
+      "count": 378
     },
     "2026-02": {
       "total": 39443027,
@@ -202,14 +202,14 @@
       "count": 496
     },
     "2026-12": {
-      "total": 53902135,
-      "count": 447
+      "total": 55844895,
+      "count": 466
     }
   },
   "por_mes_domicilio": {
     "2026-01": {
-      "total": 490201,
-      "count": 35
+      "total": 475201,
+      "count": 34
     },
     "2026-02": {
       "total": 327000,
@@ -252,21 +252,21 @@
       "count": 43
     },
     "2026-12": {
-      "total": 717000,
-      "count": 53
+      "total": 732000,
+      "count": 54
     }
   },
   "por_estado": {
     "closed": {
-      "total": 513149634,
-      "count": 4617
+      "total": 514849634,
+      "count": 4635
     },
     "draft": {
       "total": 8906280,
       "count": 13
     },
     "open": {
-      "total": 98196976,
+      "total": 98258856,
       "count": 177
     },
     "void": {
@@ -280,16 +280,16 @@
       "unidades": 2872
     },
     "Cerveza en botella American India Pale Ale - Vagabundo": {
-      "total": 52606927,
-      "unidades": 4715
+      "total": 52426047,
+      "unidades": 4699
     },
     "Cerveza American IPA - Vagabundo": {
-      "total": 47201745,
-      "unidades": 2581
+      "total": 47676745,
+      "unidades": 2606
     },
     "Cerveza en botella Irish Red Ale - Mística": {
-      "total": 37125239,
-      "unidades": 3762
+      "total": 37246619,
+      "unidades": 3774
     },
     "Cerveza en botella Stout - Sangre Negra": {
       "total": 36502275,
@@ -300,32 +300,32 @@
       "unidades": 3524
     },
     "Cerveza Irish Red Ale - Mística": {
-      "total": 29131395,
-      "unidades": 1874
+      "total": 29307395,
+      "unidades": 1885
+    },
+    "Cerveza Golden Ale - Siempre Viva": {
+      "total": 26070397,
+      "unidades": 1695
     },
     "Experiencia de cata de cerveza": {
       "total": 25931104,
       "unidades": 5
-    },
-    "Cerveza Golden Ale - Siempre Viva": {
-      "total": 25846397,
-      "unidades": 1681
     },
     "Cerveza por litro American India Pale Ale - Vagabundo": {
       "total": 23084125,
       "unidades": 1029
     },
     "Cerveza Stout - Sangre Negra": {
-      "total": 19710096,
-      "unidades": 1118
+      "total": 19944096,
+      "unidades": 1131
     },
     "Cerveza APA - Cienfuegos": {
-      "total": 19205298,
-      "unidades": 1098
+      "total": 19259298,
+      "unidades": 1101
     },
     "Cerveza en botella American Pale Ale - Cienfuegos": {
-      "total": 13981112,
-      "unidades": 1411
+      "total": 14102492,
+      "unidades": 1423
     },
     "Hidromiel - Bandada": {
       "total": 13647000,
@@ -364,16 +364,16 @@
       "unidades": 663
     },
     "Jarra Irish Red Ale": {
-      "total": 6053993,
-      "unidades": 106
+      "total": 6113993,
+      "unidades": 107
     },
     "Soda saborizada": {
       "total": 5744879,
       "unidades": 575
     },
     "Chope de vino": {
-      "total": 5202000,
-      "unidades": 262
+      "total": 5262000,
+      "unidades": 265
     },
     "Jarra APA": {
       "total": 5056000,
@@ -384,8 +384,8 @@
       "unidades": 88
     },
     "Papas y plátanos chips": {
-      "total": 4407957,
-      "unidades": 649
+      "total": 4449953,
+      "unidades": 655
     },
     "Cerveza Red IPA MM": {
       "total": 4022000,
@@ -395,13 +395,13 @@
       "total": 3792600,
       "unidades": 61
     },
+    "B Botella IPA": {
+      "total": 2933999,
+      "unidades": 169
+    },
     "Cerveza por litro American Pale Ale - Cienfuegos": {
       "total": 2859650,
       "unidades": 146
-    },
-    "B Botella IPA": {
-      "total": 2745999,
-      "unidades": 158
     },
     "Nachos Pulled pork": {
       "total": 2338440,
@@ -435,13 +435,13 @@
       "total": 2051999,
       "unidades": 123
     },
+    "Cerveza invitada": {
+      "total": 1861000,
+      "unidades": 119
+    },
     "Sampler x 4 cañitas": {
       "total": 1847500,
       "unidades": 57
-    },
-    "Cerveza invitada": {
-      "total": 1841000,
-      "unidades": 118
     },
     "Jarra Golden Ale / Irish Red Ale": {
       "total": 1715998,
@@ -475,6 +475,10 @@
       "total": 1118000,
       "unidades": 86
     },
+    "Kombucha": {
+      "total": 1117900,
+      "unidades": 80
+    },
     "Patacones con guacamole": {
       "total": 1109000,
       "unidades": 110
@@ -482,10 +486,6 @@
     "Tabla de quesos": {
       "total": 1105000,
       "unidades": 32
-    },
-    "Kombucha": {
-      "total": 1089900,
-      "unidades": 78
     },
     "Coca cola 400 mL": {
       "total": 1037500,
@@ -540,8 +540,8 @@
       "unidades": 56
     },
     "Agua en botella": {
-      "total": 491500,
-      "unidades": 159
+      "total": 500500,
+      "unidades": 162
     },
     "Cañita cerveza invitada": {
       "total": 470000,
@@ -654,8 +654,8 @@
   },
   "por_cliente": {
     "Consumidor Final": {
-      "total": 296961197,
-      "count": 4204
+      "total": 298661197,
+      "count": 4222
     },
     "JUAN CARLOS ORREGO ZAPATA": {
       "total": 57531964,
@@ -797,6 +797,10 @@
       "total": 1799170,
       "count": 7
     },
+    "GRUPO BACCHUS S.A.S": {
+      "total": 1745760,
+      "count": 4
+    },
     "MONKEY BURGER ENVIGADO": {
       "total": 1729320,
       "count": 2
@@ -824,10 +828,6 @@
     "JUAN FELIPE ARTEAGA GIRALDO": {
       "total": 1512790,
       "count": 4
-    },
-    "GRUPO BACCHUS S.A.S": {
-      "total": 1488000,
-      "count": 3
     },
     "MIX DE LA VILLA": {
       "total": 1475390,
@@ -917,10 +917,6 @@
       "total": 743280,
       "count": 1
     },
-    "CORPORACIÓN FERNANDO GONZALEZ - OTRAPARTE": {
-      "total": 730440,
-      "count": 3
-    },
     "BEDOYA CASTRILLON WBEIMAR": {
       "total": 726098,
       "count": 3
@@ -964,6 +960,10 @@
     "David Miranda tamayo": {
       "total": 552000,
       "count": 7
+    },
+    "CORPORACIÓN FERNANDO GONZALEZ - OTRAPARTE": {
+      "total": 534560,
+      "count": 2
     },
     "Juliana Cuartas Pedraza": {
       "total": 532520,

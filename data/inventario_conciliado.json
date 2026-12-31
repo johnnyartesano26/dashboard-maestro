@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-31 00:55:56",
+  "fecha": "2026-12-31 01:17:45",
   "fisico": {
     "GOLDEN ALE": {
       "bot": 187.0,
@@ -43,87 +43,87 @@
     }
   },
   "deducciones": {
+    "APA": {
+      "bot": 376.0,
+      "barril": 0.0,
+      "litros": 31.9
+    },
+    "GERMAN PILS": {
+      "bot": 0.0,
+      "barril": 0.0,
+      "litros": 0.0
+    },
     "GOLDEN ALE": {
       "bot": 1224.0,
       "barril": 14.9,
       "litros": 0.0
     },
-    "IRISH RED ALE": {
-      "bot": 1228.0,
-      "barril": 537.7000000000002,
-      "litros": 65.8
-    },
-    "APA": {
-      "bot": 364.0,
+    "HIDROMIEL": {
+      "bot": 0.0,
       "barril": 0.0,
-      "litros": 31.9
+      "litros": 0.0
     },
     "IPA": {
       "bot": 1704.0,
       "barril": 198.49999999999997,
       "litros": 114.4
     },
-    "STOUT": {
-      "bot": 758.0,
-      "barril": 110.99999999999997,
-      "litros": 44.5
-    },
-    "GERMAN PILS": {
-      "bot": 0.0,
-      "barril": 0.0,
-      "litros": 0.0
-    },
-    "HIDROMIEL": {
-      "bot": 0.0,
-      "barril": 0.0,
-      "litros": 0.0
+    "IRISH RED ALE": {
+      "bot": 1240.0,
+      "barril": 537.7000000000002,
+      "litros": 65.8
     },
     "RED IPA": {
       "bot": 0.0,
       "barril": 0.0,
       "litros": 0.0
+    },
+    "STOUT": {
+      "bot": 758.0,
+      "barril": 110.99999999999997,
+      "litros": 44.5
     }
   },
   "neto": {
-    "GOLDEN ALE": {
-      "bot": 187.0,
-      "barril": 55.0,
-      "litros": 740.0
-    },
-    "IRISH RED ALE": {
-      "bot": 25.0,
-      "barril": 266.0,
-      "litros": 0.0
-    },
     "APA": {
       "bot": 19.0,
       "barril": 73.0,
       "litros": 320.0
     },
-    "IPA": {
-      "bot": 50.0,
-      "barril": 0.0,
-      "litros": 570.0
-    },
-    "STOUT": {
-      "bot": 8.0,
-      "barril": 58.0,
-      "litros": 174.0
-    },
     "GERMAN PILS": {
       "bot": 0.0,
       "barril": 0.0,
       "litros": 0.0
+    },
+    "GOLDEN ALE": {
+      "bot": 187.0,
+      "barril": 55.0,
+      "litros": 740.0
     },
     "HIDROMIEL": {
       "bot": 14.0,
       "barril": 0.0,
       "litros": 500.0
     },
+    "IPA": {
+      "bot": 50.0,
+      "barril": 0.0,
+      "litros": 570.0
+    },
+    "IRISH RED ALE": {
+      "bot": 25.0,
+      "barril": 266.0,
+      "litros": 0.0
+    },
     "RED IPA": {
       "bot": 0.0,
       "barril": 0.0,
       "litros": 0.0
+    },
+    "STOUT": {
+      "bot": 8.0,
+      "barril": 58.0,
+      "litros": 174.0
     }
   }
 }

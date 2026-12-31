@@ -1,15 +1,36 @@
 {
-  "generado": "2026-12-30 20:09:08",
+  "generado": "2026-12-31 01:19:47",
   "anio": "2026",
-  "total_abiertas": 194,
-  "total_anio": 174,
+  "total_abiertas": 197,
+  "total_anio": 177,
   "meses": [
     {
       "mes": "2026-12",
       "label": "Diciembre 2026",
-      "count": 45,
-      "monto": 19156202,
+      "count": 48,
+      "monto": 21292689,
       "facturas": [
+        {
+          "numero": "FE948",
+          "cliente": "GRUPO BACCHUS S.A.S",
+          "fecha": "2026-12-30",
+          "total": 257760,
+          "balance": 257760
+        },
+        {
+          "numero": "FE947",
+          "cliente": "ALTANA ROOFTOP S.A.S",
+          "fecha": "2026-12-30",
+          "total": 601670,
+          "balance": 601670
+        },
+        {
+          "numero": "FE946",
+          "cliente": "JUAN CARLOS ORREGO ZAPATA",
+          "fecha": "2026-12-30",
+          "total": 1277057,
+          "balance": 1277057
+        },
         {
           "numero": "FE945",
           "cliente": "PINEA S.A.S",

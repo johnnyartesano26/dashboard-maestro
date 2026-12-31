@@ -1,15 +1,15 @@
 {
-  "generado": "2026-12-30 20:08:56",
+  "generado": "2026-12-31 01:19:35",
   "anio": 2026,
   "kpis": {
-    "total_anual": 619302382,
-    "num_facturas": 4817,
-    "ticket_promedio": 128566
+    "total_anual": 621506989,
+    "num_facturas": 4823,
+    "ticket_promedio": 128863
   },
   "por_mes": {
     "2026-01": {
-      "total": 43952487,
-      "count": 378
+      "total": 44148367,
+      "count": 379
     },
     "2026-02": {
       "total": 39770027,
@@ -52,8 +52,8 @@
       "count": 496
     },
     "2026-12": {
-      "total": 52610408,
-      "count": 442
+      "total": 54619135,
+      "count": 447
     }
   },
   "por_mes_bar": {
@@ -102,14 +102,14 @@
       "count": 445
     },
     "2026-12": {
-      "total": 29582409,
-      "count": 388
+      "total": 29712409,
+      "count": 391
     }
   },
   "por_mes_externo": {
     "2026-01": {
-      "total": 22185916,
-      "count": 46
+      "total": 22381796,
+      "count": 47
     },
     "2026-02": {
       "total": 14384371,
@@ -152,14 +152,14 @@
       "count": 51
     },
     "2026-12": {
-      "total": 23027999,
-      "count": 54
+      "total": 24906726,
+      "count": 56
     }
   },
   "por_mes_factura": {
     "2026-01": {
-      "total": 43477286,
-      "count": 378
+      "total": 43658166,
+      "count": 379
     },
     "2026-02": {
       "total": 39443027,
@@ -202,14 +202,14 @@
       "count": 496
     },
     "2026-12": {
-      "total": 51928408,
-      "count": 442
+      "total": 53902135,
+      "count": 447
     }
   },
   "por_mes_domicilio": {
     "2026-01": {
-      "total": 475201,
-      "count": 34
+      "total": 490201,
+      "count": 35
     },
     "2026-02": {
       "total": 327000,
@@ -252,22 +252,22 @@
       "count": 43
     },
     "2026-12": {
-      "total": 682000,
-      "count": 51
+      "total": 717000,
+      "count": 53
     }
   },
   "por_estado": {
     "closed": {
-      "total": 513019634,
-      "count": 4614
+      "total": 513149634,
+      "count": 4617
     },
     "draft": {
       "total": 8906280,
       "count": 13
     },
     "open": {
-      "total": 96122369,
-      "count": 174
+      "total": 98196976,
+      "count": 177
     },
     "void": {
       "total": 1254099,
@@ -276,44 +276,44 @@
   },
   "por_producto": {
     "Cerveza por litro Irish Red Ale - Mística": {
-      "total": 60520718,
-      "unidades": 2844
+      "total": 61132259,
+      "unidades": 2872
     },
     "Cerveza en botella American India Pale Ale - Vagabundo": {
-      "total": 52426047,
-      "unidades": 4699
+      "total": 52606927,
+      "unidades": 4715
     },
     "Cerveza American IPA - Vagabundo": {
-      "total": 47182745,
-      "unidades": 2580
+      "total": 47201745,
+      "unidades": 2581
     },
     "Cerveza en botella Irish Red Ale - Mística": {
-      "total": 37024089,
-      "unidades": 3752
+      "total": 37125239,
+      "unidades": 3762
     },
     "Cerveza en botella Stout - Sangre Negra": {
       "total": 36502275,
       "unidades": 3673
     },
     "Cerveza en botella Golden Ale - Siempre Viva": {
-      "total": 34261692,
-      "unidades": 3476
+      "total": 34747212,
+      "unidades": 3524
     },
     "Cerveza Irish Red Ale - Mística": {
-      "total": 29115395,
-      "unidades": 1873
+      "total": 29131395,
+      "unidades": 1874
     },
     "Experiencia de cata de cerveza": {
       "total": 25931104,
       "unidades": 5
     },
     "Cerveza Golden Ale - Siempre Viva": {
-      "total": 25814397,
-      "unidades": 1679
+      "total": 25846397,
+      "unidades": 1681
     },
     "Cerveza por litro American India Pale Ale - Vagabundo": {
-      "total": 22438610,
-      "unidades": 1001
+      "total": 23084125,
+      "unidades": 1029
     },
     "Cerveza Stout - Sangre Negra": {
       "total": 19710096,
@@ -352,8 +352,8 @@
       "unidades": 600
     },
     "Domicilio": {
-      "total": 6744701,
-      "unidades": 504
+      "total": 6794701,
+      "unidades": 507
     },
     "Jarra IPA": {
       "total": 6508000,
@@ -372,8 +372,8 @@
       "unidades": 575
     },
     "Chope de vino": {
-      "total": 5162000,
-      "unidades": 260
+      "total": 5202000,
+      "unidades": 262
     },
     "Jarra APA": {
       "total": 5056000,
@@ -384,8 +384,8 @@
       "unidades": 88
     },
     "Papas y plátanos chips": {
-      "total": 4393958,
-      "unidades": 647
+      "total": 4407957,
+      "unidades": 649
     },
     "Cerveza Red IPA MM": {
       "total": 4022000,
@@ -654,12 +654,12 @@
   },
   "por_cliente": {
     "Consumidor Final": {
-      "total": 296831197,
-      "count": 4201
+      "total": 296961197,
+      "count": 4204
     },
     "JUAN CARLOS ORREGO ZAPATA": {
-      "total": 56254907,
-      "count": 53
+      "total": 57531964,
+      "count": 54
     },
     "INVERSIONES LATINERIA S.A.S": {
       "total": 35650673,
@@ -749,6 +749,10 @@
       "total": 2600032,
       "count": 8
     },
+    "ALTANA ROOFTOP S.A.S": {
+      "total": 2591230,
+      "count": 5
+    },
     "Jairo licorera Kanana Acevedo Sanchez": {
       "total": 2586710,
       "count": 10
@@ -776,10 +780,6 @@
     "LOREPA AREPAS SAS": {
       "total": 2008845,
       "count": 7
-    },
-    "ALTANA ROOFTOP S.A.S": {
-      "total": 1989560,
-      "count": 4
     },
     "PATRICIA MELO GONZALEZ": {
       "total": 1925130,
@@ -917,6 +917,10 @@
       "total": 743280,
       "count": 1
     },
+    "CORPORACIÓN FERNANDO GONZALEZ - OTRAPARTE": {
+      "total": 730440,
+      "count": 3
+    },
     "BEDOYA CASTRILLON WBEIMAR": {
       "total": 726098,
       "count": 3
@@ -960,10 +964,6 @@
     "David Miranda tamayo": {
       "total": 552000,
       "count": 7
-    },
-    "CORPORACIÓN FERNANDO GONZALEZ - OTRAPARTE": {
-      "total": 534560,
-      "count": 2
     },
     "Juliana Cuartas Pedraza": {
       "total": 532520,

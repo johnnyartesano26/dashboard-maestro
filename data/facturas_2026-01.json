@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-30",
-  "total": 378,
-  "monto": 43952487,
+  "fecha": "2026-12-31",
+  "total": 379,
+  "monto": 44148367,
   "drafts": 0,
   "drafts_monto": 0,
   "facturas": [
@@ -2068,6 +2068,13 @@
       "cliente": "Consumidor Final",
       "total": 17000,
       "status": "closed",
+      "fecha": "2026-01-09"
+    },
+    {
+      "id": "1749",
+      "cliente": "CORPORACIÓN FERNANDO GONZALEZ - OTRAPARTE",
+      "total": 195880,
+      "status": "open",
       "fecha": "2026-01-09"
     },
     {
